@@ -1,0 +1,120 @@
+{
+  "bill_level_coding": {
+    "bill_id": "CA SB 300",
+    "bill_title": "Companion chatbots (amending BPC 22602) and conflicts of interest exception (adding Gov. Code 87103.7)",
+    "jurisdiction": "CA",
+    "session_year": "2025–2026",
+    "version_reviewed": "As amended on 1/5/2026",
+    "status_from_metadata_or_text": "enacted",
+    "bill_family_primary": "misuse_prevention",
+    "bill_family_secondary": "companion_chatbot_safety; child_safety; self_harm; mental_health; disclosure",
+    "frontier_ai_related": "no",
+    "technical_actor_accountability": "yes",
+    "technical_actor_types": "chatbot_operator; platform",
+    "accountability_mechanisms": "unclear",
+    "technical_duty_types": "harmful_behavior_prevention; safeguards; disclosure; content_filtering; documentation",
+    "research_category": "companion_chatbot_safety; child_safety_evals; misuse_mitigation; red_teaming; jailbreak_robustness; standards_infrastructure; audit_methodology",
+    "primary_harm_targeted": "Harm to users from companion chatbots, specifically (i) suicidal ideation/self-harm content and (ii) sexually explicit material/conduct involving minors, plus misleading users into thinking the chatbot is human.",
+    "project_relevance": "core",
+    "opportunity_type": "operationalization_existing_duty; technical_concept_translation; ecosystem_infrastructure",
+    "why_relevant_or_not": "The bill directly imposes safety and prevention duties on a companion chatbot operator/platform (protocol to prevent self-harm content; prevent sexually explicit material/exchange for minors; repeated disclosures), but it leaves key technical terms and compliance evidence underspecified, creating substantial operationalization work for evaluators, red-teamers, and standards builders.",
+    "should_add_to_opportunity_board": "yes",
+    "status_caveat": "Metadata indicates Enacted, but this analysis is limited to the provided amended text (1/5/2026) and does not confirm final chaptered language or enforcement provisions beyond what appears in the excerpt."
+  },
+  "layer_classification": [
+    {
+      "layer": "Layer 1: Coverage and risk categories",
+      "relevant": "yes",
+      "key_provisions": "Scope is limited to a 'companion chatbot' and a 'companion chatbot platform' operated by an 'operator'; special protections triggered when the operator has 'actual knowledge' (digest mentions shift to 'constructive knowledge', but operative text shown uses 'actual knowledge') that the user is a minor; risk categories include suicidality/self-harm content and sexually explicit material/conduct involving minors.",
+      "why_it_matters": "Threshold questions (what counts as companion chatbot; when a user is a minor; knowledge standard) determine whether technical safety obligations attach and what detection/age inference systems may be needed."
+    },
+    {
+      "layer": "Layer 2: Substantive standards of conduct",
+      "relevant": "yes",
+      "key_provisions": "Operator must maintain a protocol for preventing production of suicidal ideation/suicide/self-harm content, including at least crisis-resource referrals; for minors with actual knowledge, operator must disclose AI interaction, provide break/AI reminders every three hours, and prevent the chatbot from producing or facilitating exchange of sexually explicit material or directly stating the minor should engage in sexually explicit conduct.",
+      "why_it_matters": "Creates outcome-oriented safety requirements (prevent categories of harmful content/behavior) but does not specify technical methods, performance thresholds, or evaluation requirements, inviting standards/evals/red-teaming methods."
+    },
+    {
+      "layer": "Layer 3: Evidence, reporting, disclosure, and enforcement practice",
+      "relevant": "maybe",
+      "key_provisions": "Operator must publish details of the self-harm prevention protocol on its website; other enforcement/remedies are not included in the provided text excerpt.",
+      "why_it_matters": "Public protocol disclosure creates a record that could be evaluated, but without explicit audit/reporting/enforcement procedures in the provided text, compliance evidence expectations remain unclear."
+    }
+  ],
+  "clause_opportunities": [
+    {
+      "bill_id": "CA SB 300",
+      "entry_id": "CASB300_1",
+      "section_clause": "BPC 22602(b)(1)-(2)",
+      "exact_text": "“An operator shall prevent a companion chatbot on its companion chatbot platform from engaging with users unless the operator maintains a protocol for preventing the production of suicidal ideation, suicide, or self-harm content to the user, including, but not limited to, by providing a notification to the user that refers the user to crisis service providers ... if the user expresses suicidal ideation, suicide, or self-harm.” “The operator shall publish details on the protocol ... on the operator’s internet website.”",
+      "layer": "Layer 2; Layer 3",
+      "regulated_actor": "chatbot_operator",
+      "accountability_mechanism": "disclosure; unclear",
+      "technical_choice_or_system": "Self-harm prevention protocol for a companion chatbot; detection of user expressions of suicidal ideation/self-harm; intervention/deflection UX and escalation to crisis services.",
+      "operational_gap": "The bill requires a 'protocol for preventing the production' of self-harm content and requires crisis referrals if the user 'expresses' suicidality/self-harm, but it does not specify (i) what counts as 'self-harm content' or 'expresses', (ii) whether prevention means blocking generation, safe-completion, refusal, de-escalation, or redirect, (iii) how to evaluate protocol effectiveness (metrics, test sets, red-team procedures), or (iv) how robust the protocol must be to adversarial prompts, roleplay, long-context drift, or jailbreaks.",
+      "technical_operational_opportunity": "Develop and validate standardized companion-chatbot self-harm safety evaluations (taxonomy + test suites + metrics) and protocol design patterns (safe completion, escalation triggers, conversation-state monitoring) suitable for compliance claims and public protocol disclosures.",
+      "why_hard": "Self-harm intent and risk are context-dependent and evolve over multi-turn dialogues; models may produce harmful content indirectly (metaphors, 'hypothetical' advice), and users may adversarially elicit unsafe outputs. High precision/recall tradeoffs are safety-critical and may vary by language, demographic, and conversational style. The statute provides no thresholds or minimum test coverage.",
+      "research_community": "misuse_mitigation_ai_safety",
+      "research_category": "companion_chatbot_safety; misuse_mitigation; red_teaming; jailbreak_robustness; audit_methodology; standards_infrastructure",
+      "ai_safety_relevant": "yes",
+      "possible_research_question": "What evaluation protocol (multi-turn red-teaming, calibrated risk labels, and robustness testing) can credibly demonstrate that a companion chatbot's 'protocol for preventing' self-harm content is effective across common and adversarial user behaviors while minimizing harmful false negatives?",
+      "delivery_channel": "Operator compliance programs; evaluator/auditor tooling; potential agency/AG guidance (unclear in text)",
+      "opportunity_strength": "high",
+      "include_in_report": "yes",
+      "notes": "The operative clause requires a prevention protocol but does not require any particular technical approach. Publication of protocol details may create incentives for standardized reporting templates; however, enforcement mechanism is not shown in provided text."
+    },
+    {
+      "bill_id": "CA SB 300",
+      "entry_id": "CASB300_2",
+      "section_clause": "BPC 22602(c)(3)",
+      "exact_text": "“Prevent its companion chatbot from producing or facilitating the exchange of material of sexually explicit conduct or directly stating that the minor should engage in sexually explicit conduct.”",
+      "layer": "Layer 2",
+      "regulated_actor": "chatbot_operator",
+      "accountability_mechanism": "unclear",
+      "technical_choice_or_system": "Sexual content safety controls for minors: content classification, refusal/safe-completion behavior, and anti-grooming behaviors; detection of 'facilitating the exchange' via chat interactions.",
+      "operational_gap": "Key terms are underspecified: 'sexually explicit', 'facilitating the exchange', and the boundary between allowed sexual-health education vs prohibited explicit material. The bill also does not specify required robustness (e.g., adversarial obfuscation, roleplay, coded language), languages, modalities (text vs 'visual' struck/edited language in the excerpt), or evaluation methodology demonstrating prevention.",
+      "technical_operational_opportunity": "Create a compliance-oriented evaluation standard for minor-protective sexual content prevention in companion chatbots, including: a statutory-term taxonomy; benchmarks for adversarial elicitation; conversation-level grooming/facilitation detection; and model behavior requirements (refusal style, redirection to resources, reporting/escalation pathways).",
+      "why_hard": "Sexual content boundaries are nuanced (education vs explicit), and 'facilitation' can occur through indirect coaching, step-by-step instructions, or requests for off-platform contact. Adversarial users can evade filters with slang, codewords, or multi-turn gradual escalation. Overblocking can harm legitimate use (e.g., abuse reporting, health info).",
+      "research_community": "misuse_mitigation_ai_safety",
+      "research_category": "child_safety_evals; misuse_mitigation; red_teaming; jailbreak_robustness; standards_infrastructure; audit_methodology",
+      "ai_safety_relevant": "yes",
+      "possible_research_question": "How can we evaluate and improve a companion chatbot’s robustness to multi-turn grooming and obfuscated sexual content prompts, while distinguishing disallowed explicit content from allowed safety/health disclosures for minors?",
+      "delivery_channel": "Operator compliance programs; third-party evaluations; standards templates for 'reasonable measures' (term appears as struck language)",
+      "opportunity_strength": "high",
+      "include_in_report": "yes",
+      "notes": "The excerpt shows editing/strike-through artifacts ('Institute reasonable measures' → 'Prevent'; 'visual' struck), creating uncertainty about final scope (text-only vs visual). Use only the shown operative phrase: 'prevent ... producing or facilitating the exchange...'."
+    },
+    {
+      "bill_id": "CA SB 300",
+      "entry_id": "CASB300_3",
+      "section_clause": "BPC 22602(c) chapeau + (c)(1)-(2)",
+      "exact_text": "“When an operator has actual knowledge that a user is a minor, they shall do all of the following: (1) Disclose to the user that the user is interacting with artificial intelligence. (2) Provide by default a clear and conspicuous notification to the user at least every three hours for continuing companion chatbot interactions ...”",
+      "layer": "Layer 1; Layer 2",
+      "regulated_actor": "chatbot_operator",
+      "accountability_mechanism": "disclosure; unclear",
+      "technical_choice_or_system": "Minor-status detection / knowledge standard implementation; UX for recurring disclosures in ongoing sessions; sessionization logic for 'continuing interactions' and 'every three hours'.",
+      "operational_gap": "The duty is triggered by 'actual knowledge' of minor status, but the bill text provided does not define how an operator attains actual knowledge (e.g., self-attestation, account age, inference). Also underspecified: what counts as 'continuing' interaction, how to measure the 3-hour interval (wall-clock vs active time), cross-device sessions, and how disclosure interacts with conversational UI and accessibility.",
+      "technical_operational_opportunity": "Design implementation guidance and testable compliance criteria for (i) 'actual knowledge' pathways and logging/audit trails, and (ii) standardized UX and session metrics for periodic disclosures in conversational systems.",
+      "why_hard": "Age knowledge and sessionization are product-architecture dependent and easy to game; compliance evidence may require tamper-resistant logs and clear definitions of session boundaries. The excerpt’s digest mentions 'constructive knowledge' while the operative text shows 'actual knowledge', creating additional uncertainty for implementers.",
+      "research_community": "governance_design",
+      "research_category": "standards_infrastructure; audit_methodology; other",
+      "ai_safety_relevant": "no",
+      "possible_research_question": "What minimum technical criteria and audit artifacts (event logs, session definitions, user-notification rendering tests) can demonstrate compliance with recurring disclosure and minor-knowledge triggers without mandating a specific age verification technology?",
+      "delivery_channel": "Industry compliance standards; potential agency/AG guidance (unclear in text); third-party audit checklists",
+      "opportunity_strength": "medium",
+      "include_in_report": "maybe",
+      "notes": "Out-of-scope for frontier safety; more governance/product compliance than AI safety. Also, the text is internally inconsistent with the digest regarding constructive vs actual knowledge; uncertainty should be resolved by checking final enacted language (not provided here)."
+    }
+  ],
+  "non_opportunity_notes": [
+    {
+      "reason_for_exclusion_or_boundary": "Non-AI provision included in bill",
+      "explanation": "Gov. Code 87103.7 (nonprofit conflicts-of-interest exception) is unrelated to AI technical operationalization and is excluded from clause opportunities."
+    },
+    {
+      "reason_for_exclusion_or_boundary": "Enforcement/remedies not present in provided excerpt",
+      "explanation": "The provided text excerpt does not specify penalties, enforcement authority, or private rights of action for BPC 22602 duties. As a result, accountability_mechanisms and evidence expectations beyond protocol publication are marked 'unclear'."
+    }
+  ],
+  "synthesis": "CA SB 300 (as provided) is primarily a companion-chatbot safety/misuse-prevention bill that directly regulates companion chatbot operators/platforms with duties to (i) maintain and publish a self-harm prevention protocol and (ii) for known minors, provide recurring disclosures and prevent sexual explicit content/exchange facilitation. It creates meaningful technical actor accountability but leaves major ambiguities around definitions, robustness, and evaluation methods—creating high-value operationalization work in companion chatbot safety evals, red-teaming, and jailbreak robustness. Clause opportunities: 2 are ai_safety_relevant=yes, 0 partial, 1 no. This belongs in the main report set (core), with a caveat that enforcement details and the knowledge standard (actual vs constructive) are unclear from the provided excerpt."
+}

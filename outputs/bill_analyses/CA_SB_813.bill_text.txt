@@ -1,0 +1,395 @@
+Date Published: 01/05/2026 02:00 PM
+
+SB813:v96#DOCUMENT
+Bill Start
+
+Amended
+IN
+
+Senate
+
+January 05, 2026
+
+Amended
+IN
+
+Senate
+
+May 01, 2025
+
+Amended
+IN
+
+Senate
+
+March 26, 2025
+
+CALIFORNIA LEGISLATURE—
+2025–2026 REGULAR SESSION
+
+Senate Bill
+
+No. 813
+Introduced by Senator McNerney
+February 21, 2025
+An act to add Chapter 14 (commencing with Section 8898) to Division 1 of Title 2 of the Government Code, relating to artificial intelligence.
+LEGISLATIVE COUNSEL'S DIGEST
+SB 813, as amended, McNerney.
+
+Multistakeholder regulatory organizations.
+California AI Standards and Safety Commission: independent verification organizations.
+Existing law requires, on or before September 1, 2024, the Department of
+Technology
+Technology, within the Government Operations Agency,
+to conduct, in coordination with other interagency bodies as it deems appropriate, a comprehensive inventory of all high-risk automated decision systems that have been proposed for use, development, or procurement by, or are being used, developed, or procured by, any state agency.
+The California AI Transparency Act requires a covered provider, as defined, of a generative artificial intelligence (GenAI) system to offer the user the option to include a manifest disclosure in image, video, or audio content, or content that is any combination thereof, created or altered by the covered provider’s GenAI system that, among other things, identifies content as AI-generated content.
+
+Existing law requires the department to annually submit a report of that comprehensive inventory to the Assembly Committee on Privacy and Consumer Protection and the Senate Committee on Governmental Organization.
+Existing law, the Transparency in Frontier Artificial Intelligence Act, among other things related to ensuring the safety of certain artificial intelligence models, requires a large frontier developer to write, implement, and clearly and conspicuously publish on its internet website a frontier AI framework that applies to the large frontier developer’s frontier models and describes how the large frontier developer approaches, among other things, incorporating national standards, international standards, and industry-consensus best practices into its frontier AI framework.
+This bill would
+
+require the agency to
+
+establish
+a process by which the Attorney General designates, for a renewable period of 3 years, a private entity as a multistakeholder regulatory organization (MRO) if that entity meets certain requirements, including that the entity presents a plan that ensures acceptable mitigation of risk from any MRO-certified artificial intelligence models and artificial intelligence applications. The bill would require an applicant for designation by the Attorney General as an MRO to submit with its application a plan that contains certain elements, including the applicant’s approach to mitigating specific high-impact risks, including cybersecurity, chemical, biological, radiological, and nuclear threats, malign persuasion, and artificial intelligence model autonomy and exfiltration. The bill would require the Attorney General to adopt regulations, with input from stakeholders, that establish minimum requirements for those plans and conflict of interest rules for MROs, as specified.
+
+the California AI Standards and Safety Commission and would provide for its membership, as specified.
+This bill would require
+an MRO to perform various responsibilities related to certifying the safety of artificial intelligence models and artificial intelligence applications, including decertifying an artificial intelligence model or artificial intelligence application that does not meet the requirements prescribed by the MRO and submitting an annual report to the Legislature and the Attorney General that addresses, among other things, the adequacy of existing evaluation resources and mitigation measures to mitigate observed and potential risks.
+the commission to take certain actions related to the safety of artificial intelligence, including maintaining formal
+liaison relationships with state agencies deploying or procuring artificial intelligence, providing artificial intelligence technical expertise and artificial intelligence risk assessment, and designating one or more entities as independent verification organizations (IVOs), as specified.
+This bill would require an IVO to take certain actions, including to implement the plan for artificial intelligence risk mitigation that it submitted to the commission when it applied for designation as an IVO and submit to the Legislature and to the commission an annual report that addresses, among other things, the adequacy of existing evaluation resources and mitigation measures to mitigate observed and potential risks.
+This bill would authorize the
+Attorney General
+
+commission
+to establish a fee structure for charging fees to applicants and designated
+MROs
+IVOs
+to offset the reasonable costs incurred by the
+Attorney General
+commission
+in carrying out its duties pursuant to the bill and adopt regulations necessary to administer the bill.
+This bill would, in a civil action asserting
+claims for personal injury or property damage caused by an artificial intelligence model or artificial intelligence application against a developer of the artificial intelligence model or artificial intelligence application, create a rebuttable presumption that the developer exercised reasonable care if the artificial intelligence model or artificial intelligence application in question was certified by an MRO at the time of the plaintiff’s injuries, as specified.
+Digest Key
+
+Vote:
+
+MAJORITY
+
+Appropriation:
+
+NO
+
+Fiscal Committee:
+
+YES
+
+Local Program:
+
+NO
+
+Bill Text
+The people of the State of California do enact as follows:
+SECTION 1.
+The Legislature finds and declares all of the following:
+(a)
+A multistakeholder regulatory organization (MRO) tasked with defining standards based on best practices and certifying adherence to them is an agile, public-private model designed to promote innovation, ensure the security of artificial intelligence (AI) platforms, reduce regulatory uncertainty, and build societal trust.
+(b)
+By proactively setting clear standards, creating tailored pathways for both established companies and emerging developers, and offering legal and economic incentives, the MRO transforms compliance
+into a competitive advantage. It is not just about managing risks; it is about accelerating responsible growth and empowering businesses to confidently innovate and thrive in an AI-driven economy. Compliance with established standards confers a strong market advantage.
+(c)
+Leveraging private sector and government cooperation to achieve what would otherwise require regulations is a proven approach that utilizes all available expertise while enhancing transparency among industry players, policymakers, and the public.
+(d)
+Rather than relying on government agencies, semiprivate standards organizations with sector-specific expertise can better accommodate diverse market participants, varied technology use cases, and aligned public-private interests. This approach creates an adaptable
+and predictable compliance mechanism that ensures AI governance standards can evolve quickly alongside technological advancements.
+(e)
+Legal safeguards are effective means to incentivize responsible AI development and prevent unnecessary harm. Reducing litigation risk encourages investment and fosters innovation. It also promotes heightened care and adherence to best practices while maintaining accountability and effectively balancing risk mitigation with consumer and public protection.
+(f)
+Public opinion research shows that while the public wants government to help establish guardrails for AI, a majority believe the government alone is incapable of effectively establishing these guardrails. An MRO surpasses traditional regulation by incentivizing a race to the top for
+transparency and safety that prioritizes innovation and adaptability and serves as a central, informed voice to governments and society for responsive, forward-looking governance.
+SEC. 2.
+SECTION 1.
+Chapter 14 (commencing with Section 8898) is added to Division 1 of Title 2 of the Government Code, to read:
+
+CHAPTER
+14.
+Multistakeholder Regulatory Organizations
+California AI Standards and Safety Commission
+8898.
+As used in this chapter:
+(a) “Artificial intelligence application” means a software program or system that uses artificial intelligence models to perform tasks that typically require human intelligence.
+(b) “Artificial intelligence model” means an engineered or machine-based system that
+can, for explicit or implicit objectives, infer from the input it receives how to generate outputs that can influence physical or virtual environments.
+varies in its level of autonomy and that
+can, for explicit or implicit objectives, infer from the input it receives how to generate outputs that can influence physical or virtual environments.
+(c) “Commission” means the California AI Standards and Safety Commission established pursuant to Section 8898.1.
+(d) “Deployer” means a person or entity that implements, integrates, or makes operational an artificial intelligence model or artificial intelligence application within the state, including a person or entity that makes an artificial intelligence model or artificial intelligence application available for use by others within the state, whether directly or as part of a product or service.
+(c)
+(e)
+“Developer” means a person who develops an artificial intelligence model or artificial intelligence application that is deployed in the state.
+(d)
+“Multistakeholder regulatory organization (MRO)” means an entity designated as an MRO by the Attorney General pursuant to this chapter that performs the functions specified in Section 8898.3, including certification of developers’ exercise of heightened care and compliance with standards based on best practices for the prevention of personal injury and property
+damage with respect to an artificial intelligence model or application.
+(f) “Independent verification organization (IVO)” means a private entity, nonprofit organization, academic consortium, or multistakeholder partnership designated as an IVO by the commission pursuant to this chapter.
+(e)
+(g)
+“Plan” means a plan submitted pursuant to Section 8898.2.
+(f)
+(h)
+“Security vendor” means a third-party entity engaged by an
+MRO
+
+IVO
+or developer to evaluate the safety and security of an artificial intelligence model or application through processes that include red teaming, risk detection, and risk mitigation.
+8898.1.
+(a)
+The Attorney General shall designate one or more MROs pursuant to this chapter.
+(b)
+In complying with subdivision (a), the Attorney General shall determine whether an applicant MRO’s plan ensures acceptable mitigation of risk from any MRO-certified artificial intelligence models and artificial intelligence applications by considering all of the following:
+(1)
+The applicant’s personnel and the qualifications of those personnel.
+(2)
+The quality of the applicant’s plan with respect to ensuring that artificial intelligence model and
+application developers exercise heightened care and comply with best practice-based standards for the prevention of personal injury and property damage, considering factors including, but not limited to, both of the following:
+(A)
+The viability and rigor of the applicant’s evaluation methods, technologies, and administrative procedures.
+(B)
+The adequacy of the applicant’s plan to develop measurable standards for evaluating artificial intelligence developers’ mitigation of risks.
+(3)
+The applicant’s independence from the artificial intelligence industry.
+(4)
+Whether the applicant serves a particular existing or potential artificial intelligence industry
+segment.
+(c)
+A designation as an MRO under this section shall expire after three years, and the MRO may apply for a new designation.
+(d)
+The Attorney General may revoke a designation if any of the following is true:
+(1)
+The MRO’s plan is materially misleading or inaccurate.
+(2)
+The MRO systematically fails to adhere to its plan.
+(3)
+A material change compromises the MRO’s independence from the artificial intelligence industry.
+(4)
+Evolution of technology renders the MRO’s methods obsolete for ensuring acceptable levels of risk of personal injury and property damage.
+(5)
+An artificial intelligence model or artificial intelligence application certified by the MRO causes a significant harm.
+8898.2.
+(a)
+An applicant to the Attorney General for designation as an MRO shall submit with its application a plan that contains all of the following elements:
+(1)
+The applicant’s approach to auditing of artificial intelligence models and artificial intelligence applications to verify that an artificial intelligence developer has exercised heightened care and adhered to predeployment and postdeployment best practices and procedures to prevent personal injury or property damage caused by the artificial intelligence model or artificial intelligence application.
+(2)
+The applicant’s approach to mitigating
+specific high-impact risks, including cybersecurity, chemical, biological, radiological, and nuclear threats, malign persuasion, and artificial intelligence model autonomy and exfiltration.
+(3)
+An approach to ensuring disclosure by developers to the MRO of risks detected, incident reports, and risk mitigation efforts.
+(4)
+An approach to specifying the scope and duration of certification of an artificial intelligence model or artificial intelligence application, including technical thresholds for updates requiring renewed certification.
+(5)
+An approach to data collection for public reporting from audited developers and vendors that addresses all of the following:
+(A)
+Aggregating and tracking evaluation data from certified labs.
+(B)
+Categories of metadata to be aggregated and tracked.
+(C)
+Measures to protect trade secrets and mitigate antitrust risk from information sharing.
+(6)
+The applicant’s intended use, if any, of security vendors to evaluate artificial intelligence developers, models, or applications, including a method of certifying and training vendors to accurately evaluate an artificial intelligence model or developer exercising heightened care and complying with best practices.
+(7)
+Implementation and enforcement of whistleblower protections among certified developers.
+(8)
+Remediation of postcertification noncompliance.
+(9)
+An approach to reporting of societal risks and benefits identified through auditing.
+(10)
+An approach to interfacing effectively with federal and non-California state authorities.
+(b)
+The plan submitted pursuant to this section may be tailored to a particular artificial intelligence market segment.
+(c)
+An applicant shall annually audit all of the following to ensure independence from the artificial intelligence industry and report the findings of its audit to the Attorney General:
+(1)
+The applicant’s board composition.
+(2)
+The availability of resources to implement the applicant’s plan.
+(3)
+The applicant’s funding sources.
+(4)
+Representation of civil society representatives in evaluation and reporting functions.
+(d)
+The Attorney General shall not modify a plan submitted pursuant to this section.
+8898.2.5.
+(a)
+The Attorney General shall adopt regulations, with input from stakeholders, that establish both of the following:
+(1)
+Minimum requirements for plans required to be submitted pursuant to Section 8898.2.
+(2)
+Conflict of interest rules for MROs that include, but are not limited to, reporting requirements on boards of directors and donors funding the MRO to ensure adequate independence from the artificial intelligence industry and transparency on revenues streaming from certification services.
+(b)
+The Attorney General may establish a fee structure for charging
+fees to applicants and designated MROs to offset the reasonable costs incurred by the Attorney General in carrying out its duties pursuant to this chapter.
+(c)
+The Attorney General may adopt regulations necessary to administer this chapter.
+8898.1.
+(a) The Government Operations Agency shall establish the California AI Standards and Safety Commission.
+(b) The commission shall consist of the following members:
+(1) The following members appointed by the Governor:
+(A) An individual who the Governor determines has a comprehensive understanding of artificial intelligence models or applications that employ fewer than 100 employees.
+(B) An individual who the Governor determines has a comprehensive understanding of frontier artificial intelligence models or artificial intelligence applications.
+(C) An individual who the Governor determines represents the interests of civil society, including, but not limited to, nongovernmental organizations, public policy institutes, or consumer advocacy organizations.
+(D) An individual who the Governor determines represents the legal and economic interests of workers in relation to artificial intelligence applications and artificial intelligence models.
+(E) An individual who the Governor determines represents educational and research institutions.
+(2) The following ex officio members:
+(A) The Attorney General or that person’s designee.
+(B) The Director of Emergency Services or that
+person’s designee.
+(C) An individual appointed by the Governor who has expertise in technological or anthropological ethics.
+(c) A member of the commission shall meet all of the following criteria:
+(1) The member shall have qualifications, experience, and skills in particular in the areas of artificial intelligence technology or policy required to perform the duties of the commission and exercise its powers, including both of the following:
+(A) Evaluating whether an IVO applicant’s plan ensures acceptable mitigation of risk from any IVO-verified artificial intelligence model or artificial intelligence application.
+(B) Determining standards for evaluating IVO applicants’ plans.
+(2) The member shall remain free from undue influence from the artificial intelligence industry.
+(3) The member shall refrain from any action incompatible with the member’s duties or from engaging in any incompatible occupation, whether gainful or not, during the member’s term, including, but not limited to, employment by a developer or deployer of an artificial intelligence model or artificial intelligence application.
+(4) The member shall not own or acquire an equity, directly or indirectly, except through a mutual fund or exchange-traded fund, in any company whose business consists in significant part of developing artificial intelligence models or artificial intelligence applications.
+(d) A member of the commission shall have a right of access to all
+information made available to the commission by an applicant for voluntary IVO designation under this chapter.
+(e) A member of the commission shall not, for a period of one year after leaving the commission, accept employment from an entity designated as an IVO or seek voluntary IVO designation under this chapter.
+(f) (1) (A) Subject to subparagraph (B), a member of the commission shall be appointed for a term of four years.
+(B) A member of the commission may be removed by the authority that appointed the member for inefficiency, neglect of duty, or malfeasance in office.
+(2) A member of the commission shall not serve more than two full terms.
+(g) A member of the commission shall receive a per diem of one hundred dollars ($100) for each day actually spent in the discharge of official duties and shall be reimbursed for traveling and other expenses necessarily incurred in the performance of official duties.
+8898.2.
+The commission shall do all of the following:
+(a) Analyze, review, and compare standards, best practices, testing methodologies, and certification frameworks developed by IVOs or other private and public entities and identify areas that need standards development.
+(b) Provide written recommendations, guidance, and advice to the Governor, the Legislature, and state agencies and departments that procure, deploy, or regulate artificial intelligence informed by standards developed through an IVO, by academia, or by artificial intelligence deployers.
+(c) Maintain formal liaison relationships with state agencies deploying or procuring
+artificial intelligence to do all of the following:
+(1) Provide artificial intelligence technical expertise and artificial intelligence risk assessment.
+(2) Support agencies in understanding IVO standards and in making recommendations from agencies to IVO operators on how to improve their standards.
+(3) Make recommendations for state procurement requirements for artificial intelligence that would protect public health and safety and promote responsible deployment of artificial intelligence by developers.
+(4) Make recommendations or provide comment to state agencies on artificial intelligence guidelines developed at state agencies, including recommendations on the appropriateness of standard setting at the state level to protect human health and
+safety.
+(d) Submit every two years to the Legislature, pursuant to Section 9795, a report that includes all of the following:
+(1) Summaries of IVOs and their standards.
+(2) Analyses of those standards.
+(3) Identified gaps or emerging risks relevant to public sector decisionmaking.
+(4) Recommendations for legislation, state procurement standards, or regulation.
+(5) An assessment of the state’s artificial intelligence risk landscape.
+(e) Maintain a publicly accessible registry listing IVO organizations and any standards or updates they report to the
+commission.
+(f) Publish findings on the commission’s internet website and facilitate comment from researchers, civil society, industry, and government stakeholders.
+(g) Designate IVOs pursuant to Section 8898.3.
+8898.3.
+(a) The commission shall designate one or more IVOs pursuant to this chapter.
+(b) The commission shall determine whether an applicant IVO’s plan ensures acceptable mitigation of risk from any IVO-verified artificial intelligence model and artificial intelligence application by considering all of the following:
+(1) The applicant’s personnel and the qualifications of those personnel.
+(2) The quality of the applicant’s plan with respect to ensuring that artificial intelligence model and artificial intelligence application developers and deployers exercise heightened care and comply with best practice-based
+standards for the prevention of personal injury and reasonably foreseeable risk of harm and property damage, considering factors including, but not limited to, the following:
+(A) The viability and rigor of the applicant’s evaluation methods, technologies, and administrative procedures.
+(B) The adequacy of the applicant’s plan to develop measurable standards for evaluating artificial intelligence developers’ and deployers’ mitigation of risks in the development and deployment of an artificial intelligence model or artificial intelligence application.
+(C) The adequacy of the applicant’s procedures for ongoing supervision of artificial intelligence models or artificial intelligence applications following certification, including, but not limited to, all of the following:
+(i) Monitoring for identification of risks resulting from fine-tuning or modifying an artificial intelligence model or artificial intelligence application after certification.
+(ii) Evaluation of adherence to existing mitigation measures.
+(iii) The prescription and oversight of corrective action if the mitigation measures implemented by a verified artificial intelligence model or artificial intelligence application are determined to fail to address identified risks.
+(iv) Procedures for revoking certification of an artificial intelligence model or artificial intelligence application if the developer or deployer fails to undertake mandated corrective action within a timely manner.
+(3) The
+applicant’s independence from the artificial intelligence industry.
+(4) Whether the applicant serves a particular existing or potential artificial intelligence industry segment.
+(c) A designation as an IVO by the commission pursuant to this section shall expire after three years, and the IVO may apply for a new designation.
+(d) The commission may revoke a designation if any of the following is true:
+(1) The IVO’s plan is materially misleading or inaccurate.
+(2) The IVO systematically fails to adhere to its plan.
+(3) A material change compromises the IVO’s independence from the artificial intelligence industry.
+(4) Evolution of technology renders the IVO’s methods obsolete for ensuring acceptable levels of risk of personal injury, reasonable risk of foreseeable harm, and property damage.
+(5) An artificial intelligence model or artificial intelligence application verified by the IVO causes a material harm of the type the IVO is designated by the state to verify.
+8898.4.
+(a) An applicant to the commission for designation as an IVO shall submit with its application a plan that contains all of the following elements:
+(1) The applicant’s approach to auditing of artificial intelligence models and artificial intelligence applications to verify that an artificial intelligence developer or deployer has exercised heightened care and adhered to predeployment and postdeployment best practices and procedures to prevent personal injury, reasonably foreseeable harm, or property damage caused by the artificial intelligence model or artificial intelligence application.
+(2) The applicant’s approach to mitigating risks specific to the expertise of the
+verifying IVO.
+(3) An approach to ensuring disclosure by developers and deployers to the IVO of risks detected, material changes to risk profiles, including risks detected before verification and risks resulting from fine-tuning or modifying an artificial intelligence model or artificial intelligence application after verification, incident reports, and risk mitigation efforts for a particular artificial intelligence model or artificial intelligence application.
+(4) All of the following with respect to any risk the applicant intends to verify that artificial intelligence models or artificial intelligence applications implement mitigation measures sufficient to achieve acceptable levels of risk:
+(A) A proposed definition of acceptable levels of risk.
+(B) Metrics that are measurable and can be used to determine whether the acceptable level of risk defined by the IVO produces beneficial outcomes.
+(C) Target levels for the metrics, including data sources those levels are based on and methods for measurement.
+(D) A description of the evaluation and reporting protocol to determine whether verified models of applications meet the outcome metrics on an ongoing basis.
+(5) An approach to specifying the scope and duration of certification of an artificial intelligence model or artificial intelligence application, including technical thresholds for updates requiring renewed certification.
+(6) An approach to data collection for public reporting from audited developers, deployers, and vendors that
+addresses all of the following:
+(A) Aggregating and tracking evaluation data from certified labs.
+(B) Categories of metadata to be aggregated and tracked.
+(C) Measures to protect trade secrets and mitigate antitrust risk from information sharing.
+(7) The applicant’s intended use, if any, of security vendors to evaluate artificial intelligence developers, deployers, models, or applications, including a method of certifying and training vendors to accurately evaluate an artificial intelligence model, developer, or deployer exercising heightened care and complying with best practices.
+(8) Implementation and enforcement of whistleblower protections among certified developers and deployers.
+(9) Remediation of postcertification noncompliance.
+(10) An approach to reporting of societal risks and benefits identified through auditing.
+(11) An approach to communicating effectively with federal authorities and authorities from other states.
+(12) The sources the applicant is relying on in developing standards against which to assess adherence to best practices and procedures.
+(b) A plan submitted pursuant to this section may be tailored to a particular artificial intelligence market segment.
+(c) The commission shall not modify a plan submitted pursuant to this section.
+8898.3.
+8898.5.
+An
+MRO
+IVO
+designated pursuant to this chapter shall do all of the following:
+(a) Ensure
+developers’
+developers’, deployers’,
+and security vendors’ exercise of heightened
+care and compliance with best practices for the prevention of personal injury and property damage and certify qualified artificial intelligence models or artificial intelligence applications that meet the requirements prescribed by the
+MRO.
+IVO.
+(b) Implement the plan submitted pursuant to Section 8898.2.
+(c) Decertify an artificial intelligence model or artificial intelligence application that does not meet the requirements prescribed by the
+MRO.
+IVO.
+(d) Submit to the Legislature, pursuant to Section 9795, and to the
+Attorney General
+
+commission
+an annual report that addresses all of the
+following:
+(1) Aggregated information on capabilities of artificial intelligence models, the observed societal risks and benefits associated with those capabilities, and the potential societal risks and benefits associated with those capabilities.
+(2) The adequacy of existing evaluation resources and mitigation measures to mitigate observed and potential risks.
+(3)
+Developer
+Developer, deployer,
+and security vendor certifications.
+(4) Aggregated results of certification
+assessments.
+(5) Remedial measures prescribed by the
+MRO
+IVO
+and whether the
+developer
+developer, deployer,
+or security vendor complied with those measures.
+(6) Identified additional risks outside personal injury or property damage and the adequacy of existing mitigation measures to address those risks.
+(e) An
+IVO shall annually audit all of the following to ensure independence from the artificial intelligence industry and report the findings of its audit to the commission:
+(1) The applicant’s board composition.
+(2) The availability of resources to implement the applicant’s plan.
+(3) The applicant’s funding sources.
+(4) Representation of civil society representatives in evaluation and reporting functions.
+(e)
+(f)
+Retain for 10 years a document that is related to the
+MRO’s
+
+IVO’s
+activities under this chapter.
+8898.4.
+(a)
+In a civil action asserting claims for personal injury or property damage caused by an artificial intelligence model or artificial intelligence application against a developer of the artificial intelligence model or artificial intelligence application, there shall be a rebuttable presumption that the developer exercised reasonable care if the artificial intelligence model or artificial intelligence application in question was certified by an MRO at the time of the plaintiff’s injuries.
+(b)
+The rebuttable presumption provided for in this section may be overcome by the introduction of admissible evidence the court finds contrary to the
+presumption.
+8898.6.
+The commission may adopt regulations necessary to administer this chapter, including regarding all of the following:
+(a) Minimum requirements for plans required to be submitted pursuant to Section 8898.4.
+(b) Conflict of interest rules for IVOs that include, but are not limited to, reporting requirements on boards of directors and donors funding the IVO to ensure adequate independence from the artificial intelligence industry and transparency on revenues streaming from certification services.
+(c) A reasonable structure for fees charged to applicants and designated IVOs to offset the reasonable costs incurred by the commission in
+carrying out its duties under this chapter.

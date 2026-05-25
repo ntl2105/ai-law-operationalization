@@ -1,0 +1,25 @@
+{
+  "bill_id": "CA AB 1018",
+  "row_number": 3,
+  "year": 2025,
+  "source_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1018",
+  "model": "gpt-5.2",
+  "generated_at_unix": 1779110760,
+  "row": {
+    "state": "CA",
+    "bill_id": "CA AB 1018",
+    "year": "2025",
+    "status_flags": "Passed 1st; Passed 2nd; Enacted",
+    "status_passed_1st": "TRUE",
+    "status_passed_2nd": "TRUE",
+    "status_enacted": "TRUE",
+    "version_label": "As amended 9/5/2025",
+    "multistate_summary_full": "As amended 9/5/2025: Regulates the development and deployment of an automated decision system (ADS) used to make consequential decisions. Requires developer obligations, including conducting impact assessments and providing deployers with certain information. Requires an impact assessment. Requires deployers to make certain disclosures to a consumer upon making a consequential decision, with an opportunity to appeal. Clarifies when a deployer assumes the responsibilities of a developer.",
+    "actions_count": "Show All (35)",
+    "source_tracker": "MultiState",
+    "raw_entry": "CA AB 1018 2025 Passed 1st Passed 2nd Enacted Summary: As amended 9/5/2025: Regulates the development and deployment of an automated decision system (ADS) used to make consequential decisions. Requires developer obligations, including conducting impact assessments and providing deployers with certain information. Requires an impact assessment. Requires deployers to make certain disclosures to a consumer upon making a consequential decision, with an opportunity to appeal. Clarifies when a deployer assumes the responsibilities of a developer. Actions: Show All (35)",
+    "to_review": "yes",
+    "reason_for_review": "Automated decision system developers/deployers; impact assessments, documentation, audits, appeal/notice, and public enforcement.",
+    "post_review_notes": "Reviewed full text. Include as a strong decision-system accountability case. AB 1018 regulates developers and deployers of covered automated decision systems used to make or facilitate consequential decisions. It is not frontier AI safety, but it clearly fits the broader pattern: technical actor + technical duties + accountability mechanism + missing operational content. Developer duties include pre-deployment and annual impact assessments; documenting expected accuracy and reliability; assessing intended disparate treatment and reasonably likely disparate impacts; considering foreseeable effects of fine-tuning; documenting mitigation measures; providing deployers with impact-assessment summaries, use instructions, fine-tuning guidance, and technical information; retaining documentation; and later contracting with independent auditors. Enforcement is real: AG and other public entities may bring civil actions, with civil penalties up to $25,000 per violation. Main operational opportunity: define what a valid ADS impact assessment and audit should contain. The bill names accuracy, reliability, disparate treatment, disparate impact, fine-tuning effects, mitigation, and deployer documentation, but does not specify evaluation methods, benchmark selection, protected-group analysis, thresholds, audit protocols, or standards for determining when deployer use is outside a developer-approved use. Research category: algorithmic accountability, fairness auditing, ADS impact assessment, reliability testing, human review/recourse, and audit methodology. Use in report as validation that the operational-layer problem appears outside frontier AI and deepfake/misuse bills."
+  }
+}

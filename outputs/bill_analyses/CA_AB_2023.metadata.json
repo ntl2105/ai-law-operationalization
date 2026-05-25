@@ -1,0 +1,25 @@
+{
+  "bill_id": "CA AB 2023",
+  "row_number": 6,
+  "year": 2025,
+  "source_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB2023",
+  "model": "gpt-5.2",
+  "generated_at_unix": 1779110972,
+  "row": {
+    "state": "CA",
+    "bill_id": "CA AB 2023",
+    "year": "2025",
+    "status_flags": "Passed 1st; Passed 2nd; Enacted",
+    "status_passed_1st": "TRUE",
+    "status_passed_2nd": "TRUE",
+    "status_enacted": "TRUE",
+    "version_label": "As amended on 4/27/2026",
+    "multistate_summary_full": "As amended on 4/27/2026: Requires companion chatbot operators to verify the age of users. Requires operators to perform comprehensive risk assessments to identify child safety risks. Requires operators to implement a documented crisis response protocol to reduce the risk that a companion chatbot generates content promoting suicidal ideation, suicide, or self-harm to a child user. Requires safeguards for child users that include usage reminders and disclosures, age-appropriate risk prompts, and other protective design features. Requires parent-controlled default settings that limit chatbot use by children, including ephemeral conversations by default, restricted notification hours, and caps of one hour per session and two hours per day. Requires a child-friendly notice mechanism to that the user is interacting with AI, with periodic reminders during extended use. Requires measures that prevent the chatbot from encouraging self-harm, suicidal ideation, consumption of narcotics or alcohol, disordered eating, or harm to others, offering mental health treatment, engaging in sexual or abusive content, manipulating or discouraging healthy behavior, misrepresenting themselves as human, or promoting spending, advertising, or overly sycophantic interactions with child users. Requires offering parental controls. Prohibits operators from targeting ads to children, misusing children’s personal data, and using manipulative design that interferes with user or parental choice or access to safety and privacy controls. The original bill made nonsubstantive changes, but the bill was amended on 3/19/2026 to include substantive provisions. The bill amended penalties for chatbots until the 3/25/2026 amendment replaced those provisions with chatbot regulation provisions. The 4/27/2026 amendment clarifies \"covered harm\", deletes definition of \"personalize\", and modifies age verification procedures.",
+    "actions_count": "Show All (19)",
+    "source_tracker": "MultiState",
+    "raw_entry": "CA AB 2023 2025 Passed 1st Passed 2nd Enacted Summary: As amended on 4/27/2026: Requires companion chatbot operators to verify the age of users. Requires operators to perform comprehensive risk assessments to identify child safety risks. Requires operators to implement a documented crisis response protocol to reduce the risk that a companion chatbot generates content promoting suicidal ideation, suicide, or self-harm to a child user. Requires safeguards for child users that include usage reminders and disclosures, age-appropriate risk prompts, and other protective design features. Requires parent-controlled default settings that limit chatbot use by children, including ephemeral conversations by default, restricted notification hours, and caps of one hour per session and two hours per day. Requires a child-friendly notice mechanism to that the user is interacting with AI, with periodic reminders during extended use. Requires measures that prevent the chatbot from encouraging self-harm, suicidal ideation, consumption of narcotics or alcohol, disordered eating, or harm to others, offering mental health treatment, engaging in sexual or abusive content, manipulating or discouraging healthy behavior, misrepresenting themselves as human, or promoting spending, advertising, or overly sycophantic interactions with child users. Requires offering parental controls. Prohibits operators from targeting ads to children, misusing children’s personal data, and using manipulative design that interferes with user or parental choice or access to safety and privacy controls. The original bill made nonsubstantive changes, but the bill was amended on 3/19/2026 to include substantive provisions. The bill amended penalties for chatbots until the 3/25/2026 amendment replaced those provisions with chatbot regulation provisions. The 4/27/2026 amendment clarifies \"covered harm\", deletes definition of \"personalize\", and modifies age verification procedures. Actions: Show All (19)",
+    "to_review": "yes",
+    "reason_for_review": "Companion chatbot operator duties: age verification, child-safety risk assessments, crisis protocols, safeguards, parental controls, and anti-manipulation measures.",
+    "post_review_notes": ""
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "bill_id": "CA SB 833",
+  "row_number": 11,
+  "year": 2025,
+  "source_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB833",
+  "model": "gpt-5.2",
+  "generated_at_unix": 1779111314,
+  "row": {
+    "state": "CA",
+    "bill_id": "CA SB 833",
+    "year": "2025",
+    "status_flags": "Passed 1st; Passed 2nd; Enacted",
+    "status_passed_1st": "TRUE",
+    "status_passed_2nd": "TRUE",
+    "status_enacted": "TRUE",
+    "version_label": "As amended on 7/17/2025",
+    "multistate_summary_full": "As amended on 7/17/2025: Requires a state agency responsible for operating, managing, overseeing, or controlling access to critical infrastructure, that deployers a covered artificial intelligence (AI) system to establish a human oversight mechanism that ensures a human monitors the system’s operations in real time and reviews and approves any plan or action proposed by the system before execution. Requires the Department of Technology to administer specialized training in artificial intelligence safety protocols and risk management techniques to oversight personnel. Requires an annual assessment of artificial intelligence systems and automated decision systems. Subjects each entity that fails to provide an AI adverse event report to a civil penalty. Authorizes the office to, among other things, authorize public or private entities to receive information about individual events or aggregated statistics for the purpose of collaboratively addressing identified harms. NOTE: Amended version adds provision, not included in the earlier bill, requiring any entity that engages in conduct that could materially impact critical infrastructure safety, security, or operations to report an artificial intelligence (AI) adverse event.",
+    "actions_count": "Show All (28)",
+    "source_tracker": "MultiState",
+    "raw_entry": "CA SB 833 2025 Passed 1st Passed 2nd Enacted Summary: As amended on 7/17/2025: Requires a state agency responsible for operating, managing, overseeing, or controlling access to critical infrastructure, that deployers a covered artificial intelligence (AI) system to establish a human oversight mechanism that ensures a human monitors the system’s operations in real time and reviews and approves any plan or action proposed by the system before execution. Requires the Department of Technology to administer specialized training in artificial intelligence safety protocols and risk management techniques to oversight personnel. Requires an annual assessment of artificial intelligence systems and automated decision systems. Subjects each entity that fails to provide an AI adverse event report to a civil penalty. Authorizes the office to, among other things, authorize public or private entities to receive information about individual events or aggregated statistics for the purpose of collaboratively addressing identified harms. NOTE: Amended version adds provision, not included in the earlier bill, requiring any entity that engages in conduct that could materially impact critical infrastructure safety, security, or operations to report an artificial intelligence (AI) adverse event. Actions: Show All (28)",
+    "to_review": "yes",
+    "reason_for_review": "Critical infrastructure covered AI systems: real-time human oversight, safety training, annual assessment, AI adverse-event reporting.",
+    "post_review_notes": ""
+  }
+}

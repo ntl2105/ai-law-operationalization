@@ -1,0 +1,1302 @@
+state,bill_id,year,status_flags,version_label,title,source_url,bill_text
+AR,AR H 1529,2025,Enacted,Enacted,Deepfake Visual Material of a Sexual Nature,outputs/extra_bill_texts/AR_H_1529_current_text.txt,"Bill Resource
+
+The following has special meaning:
+
+green underline denotes added text
+
+red struck out text denotes deleted text
+
+2025 AR H 1529
+
+Author:
+
+Meeks S
+
+Version:
+
+Enacted
+
+Version Date:
+
+04/17/2025
+
+Act 827 of the Regular Session
+
+State of Arkansas
+
+As Engrossed: H3/19/25 H4/7/25
+
+95th General Assembly
+
+Regular Session, 2025
+
+A Bill
+
+HOUSE BILL 1529
+
+By: Representatives S. Meeks,
+Achor, Barnes, Barnett, Beaty Jr., Beck, Bentley, Breaux, Brooks, K. Brown, M. Brown, R. Burkes, Crawford, Eaves, Eubanks, Furman, Gramlich, Hollowell, Ladyman, Lundstrum, Lynch, Maddox, J. Mayberry, McAlindon, McGrew, McGruder, B. McKenzie, Milligan, J. Moore, Nazarenko, Painter, Pearce, Pilkington, Richmond, Rose, Rye, M. Shepherd, Underwood, Vaught
+
+By: Senator C. Penzo
+
+For An Act To Be Entitled
+
+AN ACT CONCERNING DEEPFAKE VISUAL MATERIAL OF A SEXUAL NATURE; TO CREATE THE CRIMINAL OFFENSE OF
+UNLAWFUL CREATION AND DISTRIBUTION OF DEEPFAKE VISUAL MATERIAL; TO ESTABLISH A CAUSE OF ACTION FOR UNLAWFUL CREATION OF DEEPFAKE VISUAL MATERIAL;
+AND FOR OTHER PURPOSES.
+
+Subtitle
+
+TO CREATE THE CRIMINAL OFFENSE OF UNLAWFUL CREATION OR DISTRIBUTION OF DEEPFAKE VISUAL MATERIAL; AND TO ESTABLISH A CAUSE OF ACTION FOR UNLAWFUL CREATION OF DEEPFAKE VISUAL MATERIAL.
+
+BE IT ENACTED BY THE GENERAL ASSEMBLY OF THE STATE OF ARKANSAS:
+
+SECTION 1. Arkansas Code Title 5, Chapter 14, Subchapter 1, is amended to add an additional section to read as follows:
+
+5-14-139. Unlawful creation or distribution of deepfake visual material.
+
+(a) As used in this section:
+
+(1) ""Deepfake visual material"" means a photograph, image, video, or other visual depiction that:
+
+(A) Appears to an ordinary person to be an authentic depiction of an identifiable person; and
+
+(B) Is generated, modified, or adapted using technology to falsely depict a person's appearance, voice, or conduct; and
+
+(2) ""Identifiable"" means recognizable as a specific person by the person's face, likeness, or other distinguishing characteristics.
+
+(b) A person commits the offense of unlawful creation or distribution of deepfake visual material if he or she, without consent of the person depicted, knowingly creates or distributes deepfake visual material that depicts another identifiable person:
+
+(1) In a state of nudity such that an ordinary person viewing the deepfake visual material would conclude that the depiction is of the identifiable person in a state of nudity; or
+
+(2) Engaging in sexual contact, sexual intercourse, deviate sexual activity, or sexually explicit conduct such that an ordinary person viewing the deepfake visual material would conclude that the depiction is of the identifiable person engaging in sexual contact, sexual intercourse, deviate sexual activity, or sexually explicit conduct.
+
+(c) Unlawful creation or distribution of deepfake visual material is:
+
+(1) For a first offense, a Class A misdemeanor; and
+
+(2) For a second or subsequent offense, a Class D felony.
+
+(d) This section does not apply to a provider of, or affiliates of a provider of, a telecommunication service, information service, or cable service, as defined in 47 U.S.C. § 153, for content provided by another person.
+
+SECTION 2. Arkansas Code Title 16, Chapter 118, is amended to add an additional section to read as follows:
+
+16-118-119. Civil action for unlawful creation of deepfake visual material.
+
+(a) The Attorney General may institute a civil action on behalf of the state against a provider or developer of image generation technology that was used to create deepfake visual material in violation of § 5-14-139 if:
+
+(1) The deepfake visual material that was created in violation of § 5-14-139 was generated substantially or in its entirety by a prompt-based image generation technology; and
+
+(2) The provider or developer of the image generation technology did not have reasonable safeguards in place to protect against the generation of deepfake visual material.
+
+(b)(1) A person injured or damaged by reason of a violation of § 5-14-139 may bring a civil action against a person or entity that:
+
+(A) Is the provider or developer of the image generation technology that was used to create the deepfake visual material; or
+
+(B) Caused or was responsible for the creation of deepfake visual material in violation of § 5-14-139.
+
+(2) The court may award actual damages, compensatory damages, punitive damages, injunctive relief, or any other appropriate relief.
+
+(3) A prevailing plaintiff shall be awarded reasonable attorney's fees and costs.
+
+Copyright © 2026 State Net
+"
+NY,NY S 8828,2025,Chaptered,Chaptered,Responsible AI Safety and Education (RAISE) Act,outputs/extra_bill_texts/NY_S_8828_current_text.txt,"Bill Resource
+
+The following has special meaning:
+
+green underline denotes added text
+
+red struck out text denotes deleted text
+
+2025 NY S 8828
+
+Author:
+
+Gounardes
+
+Version:
+
+Chaptered
+
+Version Date:
+
+03/27/2026
+
+LAWS OF NEW YORK, 2026
+
+CHAPTER 96
+
+AN ACT to amend the general business law, in relation to transparency and safety requirements for developers of artificial intelligence frontier models; to amend a chapter of the laws of 2025 amending the general business law relating to the training and use of artificial intelligence frontier models, as proposed in legislative bills numbers S. 6953-B and A. 6453-B, in relation to the effectiveness thereof; and to repeal certain provisions of the general business law, relating thereto
+
+Became a law March 27, 2026, with the approval of the Governor.
+
+Passed by a majority vote, three-fifths being present.
+
+The People of the State of New York, represented in Senate and Assembly, do enact as follows:
+
+Section 1. Legislative findings and intent. The legislature finds and declares all of the following:
+
+1. New York is leading the world in artificial intelligence innovation and research through companies large and small and through the state's remarkable public and private universities.
+
+2. Artificial intelligence, including new advances in foundation models, has the potential to catalyze innovation and the rapid development of a wide range of benefits for New Yorkers and the New York economy, including advances in medicine, wildfire forecasting and prevention, and climate modeling, and to push the bounds of human creativity and capacity.
+
+3. In building a robust and transparent evidence environment, policymakers can simultaneously protect consumers, leverage industry expertise, and recognize leading safety practices.
+
+4. As industry actors conduct internal research on their technologies' impacts, public trust in these technologies would significantly benefit from access to information regarding, and increased awareness of, frontier AI capabilities.
+
+5. Greater transparency can also advance accountability, competition, and public trust.
+
+6. Incident reporting systems facilitate understanding and monitoring of the post-deployment impacts of artificial intelligence.
+
+7. Unless they are developed with careful diligence and reasonable precaution, there is concern that advanced artificial intelligence systems could have capabilities that pose catastrophic risks.
+
+8. While the major artificial intelligence developers have already voluntarily established the creation, use, and publication of frontier AI frameworks as an industry best practice, not all developers are providing information that is consistent and sufficient to ensure necessary transparency and protection of the public. Mandatory, standardized, and objective disclosures by frontier developers are necessary to provide the government and the public with timely and accurate information.
+
+9. Timely reporting of critical safety incidents to the government is essential to ensure that public authorities are promptly informed of ongoing and emerging risks to public safety. This reporting enables the government to monitor effectively in the event that advanced capabilities emerge in frontier artificial intelligence models that may pose a threat to the public.
+
+10. It is the intent of the legislature to create more transparency, and collective safety will depend in part on frontier developers taking due care in their development and deployment of frontier models proportional to the scale of the foreseeable risks.
+
+Section 2. Article 44-B of the general business law, as added by a chapter of the laws of 2025 amending the general business law relating to the training and use of artificial intelligence frontier models, as proposed in legislative bills numbers S. 6953-B and A. 6453-B, is REPEALED and a new article 44-B is added to read as follows:
+
+ARTICLE 44-B
+
+RESPONSIBLE AI SAFETY AND EDUCATION (RAISE) ACT
+
+Section 1420. Definitions.
+
+1421. Transparency requirements.
+
+1422. Reporting.
+
+1423. Loss of equity.
+
+1424 Duties and obligations.
+
+1425. Scope.
+
+1426. Exceptions.
+
+1427. Violations.
+
+1428. Large frontier developer disclosure.
+
+1429. Rulemaking authority.
+
+Section 1420. Definitions. As used in this article, the following terms shall have the following meanings:
+
+1. ""Affiliate"" means a person controlling, controlled by, or under common control with a specified person, directly or indirectly, through one or more intermediaries.
+
+2. ""Artificial intelligence model"" means an engineered or machinebased system that varies in its level of autonomy and that can, for explicit or implicit objectives, infer from the input it receives how to generate outputs that can influence physical or virtual environments.
+
+3. (a) ""Catastrophic risk"" means a foreseeable and material risk that a frontier developer's development, storage, use, or deployment of a frontier model will materially contribute to the death of, or serious injury to, more than fifty people or more than one billion dollars in damage to, or loss of, property arising from a single incident involving a frontier model doing any of the following:
+
+(i) providing expert-level assistance in the creation or release of a chemical, biological, radiological, or nuclear weapon;
+
+(ii) engaging in conduct with no meaningful human oversight, intervention, or supervision that is either a cyberattack or, if the conduct had been committed by a human, would constitute the crime of murder, assault, extortion, or theft, including theft by false pretense; or
+
+(iii) evading the control of its frontier developer or user.
+
+(b) ""Catastrophic risk"" does not include a foreseeable and material risk from any of the following:
+
+(i) information that a frontier model outputs if the information is otherwise publicly accessible in a substantially similar form from a source other than a foundation model;
+
+(ii) lawful activity of the federal government; or
+
+(iii) harm caused by a frontier model in combination with other software if the frontier model did not materially contribute to the harm.
+
+4. ""Critical safety incident"" means any of the following:
+
+(a) unauthorized access to, modification of, or exfiltration of, the model weights of a frontier model that results in death or bodily injury;
+
+(b) harm resulting from the materialization of a catastrophic risk;
+
+(c) loss of control of a frontier model causing death or bodily injury; or
+
+(d) a frontier model that uses deceptive techniques against the frontier developer to subvert the controls or monitoring of its frontier developer outside of the context of an evaluation designed to elicit this behavior and in a manner that demonstrates materially increased catastrophic risk.
+
+5. (a) ""Deploy"" means to make a frontier model available to a third party for use, modification, copying, or combination with other software.
+
+(b) ""Deploy"" does not include making a frontier model available to a third party for the primary purpose of developing or evaluating the frontier model.
+
+6. ""Foundation model"" means an artificial intelligence model that is all of the following:
+
+(a) trained on a broad data set;
+
+(b) designed for generality of output; and
+
+(c) adaptable to a wide range of distinctive tasks.
+
+7. ""Frontier AI framework"" means documented technical and organizational protocols to manage, assess, and mitigate catastrophic risks.
+
+8. ""Frontier developer"" means a person who has trained, or initiated the training of, a frontier model, with respect to which the person has used, or intends to use, at least as much computing power to train the frontier model as would meet the technical specifications found in subdivision nine of this section.
+
+9. (a) ""Frontier model"" means a foundation model that was trained using a quantity of computing power greater than 10∧26 integer or floating-point operations.
+
+(b) The quantity of computing power described in paragraph (a) of this subdivision shall include computing for the original training run and for any subsequent fine-tuning, reinforcement learning, or other material modifications the developer applies to a preceding foundation model.
+
+10. ""Large frontier developer"" means a frontier developer that together with its affiliates collectively had annual gross revenues in excess of five hundred million dollars in the preceding calendar year.
+
+11. ""Model weight"" means a numerical parameter in a frontier model that is adjusted through training and that helps determine how inputs are transformed into outputs.
+
+12. ""Department"" means the department of financial services.
+
+13. ""Property"" means tangible or intangible property.
+
+14. ""Person"" means an individual, proprietorship, firm, partnership, joint venture, syndicate, business trust, company, corporation, limited liability company, association, committee, or any other nongovernmental organization or group of persons acting in concert.
+
+15. ""Superintendent"" means the superintendent of financial services.
+
+16. ""Office"" means an office within the department of financial services, which shall report to the superintendent of financial services and is tasked with implementation of this article.
+
+Section 1421. Transparency requirements. 1. A large frontier developer shall write, implement, comply with, and clearly and conspicuously publish on its internet website a frontier AI framework that applies to the large frontier developer's frontier models and describes in detail how the large frontier developer handles all of the following:
+
+(a) incorporating national standards, international standards, and industry consensus best practices into its frontier AI framework;
+
+(b) defining and assessing thresholds used by the large frontier developer to identify and assess whether a frontier model has capabilities that could pose a catastrophic risk, which may include multiple-tiered thresholds;
+
+(c) applying mitigations to address the potential for catastrophic risks based on the results of assessments undertaken pursuant to paragraph (b) of this subdivision;
+
+(d) reviewing assessments and adequacy of mitigations as part of the decision to deploy a frontier model or use it extensively internally;
+
+(e) using third parties to assess the potential for catastrophic risks and the effectiveness of mitigations of catastrophic risks;
+
+(f) revisiting and updating the frontier AI framework, including any criteria that trigger updates and how the large frontier developer determines when its frontier models are substantially modified enough to require disclosures pursuant to subdivision three of this section;
+
+(g) cybersecurity practices to secure unreleased model weights from unauthorized modification or transfer by internal or external parties;
+
+(h) identifying and responding to critical safety incidents;
+
+(i) instituting internal governance practices to ensure implementation of these processes; and
+
+(j) assessing and managing catastrophic risk resulting from the internal use of its frontier models, including risks resulting from a frontier model circumventing oversight mechanisms.
+
+2. (a) A large frontier developer shall review and, as appropriate, update its frontier AI framework at least once per year.
+
+(b) If a large frontier developer makes a material modification to its frontier AI framework, the large frontier developer shall clearly and conspicuously publish the modified frontier AI framework and a justification for that modification within thirty days.
+
+3. (a) Before, or concurrently with, deploying a new frontier model or a substantially modified version of an existing frontier model, a frontier developer shall clearly and conspicuously publish on its internet website a transparency report containing all of the following:
+
+(i) the internet website of the frontier developer;
+
+(ii) a mechanism that enables a natural person to communicate with the frontier developer;
+
+(iii) the release date of the frontier model;
+
+(iv) the languages supported by the frontier model;
+
+(v) the modalities of output supported by the frontier model;
+
+(vi) the intended uses of the frontier model; and
+
+(vii) any generally applicable restrictions or conditions on uses of the frontier model.
+
+(b) Before, or concurrently with, deploying a new frontier model or a substantially modified version of an existing frontier model, a large frontier developer shall include in the transparency report required by paragraph (a) of this subdivision, summaries of all of the following:
+
+(i) assessments of catastrophic risks from the frontier model conducted pursuant to the large frontier developer's frontier AI framework;
+
+(ii) the results of the assessments under subparagraph (i) of this paragraph;
+
+(iii) the extent to which third-party evaluators were involved; and
+
+(iv) other steps taken to fulfill the requirements of the frontier AI framework with respect to the frontier model.
+
+(c) A frontier developer that publishes the information described in paragraph (a) or (b) of this subdivision as part of a larger document, including a system card or model card, shall be deemed in compliance with the applicable paragraph.
+
+4. (a) (i) A frontier developer shall not make a materially false or misleading statement about catastrophic risk from its frontier models or its management of catastrophic risk.
+
+(ii) A large frontier developer shall not make a materially false or misleading statement about its implementation of, or compliance with, its frontier AI framework.
+
+(b) This subdivision shall not apply to a statement that was made in good faith and was reasonable under the circumstances.
+
+5. (a) When a frontier developer publishes documents to comply with this section, such frontier developer may make redactions to such documents that are necessary to protect such frontier developer's trade secrets, such frontier developer's cybersecurity, public safety, or the national security of the United States or to comply with any federal or state law.
+
+(b) If a frontier developer redacts information in a document pursuant to this subdivision, such frontier developer shall describe the character and justification of such redaction in any published version of such document to the extent permitted by the concerns that justify redaction and shall retain the unredacted information for five years.
+
+Section 1422. Reporting. 1. The office shall establish a mechanism to be used by a frontier developer or a member of the public to report a critical safety incident that includes all of the following:
+
+(a) the date of the critical safety incident;
+
+(b) the reasons the incident qualifies as a critical safety incident;
+
+(c) a short and plain statement describing the critical safety incident; and
+
+(d) whether the incident was associated with internal use of a frontier model.
+
+2. (a) A large frontier developer shall transmit to the office a summary of any assessment of catastrophic risk resulting from internal use of its frontier models every three months or pursuant to another reasonable schedule requested by the large frontier developer, communicated in writing to the office with written updates, as appropriate, and agreed upon by the office. The office shall establish a mechanism to be used by a large frontier developer to confidentially submit summaries of any assessments of the potential for catastrophic risk resulting from internal use of its frontier models.
+
+(b) The office shall take all reasonable precautions to limit access to any reports related to internal use of frontier models to only personnel authorized to know the information and to protect the reports from unauthorized access.
+
+3. (a) Subject to paragraph (b) of this subdivision, a frontier developer shall report any critical safety incident pertaining to one or more of its frontier models to the office within seventy-two hours from a determination that a critical safety incident has occurred or within seventy-two hours of the frontier developer learning facts sufficient to establish a reasonable belief that a critical safety incident has occurred.
+
+(b) If a frontier developer discovers that a critical safety incident poses an imminent risk of death or serious physical injury, the frontier developer shall disclose that incident within twenty-four hours to an authority, including any law enforcement agency or public safety agency with jurisdiction, that is appropriate based on the nature of that incident and as required by law.
+
+(c) A frontier developer that discovers information about a critical safety incident after filing the initial report required by this subdivision may file an amended report.
+
+4. The office shall review critical safety incident reports submitted by frontier developers and may review reports submitted by members of the public.
+
+5. (a) The office may transmit reports of critical safety incidents or summaries of any assessments of catastrophic risk from internal use of frontier models to other governmental entities at their discretion, considering for example and without limitation the following: the severity of any such incident, potential ongoing risks, legal or regulatory obligations, the need for coordinating with other governmental agencies or other entities and the availability of information. The office shall consider transmitting such reports or summaries to the office of the attorney general, as appropriate. Any report transmitted from the office to another governmental entity shall be exempt from disclosure under article six of the public officers law.
+
+(b) The office may consider, at its discretion, any risks related to trade secrets, public safety, cybersecurity of a frontier developer, or national security when transmitting reports.
+
+6. A report of a critical safety incident submitted to the office pursuant to this section and a report of assessments of catastrophic risk from internal use pursuant to section fourteen hundred twenty-one of this article, are exempt from disclosure under article six of the public officers law.
+
+7. (a) Beginning January first, two thousand twenty-eight, and annually thereafter, the office shall produce a report, that includes the following:
+
+(i) anonymized and aggregated information about critical safety incidents that have been reviewed by the office since the preceding report;
+
+(ii) any information that the office deems relevant to frontier model safety;
+
+(iii) recommended updates to this article, if any; and
+
+(iv) any developments relevant to the purposes of this article.
+
+(b) The office shall not include information in a report pursuant to this subdivision that would compromise the trade secrets or cybersecurity of a frontier developer, public safety, or the national security of the United States or that would be prohibited by any federal or state law.
+
+(c) The office shall transmit a report pursuant to this subdivision to the governor, the temporary president and minority leader of the senate, the speaker and minority leader of the assembly, the chair and ranking member of the senate committee on internet and technology, and the chair and ranking member of the assembly committee on science and technology.
+
+8. The office may adopt regulations designating one or more federal laws, regulations, or guidance documents that meet all of the following conditions for the purposes of subdivision nine of this section:
+
+(a) (i) the law, regulation, or guidance document imposes or states standards or requirements for critical safety incident reporting that are substantially equivalent to, or stricter than, those required by subdivision three of this section; and
+
+(ii) the law, regulation, or guidance document described in subparagraph (i) of this paragraph does not need to require critical safety incident reporting to the state of New York; and
+
+(b) the law, regulation, or guidance document is intended to assess, detect, or mitigate the catastrophic risk.
+
+9. (a) A frontier developer that intends to comply with subdivision three of this section by complying with the requirements of, or meeting the standards stated by, a federal law, regulation, or guidance document designated pursuant to subdivision eight of this section shall declare its intent to do so to the office.
+
+(b) After a frontier developer has declared its intent pursuant to paragraph (a) of this subdivision, the following shall apply:
+
+(i) the frontier developer shall be deemed in compliance with subdivision three of this section to the extent that the frontier developer meets the standards of, or complies with the requirements imposed or stated by, the designated federal law, regulation, or guidance document until the frontier developer declares the revocation of that intent to the office or the office revokes a relevant regulation pursuant to subdivision ten of this section;
+
+(ii) the failure by a frontier developer to meet the standards of, or comply with the requirements stated by, the federal law, regulation, or guidance document designated pursuant to subdivision eight of this section shall constitute a violation of this article; and
+
+(iii) frontier developers who comply with subdivision three of this section by meeting such federal standards shall send copies of any critical safety incident reports required by such federal standards to the office concurrently with sending them to federal authorities.
+
+10. The office shall revoke a regulation adopted under subdivision eight of this section if the requirements of subdivision eight of this section are no longer met.
+
+Section 1423. Loss of equity. The loss of value of equity shall not count as damage to or loss of property for the purposes of this article.
+
+Section 1424. Duties and obligations. The duties and obligations imposed by this article are cumulative with any other duties or obligations imposed under other law and shall not be construed to relieve any party from any other duties or obligations imposed under other law and do not limit any rights or remedies under existing law.
+
+Section 1425. Scope. This article shall only apply to frontier models that are developed, deployed, or operating in whole or in part in New York state.
+
+Section 1426. Exceptions. Nothing in this article shall apply to:
+
+1. accredited colleges and universities in New York state, to the extent such colleges and universities are engaging in academic research regarding artificial intelligence models; or
+
+2. the Empire AI consortium or the institute, as such terms are defined by section three hundred sixty-one of the economic development law.
+
+Section 1427. Violations. 1. The attorney general may bring a civil action to recover a civil penalty in an amount not to exceed one million dollars for a first violation and in an amount not to exceed three million dollars per subsequent violation, determined based on the severity of the violation where a large frontier developer fails to publish or transmit a compliant document required to be published or transmitted under this article, makes a statement in violation of subdivision four of section fourteen hundred twenty-one of this article, fails to report an incident as required by section fourteen hundred twenty-two of this article, or fails to comply with its own frontier AI framework.
+
+2. Nothing in this article shall be construed to establish, authorize or create a private right of action associated with violations of this article.
+
+3. Nothing in this article shall be construed to prevent a large frontier developer from asserting that another person, entity, or factor, may be responsible for any alleged harm, injury or damage resulting from a catastrophic risk or critical safety incident.
+
+Section 1428. Large frontier developer disclosure. 1. Except as otherwise provided in this section, no large frontier developer may develop, deploy, or operate a frontier model, in whole or in part in New York state, without having a current disclosure statement filed with the office and paying the required share.
+
+2. The disclosure statement shall be filed in the form and the manner prescribed by the office and shall contain all the information required by the office. It shall be renewed every two years, whenever ownership of the frontier model is transferred or whenever there is a material change to the information reported in the previously filed disclosure statement, whichever occurs earlier.
+
+3. Such disclosure statement shall identify:
+
+(a) the identity of the large frontier developer and all names under which such large frontier developer conducts business;
+
+(b) the address of the principal place of business and the address of each office it maintains in New York state;
+
+(c) in the event such large frontier developer or the ultimate parent of such large frontier developer is a privately or closely held company, a list of all persons or entities that beneficially own a five percent or greater interest in such large frontier developer at the time of the filing of the disclosure statement and a list of persons who formerly beneficially owned a five percent or greater interest in such owner or its predecessors in the preceding five years. In the event such owner or the ultimate parent is a publicly traded company, such owner shall file a list of all persons or entities that beneficially own a fifty percent or greater interest in the large frontier developer at the time of registration; and
+
+(d) the name and contact information of a point of contact, secondary contact, and tertiary contact for such large frontier developer. Such point of contact shall be responsible for receiving inquiries relating to this article from the office or other governmental entities.
+
+4. Large frontier developers shall be assessed in pro rata shares by the department to defray the operating expenses, including all direct and indirect costs, of administering the obligations imposed by this article.
+
+5. If any person develops, deploys, or operates a large frontier model in part in New York state without a current disclosure filed with the office as required by this section, submits false information in its disclosure or fails to timely pay any assessment required by this article, in addition to any other penalty or liability that may be imposed under this article, the office may, after notice and hearing, levy civil penalties, fees, and costs as follows:
+
+(a) a civil penalty of one thousand dollars for each day the entity fails to file a disclosure as required by this section or fails to correct false information; and
+
+(b) an amount equal to the assessments owed.
+
+6. The office shall maintain and publish a list of large frontier developers who have filed disclosure statements, however such publication shall not include the contact information set forth in paragraph (d) of subdivision three of this section.
+
+Section 1429. Rulemaking authority. The office is hereby authorized to adopt rules and regulations to implement the provisions of this article as needed. To the extent the office determines that doing so will facilitate safety and transparency consistent with the underlying purpose of this article, the office may consider additional reporting or publication requirements for information to facilitate safety and transparency, including but not limited to, post-critical safety incident information, sharing plans and protocols, and the transmission of frontier AI frameworks to the office.
+
+Section 3. Section 3 of a chapter of the laws of 2025 amending the general business law relating to the training and use of artificial intelligence frontier models, as proposed in legislative bills numbers S. 6953-B and A. 6453-B, is amended to read as follows:
+
+Section 3. This act shall take effect
+on the ninetieth day after it shall have become a law
+
+January 1, 2027
+.
+
+Section 4. Severability. If any clause, sentence, paragraph, subdivision, section or part of this act shall be adjudged by any court of competent jurisdiction to be invalid, such judgment shall not affect, impair, or invalidate the remainder thereof, but shall be confined in its operation to the clause, sentence, paragraph, subdivision, section, or part thereof directly involved in the controversy in which such judgment shall have been made.
+
+Section 5. This act shall take effect immediately; provided, however that the provisions of sections one, two and four of this act shall take effect on the same date and in the same manner as a chapter of the laws of 2025 amending the general business law relating to the training and use of artificial intelligence frontier models, as proposed in legislative bills numbers S. 6953-B and A. 6453-B, takes effect.
+
+Copyright © 2026 State Net
+"
+UT,UT H 276,2026,Enacted,Enacted,Artificial Intelligence Modifications,outputs/extra_bill_texts/UT_H_276_current_text.txt,"Bill Resource
+
+The following has special meaning:
+
+green underline denotes added text
+
+red struck out text denotes deleted text
+
+2026 UT H 276
+
+Author:
+
+Defay
+
+Version:
+
+Enacted
+
+Version Date:
+
+03/24/2026
+
+H.B. 276 Enrolled
+
+Artificial Intelligence Modifications
+
+2026 GENERAL SESSION
+
+STATE OF UTAH
+
+Chief Sponsor: Ariel Defay
+
+Senate Sponsor: Kirk A. Cullimore
+
+LONG TITLE
+
+General Description:
+
+This bill enacts provisions related to counterfeit intimate images and digital content provenance standards.
+
+Highlighted Provisions:
+
+This bill:
+
+▸ defines terms;
+
+▸ creates the Digital Voyeurism Prevention Act to address non-consensual generation and distribution of counterfeit intimate images;
+
+▸ prohibits generation services and platforms from distributing counterfeit intimate images without obtaining and verifying consent from the depicted individual;
+
+▸ establishes civil liability for violations of the act, with actual damages, punitive damages, attorney fees, and injunctive relief;
+
+▸ establishes safe harbor protections for generation services and covered platforms that implement reasonable safeguards and respond appropriately to notices;
+
+▸ establishes heightened pleading standards requiring plaintiffs to plead specific facts;
+
+▸ requires platforms to implement notice and takedown procedures and disclosure requirements;
+
+▸ requires large online platforms to detect, disclose, and preserve provenance data in distributed content;
+
+▸ establishes requirements for capture device manufacturers regarding latent disclosures in captured content;
+
+▸ requires covered providers to include disclosures in AI-generated content;
+
+▸ provides exemptions for certain products and services;
+
+▸ provides for enforcement by the Division of Consumer Protection; and
+
+▸ provides a severability clause.
+
+Money Appropriated in this Bill:
+
+None
+
+Other Special Clauses:
+
+This bill provides a special effective date.
+
+Utah Code Sections Affected:
+
+AMENDS:
+
+13-2-1 (Effective 01/01/27)
+, as last amended by Laws of Utah 2025, Chapter 468
+
+ENACTS:
+
+13-72b-101 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+13-72b-201 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+13-72b-202 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+13-72b-203 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+13-72b-204 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+13-72b-205 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+13-72b-301 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+13-72b-302 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+13-72b-303 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+13-72b-304 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+13-72b-305 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+13-72b-306 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+13-72b-401 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+13-72c-101 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+13-72c-201 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+13-72c-202 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+13-72c-203 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+13-72c-301 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+63A-16-215 (Effective 01/01/27)
+, Utah Code Annotated 1953
+
+Be it enacted by the Legislature of the state of Utah:
+
+Section 1. Section
+13-2-1
+is amended to read:
+
+13-2-1
+(Effective 07/01/26)
+
+(Effective 01/01/27)
+. Consumer protection division established -- Functions.
+
+(1) There is established within the Department of Commerce the Division of Consumer Protection.
+
+(2) The division shall administer and enforce the following:
+
+(a) Chapter 10a, Music Licensing Practices Act;
+
+(b) Chapter 11, Utah Consumer Sales Practices Act;
+
+(c) Chapter 15, Business Opportunity Disclosure Act;
+
+(d) Chapter 20, New Motor Vehicle Warranties Act;
+
+(e) Chapter 21, Credit Services Organizations Act;
+
+(f) Chapter 22, Charitable Solicitations Act;
+
+(g) Chapter 23, Health Spa Services Protection Act;
+
+(h) Chapter 25a, Telephone and Facsimile Solicitation Act;
+
+(i) Chapter 26, Telephone Fraud Prevention Act;
+
+(j) Chapter 28, Prize Notices Regulation Act;
+
+(k) Chapter 32a, Pawnshop, Secondhand Merchandise, and Catalytic Converter Transaction Information Act;
+
+(l) Chapter 34, Utah Postsecondary School and State Authorization Act;
+
+(m) Chapter 41, Price Controls During Emergencies Act;
+
+(n) Chapter 42, Uniform Debt-Management Services Act;
+
+(o) Chapter 49, Immigration Consultants Registration Act;
+
+(p) Chapter 51, Transportation Network Company Registration Act;
+
+(q) Chapter 52, Residential Solar Energy Consumer Protection Act;
+
+(r) Chapter 53, Residential
+,
+Vocational
+or
+
+and
+Life Skills Program Act;
+
+(s) Chapter 54, Ticket Website Sales Act;
+
+(t) Chapter 56, Ticket Transferability Act;
+
+(u) Chapter 57, Maintenance Funding Practices Act;
+
+(v) Chapter 61, Utah Consumer Privacy Act;
+
+(w) Chapter 64, Vehicle Value Protection Agreement Act;
+
+(x) Chapter 65, Utah Commercial Email Act;
+
+(y) Chapter 67, Online Dating Safety Act;
+
+(z) Chapter 68, Lawyer Referral Consultants Registration Act;
+
+(aa) Chapter 70, Automatic Renewal Contracts Act;
+
+(bb) Chapter 71, Utah Minor Protection in Social Media Act;
+
+(cc) Chapter 72a, Artificial Intelligence Applications Relating to Mental Health;
+
+(dd) Chapter 72c, Digital Content Provenance Standards Act;
+
+(dd)
+
+(ee)
+Chapter 78, Earned Wage Access Services Act; and
+
+(ee)
+
+(ff)
+Chapter 81, Utah Digital Choice Act.
+
+(3) In accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, the division may make rules to establish:
+
+(a) a public list that identifies a person that:
+
+(i) violates a chapter described in Subsection (2);
+
+(ii) without proper legal justification, fails to comply with an order, subpoena, judgment, or other legal process issued by:
+
+(A) the division; or
+
+(B) a court of competent jurisdiction; or
+
+(iii) breaches a settlement agreement, stipulation, assurance of voluntary compliance, or similar instrument signed by the person and the division; and
+
+(b) a process by which a person may be removed from the list the division establishes as described in Subsection (3)(a).
+
+Section 2. Section
+13-72b-101
+is enacted to read:
+
+CHAPTER 72b. Digital Voyeurism Prevention Act
+
+Part 1. General Provisions
+
+13-72b-101
+(Effective 01/01/27). Definitions.
+
+As used in this chapter:
+
+(1) ""Artificial intelligence technology"" means the same as that term is defined in Section 13-72-101.
+
+(2) ""Consent"" means express permission, freely and voluntarily given by an identifiable individual, with full knowledge of the nature and purpose of the generation of an intimate image depicting the individual, where the consent:
+
+(a) is specific to the particular intimate image being generated;
+
+(b) is obtained before the generation of the intimate image; and
+
+(c) may be revoked at any time.
+
+(3) ""Counterfeit intimate image"" means a ""digital forgery"" as that term is defined in the Take It Down Act.
+
+(4) ""Covered platform"" means the same as that term is defined in Section 3 of the Take It Down Act, Public Law 119-12, 139 Stat. 59, codified at 47 U.S.C. 230 note.
+
+(5)(a) ""Distribute"" means to sell, exhibit, display, publish, provide, give, provide access to, or otherwise transfer a counterfeit intimate image, with or without consideration.
+
+(b) ""Distribute"" includes the generation of a counterfeit intimate image by a generation service and the subsequent provision of that counterfeit intimate image to the user.
+
+(6) ""Generate"" means to create, produce, compose, materially edit, or facilitate the creation of an intimate image through the use of artificial intelligence technology.
+
+(7) ""Generation service"" means a person that operates, maintains, or provides an interactive computer service that:
+
+(a) enables users to generate intimate images;
+
+(b) processes user image generation requests through servers, computer systems, or computing resources controlled by the service operator rather than solely on the user's local device; and
+
+(c) distributes generated intimate images to users through the service.
+
+(8) ""Identifiable individual"" means an individual who is recognizable as an actual human individual by the human individual's face, likeness, or other distinguishing characteristic, including a unique physical feature or other recognizable attribute.
+
+(9) ""Interactive computer service"" means the same as that term is defined in 47 U.S.C. Sec. 230(f)(2).
+
+(10) ""Intimate image"" means an ""intimate visual depiction"" as those terms are defined in the Take It Down Act.
+
+(11) ""Reasonable expectation of privacy"" means an individual's expectation that:
+
+(a) the individual's body will not be viewed, recorded, or depicted in an intimate image without the individual's knowledge and consent; and
+
+(b) an intimate image of the individual will not be generated, created, distributed, or manipulated without the individual's knowledge and consent.
+
+(12) ""Sexually explicit conduct"" means the same as that term is defined in 18 U.S.C. Sec. 2256(2)(A).
+
+(13) ""Take It Down Act"" means the Tools to Address Known Exploitation by Immobilizing Technological Deepfakes on Websites and Networks Act, Public Law 119-12, codified at 47 U.S.C. Sec. 230 note.
+
+Section 3. Section
+13-72b-201
+is enacted to read:
+
+Part 2. Generation Services
+
+13-72b-201
+(Effective 01/01/27). Unlawful distribution of non-consensual counterfeit intimate images.
+
+(1) The distribution of a counterfeit intimate image by a generation service without the consent of the identifiable individual depicted in the image is a violation of the individual's reasonable expectation of privacy.
+
+(2) A generation service may not distribute a counterfeit intimate image without first obtaining consent from the identifiable individual depicted in the counterfeit intimate image.
+
+(3) To obtain consent sufficient to meet the requirements of Subsection (2), a generation service shall implement and maintain a consent system that:
+
+(a) requires the identifiable individual depicted in the counterfeit intimate image to affirmatively provide consent before the counterfeit intimate image is distributed;
+
+(b) assures the identity of the individual providing consent with reasonable accuracy; and
+
+(c) maintains a record of the consent for a period of not less than seven years.
+
+(4) A generation service may not require an individual to disclose personally identifiable information beyond what is reasonably necessary to assure the individual's identity and obtain valid consent.
+
+Section 4. Section
+13-72b-202
+is enacted to read:
+
+13-72b-202
+(Effective 01/01/27). Civil liability for generation services.
+
+(1) A person, or the heirs of a deceased person, who has been injured by a violation recognized in Section 13-72b-201 may bring a civil action against the generation service that committed the violation.
+
+(2) If in an action described in Subsection (1) the court finds the defendant is violating or has violated any provision of Section 13-72b-201, the court shall:
+
+(a) enjoin the defendant from continuing the violation; and
+
+(b) order the defendant to remove or destroy any counterfeit intimate image distributed in violation of Section 13-72b-201 and all copies of the counterfeit intimate image within the defendant's possession or control.
+
+(3) It is not necessary that actual damages to the plaintiff be alleged or proved in an action under this section.
+
+(4) A plaintiff in an action under this section is entitled to recover:
+
+(a) actual damages sustained, if any, including damages for emotional distress;
+
+(b) punitive damages, if the violation is found to be willful, reckless, or malicious; and
+
+(c) reasonable attorney fees and costs.
+
+(5) Each distribution of a counterfeit intimate image depicting an identifiable individual without consent constitutes a separate violation.
+
+(6) The statute of limitations for a civil action under this section is the later of:
+
+(a) three years from the date the plaintiff discovered or reasonably should have discovered the violation; or
+
+(b) 10 years from the date of the violation.
+
+Section 5. Section
+13-72b-203
+is enacted to read:
+
+13-72b-203
+(Effective 01/01/27). Safe harbor for generation services.
+
+(1) A generation service is not liable under Section 13-72b-202 if the generation service demonstrates that:
+
+(a) the generation service does not hold itself out as providing services for creating counterfeit intimate images;
+
+(b) the generation service has implemented and maintains a written policy that:
+
+(i) prohibits the generation and distribution of non-consensual counterfeit intimate images;
+
+(ii) includes reasonable safeguards designed to prevent the creation of counterfeit intimate images; and
+
+(iii) includes procedures for responding to reports of violations;
+
+(c) the generation service acted in accordance with the policy described in Subsection (1)(b) with respect to the alleged violation;
+
+(d) the generation service published the policy described in Subsection (1)(b) in a clear and conspicuous location accessible to the public on the generation service's website or primary user interface;
+
+(e) the generation service published a general description of the reasonable safeguards described in Subsection (1)(b)(ii), which may describe technical measures in general terms without disclosing proprietary implementation details that could be exploited to circumvent the safeguards;
+
+(f) the generation service implemented and maintained a consent system that complies with Subsection 13-72b-201(3); and
+
+(g) upon receiving notice that a counterfeit intimate image was created or distributed without consent, the generation service took prompt action to prevent further distribution.
+
+(2) A generation service qualifies for the safe harbor under Subsection (1) even if a non-consensual counterfeit intimate image was distributed through the service if the generation service demonstrates that:
+
+(a) the generation service had no actual knowledge that the image was created or distributed without consent before receiving notice;
+
+(b) the generation service's consent system was operating as designed;
+
+(c) the generation service reasonably relied on information provided through the consent system; and
+
+(d) upon discovering the violation, the generation service took prompt action to prevent further distribution.
+
+(3) A generation service that has implemented and maintains a written policy and reasonable technical safeguards that categorically prevent the generation of intimate images by the service is not required to comply with the consent requirements in Subsections (1)(b), (1)(c), (1)(e), (1)(f), (2)(b), and (2)(c) to qualify for safe harbor protection under this section.
+
+(4) In determining whether a generation service qualifies for safe harbor protection under this section, the court shall, among other relevant factors, consider whether the generation service's safeguards and policies:
+
+(a) are consistent with widely accepted industry standards;
+
+(b) are regularly updated to address emerging technologies and methods for creating counterfeit intimate images;
+
+(c) include technical measures to detect and prevent the generation of counterfeit intimate images; and
+
+(d) include reasonable measures to ensure that users are not attempting to circumvent the safeguards.
+
+(5) A generation service may assert the safe harbor protections under this section by motion before trial and is not required to proceed to trial to establish eligibility for the safe harbor.
+
+Section 6. Section
+13-72b-204
+is enacted to read:
+
+13-72b-204
+(Effective 01/01/27). Heightened pleading standard for actions against generation services.
+
+(1) In any action brought under Section 13-72b-202 against a generation service, the complaint shall plead with particularity facts establishing that the generation service does not qualify for safe harbor protection under Section 13-72b-203.
+
+(2) To meet the pleading requirements of Subsection (1), the plaintiff shall include specific factual allegations, including dates, communications, and other evidence, demonstrating that the generation service does not qualify for safe harbor protection under Section 13-72b-203, including facts showing one or more of the following:
+
+(a) that the generation service holds itself out as providing services for creating counterfeit intimate images;
+
+(b) that the generation service failed to implement a written policy that:
+
+(i) prohibits the generation and distribution of non-consensual counterfeit intimate images;
+
+(ii) includes reasonable safeguards designed to prevent the creation of counterfeit intimate images; and
+
+(iii) includes procedures for responding to reports of violations;
+
+(c) that the generation service distributed a counterfeit intimate image depicting the plaintiff without requesting or obtaining the plaintiff's consent;
+
+(d) that the generation service had actual knowledge that a counterfeit intimate image was created or distributed without consent and failed to take prompt action to prevent further distribution; or
+
+(e) that the generation service intentionally designed the service to facilitate the creation of non-consensual counterfeit intimate images.
+
+(3) General or conclusory allegations that a generation service violated this part are insufficient to state a claim.
+
+(4) If a complaint fails to meet the pleading requirements of this section, the court shall dismiss the action without prejudice.
+
+(5) A generation service may bring a motion to dismiss under this section before filing an answer or other responsive pleading.
+
+(6) If the court grants a motion to dismiss under this section and the plaintiff files an amended complaint that again fails to meet the pleading requirements of this section, the court shall:
+
+(a) dismiss the action with prejudice; and
+
+(b) award the generation service reasonable attorney fees and costs incurred in bringing the motion to dismiss the amended complaint.
+
+Section 7. Section
+13-72b-205
+is enacted to read:
+
+13-72b-205
+(Effective 01/01/27). Transparency and reporting requirements.
+
+(1) A generation service shall take reasonable measures to inform users that:
+
+(a) distribution of non-consensual counterfeit intimate images is prohibited;
+
+(b) violations of this part may result in civil liability; and
+
+(c) the service provides procedures for reporting violations.
+
+(2) A generation service shall clearly and conspicuously provide to users procedures for reporting violations to the generation service.
+
+(3) A generation service shall publish in a clear and conspicuous location on the generation service's website or primary user interface:
+
+(a) the written policy required by Subsection 13-72b-203(1)(b); and
+
+(b) a general description of the safeguards implemented to prevent the generation of non-consensual counterfeit intimate images, which may describe technical measures in general terms without disclosing proprietary implementation details that could be exploited to circumvent the safeguards.
+
+Section 8. Section
+13-72b-301
+is enacted to read:
+
+Part 3. Covered Platforms
+
+13-72b-301
+(Effective 01/01/27). Unlawful distribution of non-consensual counterfeit intimate images on platforms.
+
+(1) A covered platform may not knowingly allow the distribution of a counterfeit intimate image without consent from the identifiable individual depicted in the counterfeit intimate image.
+
+(2) A covered platform knowingly allows the distribution of a counterfeit intimate image without consent if the covered platform:
+
+(a) receives notice under Section 13-72b-302 that a counterfeit intimate image has been distributed without consent; and
+
+(b) fails to comply with the takedown requirements in Section 13-72b-302.
+
+Section 9. Section
+13-72b-302
+is enacted to read:
+
+13-72b-302
+(Effective 01/01/27). Duty to remove -- Notice and takedown requirements.
+
+(1) A covered platform shall establish and implement notice and removal procedures that comply with the requirements established in Section 3(a) of the Take It Down Act.
+
+(2) The requirements described in Subsection (1) include:
+
+(a) establishing a mechanism for an individual depicted in a counterfeit intimate image to notify the covered platform that the image has been published on the covered platform without the individual's consent;
+
+(b) providing clear and conspicuous notice of the mechanism described in Subsection (2)(a);
+
+(c) upon receiving notice that meets the requirements established in the Take It Down Act, removing the reported counterfeit intimate image within 48 hours after receiving the notice; and
+
+(d) making reasonable efforts to identify and remove any identical copy of the counterfeit intimate image.
+
+(3) A covered platform that complies in good faith with the notice and takedown procedures required by this section is not liable under this chapter for actions taken in accordance with this section before receiving notice.
+
+Section 10. Section
+13-72b-303
+is enacted to read:
+
+13-72b-303
+(Effective 01/01/27). Civil liability for covered platforms.
+
+(1) A person, or the heirs of a deceased person, who has been injured by a violation of Section 13-72b-301 may bring a civil action against the covered platform that committed the violation.
+
+(2) If in an action described in Subsection (1) the court finds the defendant is violating or has violated any provision of Section 13-72b-301, the court shall:
+
+(a) enjoin the defendant from continued violation; and
+
+(b) order the defendant to remove or destroy any counterfeit intimate image distributed in violation of Section 13-72b-301 and all copies of the counterfeit intimate image within the defendant's possession or control.
+
+(3) It is not necessary that actual damages to the plaintiff be alleged or proved in an action under this section.
+
+(4) A plaintiff in an action under this section is entitled to recover:
+
+(a) actual damages sustained, if any, including damages for emotional distress;
+
+(b) punitive damages, if the violation is found to be willful, reckless, or malicious; and
+
+(c) reasonable attorney fees and costs.
+
+(5) Each failure to comply with the notice and takedown requirements established in Section 13-72b-302 after receiving notice of a counterfeit intimate image constitutes a separate violation of this chapter.
+
+(6) The statute of limitations for a civil action under this section is the later of:
+
+(a) three years from the date the plaintiff discovered or reasonably should have discovered the violation; or
+
+(b) 10 years from the date of the violation.
+
+Section 11. Section
+13-72b-304
+is enacted to read:
+
+13-72b-304
+(Effective 01/01/27). Safe harbor for covered platforms.
+
+(1) A covered platform is not liable under Section 13-72b-303 if the covered platform demonstrates that:
+
+(a) the covered platform implemented and maintained notice and removal procedures that comply with Section 13-72b-302; and
+
+(b) the covered platform acted in good faith in responding to notices of non-consensual counterfeit intimate images.
+
+(2) A covered platform qualifies for safe harbor protection under this section even if a non-consensual counterfeit intimate image appeared on the platform if the covered platform demonstrates that:
+
+(a) the covered platform had no actual knowledge of the image before receiving notice under Section 13-72b-302; and
+
+(b) upon receiving notice, the covered platform complied with the takedown requirements in Section 13-72b-302.
+
+(3) In determining whether a covered platform acted in good faith in responding to a notice of a non-consensual counterfeit intimate image, the court shall consider:
+
+(a) the size and resources of the covered platform;
+
+(b) the volume of content distributed on the platform;
+
+(c) the effectiveness of the platform's proactive measures; and
+
+(d) whether the platform's measures are consistent with widely accepted industry standards.
+
+(4) A covered platform may establish the safe harbor protections under this section by motion to dismiss or motion for summary judgment.
+
+(5) If a court determines that a covered platform has established safe harbor protection under this section on a motion to dismiss or motion for summary judgment, the court shall:
+
+(a) dismiss the action or grant summary judgment in favor of the covered platform; and
+
+(b) award the covered platform reasonable attorney fees and costs.
+
+Section 12. Section
+13-72b-305
+is enacted to read:
+
+13-72b-305
+(Effective 01/01/27). Heightened pleading standard for actions against covered platforms.
+
+(1) In any action brought under Section 13-72b-303 against a covered platform, the complaint shall plead with particularity facts establishing that the covered platform does not qualify for safe harbor protection under Section 13-72b-304.
+
+(2) To meet the pleading requirements of Subsection (1), the plaintiff shall include specific factual allegations demonstrating that the covered platform does not qualify for safe harbor protection under Section 13-72b-304, including facts showing one or more of the following:
+
+(a) that the covered platform failed to implement notice and removal procedures that comply with Section 13-72b-302;
+
+(b) that the covered platform failed to act in good faith in responding to notices of non-consensual counterfeit intimate images;
+
+(c) if the plaintiff provided notice under Section 13-72b-302:
+
+(i) the specific date and method by which notice was provided;
+
+(ii) the content of the notice provided;
+
+(iii) the covered platform's response or failure to respond; and
+
+(iv) facts establishing that the covered platform failed to comply with the takedown requirements in Section 13-72b-302; or
+
+(d) if the plaintiff did not provide notice under Section 13-72b-302:
+
+(i) facts establishing that the covered platform had actual knowledge of the non-consensual counterfeit intimate image before the plaintiff provided notice; and
+
+(ii) facts establishing that the covered platform failed to take reasonable steps to remove the image within 48 hours after obtaining actual knowledge.
+
+(3) General or conclusory allegations that a covered platform violated this part are insufficient to state a claim.
+
+(4) If a complaint fails to meet the pleading requirements of this section, the court shall dismiss the action without prejudice.
+
+(5) A covered platform may bring a motion to dismiss under this section before filing an answer or other responsive pleading.
+
+(6) If the court grants a motion to dismiss under this section and the plaintiff files an amended complaint that again fails to meet the pleading requirements of this section, the court shall:
+
+(a) dismiss the action with prejudice; and
+
+(b) award the covered platform reasonable attorney fees and costs incurred in bringing the motion to dismiss the amended complaint.
+
+Section 13. Section
+13-72b-306
+is enacted to read:
+
+13-72b-306
+(Effective 01/01/27). Relationship to federal law.
+
+(1) This part does not expand or modify the notice and takedown requirements established in the Take It Down Act.
+
+(2) This part does not alter, modify, or limit Section 230 of the Communications Decency Act, 47 U.S.C. Sec. 230, and may not be construed to impose liability on a covered platform for acting as the publisher or speaker of information provided by another information content provider.
+
+Section 14. Section
+13-72b-401
+is enacted to read:
+
+Part 4. Severability
+
+13-72b-401
+(Effective 01/01/27). Severability.
+
+(1) If any provision of this chapter or the application of any provision to any person or circumstance is held invalid by a final decision of a court of competent jurisdiction, the remainder of this chapter shall be given effect without the invalid provision or application.
+
+(2) The provisions of this chapter are severable.
+
+Section 15. Section
+13-72c-101
+is enacted to read:
+
+CHAPTER 72c. Digital Content Provenance Standards Act
+
+Part 1. General Provisions
+
+13-72c-101
+(Effective 01/01/27). Definitions.
+
+As used in this chapter:
+
+(1) ""Artificial intelligence"" means a machine-based system that makes predictions, recommendations, or decisions influencing real or virtual environments.
+
+(2) ""Capture device"" means a device that can record photographs, audio, or video content, including a video camera, a still photography camera, a mobile phone with a built-in camera or microphone, or a voice recorder.
+
+(3)(a) ""Capture device manufacturer"" means a person who produces a capture device for sale in the state.
+
+(b) ""Capture device manufacturer"" does not include a person exclusively engaged in the assembly of a capture device.
+
+(4) ""Compliant system provenance data"" means system provenance data that is compliant with widely adopted specifications of an established standards-setting body.
+
+(5)(a) ""Covered provider"" means a person that creates, codes, or otherwise produces a generative artificial intelligence system that:
+
+(i) has over 1,000,000 monthly visitors or users; and
+
+(ii) is publicly accessible within the geographic boundaries of the state.
+
+(b) ""Covered provider"" does not include a person that creates, codes, or otherwise produces a generative artificial intelligence system that is used exclusively for the person's internal business operations and is not made publicly accessible.
+
+(6) ""Digital signature"" means a cryptography-based method that identifies the user or entity that attests to the information provided in the signed section.
+
+(7) ""Generative artificial intelligence system"" means an artificial intelligence system that can generate derived synthetic content, including text, images, video, or audio, that emulates the structure and characteristics of the system's training data.
+
+(8)(a) ""Large online platform"" means a public-facing social media platform, mass messaging platform, or stand-alone search engine that distributes content to users who did not create or collaborate in creating the content and that exceeded 2,000,000 unique monthly users during the 12 months.
+
+(b) ""Large online platform"" does not include:
+
+(i) a broadband internet access service, as defined in 47 C.F.R. Sec. 8.1(b); or
+
+(ii) a telecommunications service, as defined in 47 U.S.C. Sec. 153.
+
+(9) ""Latent"" means present but not manifest.
+
+(10) ""Manifest"" means easily perceived, understood, or recognized by a natural person.
+
+(11) ""Mass messaging platform"" means a direct messaging platform that allows users to distribute content to more than 100 users simultaneously.
+
+(12) ""Metadata"" means structural or descriptive information about data.
+
+(13) ""Personal information"" means the same as that term is defined in Section 13-61-101.
+
+(14) ""Provenance data"" means data that is embedded into digital content, or that is included in the digital content's metadata, for the purpose of verifying the digital content's authenticity, origin, or history of modification.
+
+(15) ""System provenance data"" means provenance data that is not reasonably capable of being associated with a particular user and that contains:
+
+(a) information regarding the type of device, system, or service that was used to generate a piece of digital content; or
+
+(b) information related to content authenticity.
+
+(16) ""User"" means a Utah resident who accesses, interacts with, or uses an interactive computer service, platform, generation service, generative artificial intelligence system, or capture device.
+
+(17) ""User interface"" means the method by which an individual interacts with, controls, or receives information from a computer, software application, website, or electronic device.
+
+Section 16. Section
+13-72c-201
+is enacted to read:
+
+Part 2. Content Provenance Standards and Requirements
+
+13-72c-201
+(Effective 01/01/27). Requirements for large online platforms.
+
+(1) A large online platform shall:
+
+(a) detect whether compliant system provenance data is embedded into or attached to content distributed on the large online platform;
+
+(b) provide a user interface to disclose the availability of system provenance data; and
+
+(c) allow a user to inspect all available compliant system provenance data in an easily accessible manner:
+
+(i) directly through the large online platform's user interface described in Subsection (1)(b);
+
+(ii) by allowing the user to download the content's compliant system provenance data; or
+
+(iii) by providing a link to the content's system provenance data displayed on an internet website or in another application provided either by the large online platform or a third party.
+
+(2) A large online platform may not, to the extent technically feasible, knowingly strip any system provenance data or digital signature that is compliant with widely adopted specifications adopted by an established standards-setting body from content uploaded or distributed on the large online platform.
+
+Section 17. Section
+13-72c-202
+is enacted to read:
+
+13-72c-202
+(Effective 01/01/27). Requirements for capture devices.
+
+(1) A capture device manufacturer shall include a latent disclosure in content captured by the capture device that conveys:
+
+(a)(i) the name of the capture device manufacturer; or
+
+(ii) digital signatures sufficient to prove whether the content was created using a type of capture device; and
+
+(b) the time and date of the content's creation or alteration.
+
+(2) A capture device manufacturer may provide a user with the option to disable the latent disclosure on a capture device required in Subsection (1).
+
+(3) A capture device manufacturer shall comply with this section only to the extent technically feasible and compliant with widely adopted specifications adopted by an established standards-setting body.
+
+(4) This section applies to any capture device a capture device manufacturer produces for sale in the state on or after January 1, 2028.
+
+Section 18. Section
+13-72c-203
+is enacted to read:
+
+13-72c-203
+(Effective 01/01/27). User disclosures.
+
+A covered provider shall include a latent disclosure in image, video, or audio content, or content that is any combination of image, video, or audio, created or substantially modified by the covered provider's generative artificial intelligence system that meets the following criteria:
+
+(1) to the extent that it is technically feasible and reasonable, the disclosure conveys the following information, either directly or through a link to a permanent internet website:
+
+(a) the time and date of the content's creation or alteration; and
+
+(b) either:
+
+(i) the name of the capture device manufacturer; or
+
+(ii) digital signatures sufficient to prove whether the content was created or substantially altered using a generative artificial intelligence system; and
+
+(2) the disclosure is consistent with widely accepted industry standards.
+
+Section 19. Section
+13-72c-301
+is enacted to read:
+
+Part 3. Enforcement
+
+13-72c-301
+(Effective 01/01/27). Enforcement -- Civil liability.
+
+(1) The Division of Consumer Protection shall administer and enforce the provisions of Part 2, Content Provenance Standards and Requirements in accordance with Chapter 2, Division of Consumer Protection.
+
+(2) In addition to the division's enforcement powers under Chapter 2, Division of Consumer Protection:
+
+(a) the division director may impose an administrative fine of up to $2,500 for each violation of this chapter; and
+
+(b) the division may bring an action in a court of competent jurisdiction to enforce a provision of this chapter.
+
+(3) In a court action by the division to enforce a provision of this chapter, the court may:
+
+(a) declare that an act or practice violates a provision of this chapter;
+
+(b) issue an injunction for a violation of this chapter;
+
+(c) order disgorgement of money received in violation of this chapter;
+
+(d) order payment of disgorged money to an injured purchaser or consumer;
+
+(e) impose a fine of up to $2,500 for each violation of this chapter; or
+
+(f) award other relief that the court determines reasonable and necessary.
+
+(4) If a court awards judgment or injunctive relief to the division, the court shall award the division:
+
+(a) reasonable attorney fees;
+
+(b) court costs; and
+
+(c) investigative fees.
+
+(5) A court may impose a civil penalty of no more than $5,000 for each violation of an administrative or court order issued for a violation of this chapter.
+
+(6) The attorney general may bring a civil action on behalf of the division to collect a civil penalty imposed under this section.
+
+(7) The division shall deposit all fines and civil penalties collected under this section into the Consumer Protection Education and Training Fund created in Section 13-2-8.
+
+(8) Nothing in this chapter shall displace any other available remedies or rights authorized under the laws of this state or the United States.
+
+Section 20. Section
+63A-16-215
+is enacted to read:
+
+63A-16-215
+(Effective 01/01/27). Government websites and applications.
+
+(1) The chief information officer shall make rules, in accordance with Title 63G, Chapter 3, Utah Administrative Rulemaking Act, establishing standards for digital content on a webpage of a state agency that the public can access to facilitate a transaction or obtain a service if the chief information officer determines there is a substantial risk that fraudulent or misleading media could cause harm to a resident of the state interacting with the state agency.
+
+(2) The standards required by Subsection (1) shall require a digitally accessible provenance record containing provenance information for digital content captured, created, or edited that includes:
+
+(a) the identification of:
+
+(i) the type of software or tool used; or
+
+(ii) the specific tool used;
+
+(b) the date of creation;
+
+(c) a content identifier; and
+
+(d) the previous content identifiers, if applicable.
+
+(3) This section does not apply to digital content created before January 1, 2027.
+
+Section 21.
+Effective Date.
+
+This bill takes effect on January 1, 2027.
+
+Copyright © 2026 State Net
+"

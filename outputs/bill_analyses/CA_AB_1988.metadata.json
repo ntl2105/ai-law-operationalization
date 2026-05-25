@@ -1,0 +1,25 @@
+{
+  "bill_id": "CA AB 1988",
+  "row_number": 5,
+  "year": 2025,
+  "source_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1988",
+  "model": "gpt-5.2",
+  "generated_at_unix": 1779110872,
+  "row": {
+    "state": "CA",
+    "bill_id": "CA AB 1988",
+    "year": "2025",
+    "status_flags": "Passed 1st; Passed 2nd; Enacted",
+    "status_passed_1st": "TRUE",
+    "status_passed_2nd": "TRUE",
+    "status_enacted": "TRUE",
+    "version_label": "As amended 4/14/2026",
+    "multistate_summary_full": "As amended 4/14/2026: Creates the Preventing AI User Self Endangerment (PAUSE) Act, requiring a companion chatbot operator to adopt and make publicly available policies and protocols for identifying and responding to crisis expressions by users. Requires that upon detection of a credible crisis expression, the chatbot should notify the user that a second credible crisis will trigger a pause in services, with communication to the user about resources to assist the user. Requires an operator to pause services for a second credible crisis expression within 72 hours until review from a human moderator.",
+    "actions_count": "Show All (15)",
+    "source_tracker": "MultiState",
+    "raw_entry": "CA AB 1988 2025 Passed 1st Passed 2nd Enacted Summary: As amended 4/14/2026: Creates the Preventing AI User Self Endangerment (PAUSE) Act, requiring a companion chatbot operator to adopt and make publicly available policies and protocols for identifying and responding to crisis expressions by users. Requires that upon detection of a credible crisis expression, the chatbot should notify the user that a second credible crisis will trigger a pause in services, with communication to the user about resources to assist the user. Requires an operator to pause services for a second credible crisis expression within 72 hours until review from a human moderator. Actions: Show All (15)",
+    "to_review": "yes",
+    "reason_for_review": "Companion chatbot operator crisis-response protocols for self-harm expressions and human review; strong operator accountability opportunity.",
+    "post_review_notes": ""
+  }
+}

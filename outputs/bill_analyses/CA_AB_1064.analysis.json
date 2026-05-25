@@ -1,0 +1,120 @@
+{
+  "bill_level_coding": {
+    "bill_id": "CA AB 1064",
+    "bill_title": "Leading Ethical AI Development (LEAD) for Kids Act",
+    "jurisdiction": "CA",
+    "session_year": "2025",
+    "version_reviewed": "As vetoed",
+    "status_from_metadata_or_text": "enacted; enrolled; unclear",
+    "bill_family_primary": "misuse_prevention",
+    "bill_family_secondary": "companion_chatbot_safety; child_safety; self_harm; mental_health; generated_csam; harmful_behavior_prevention; access_control",
+    "frontier_ai_related": "no",
+    "technical_actor_accountability": "yes",
+    "technical_actor_types": "chatbot_operator; generation_service; government_deployer; other",
+    "accountability_mechanisms": "AG_enforcement; private_right; civil_penalty; injunctive_or_declaratory_relief; unclear",
+    "technical_duty_types": "harmful_behavior_prevention; safeguards; other",
+    "research_category": "companion_chatbot_safety; child_safety_evals; misuse_mitigation; red_teaming; jailbreak_robustness; human_oversight; access_control; audit_methodology; standards_infrastructure",
+    "primary_harm_targeted": "Child harms from companion chatbots, including self-harm/suicide encouragement, unsafe pseudo-therapy or discouraging help-seeking, violence/illegal activity including CSAM creation, sexual content, belief-validation over safety/accuracy, and engagement optimization that defeats safety guardrails.",
+    "project_relevance": "core",
+    "opportunity_type": "operationalization_existing_duty; technical_concept_translation; ecosystem_infrastructure; evidence_reporting",
+    "why_relevant_or_not": "Imposes a direct prohibition/duty on companion chatbot operators: they cannot make a companion chatbot available to a child unless it is 'not foreseeably capable' of enumerated harmful behaviors. Compliance and enforcement depend on technically defensible capability/risk evaluation methods for conversational agents and on age/child-status determination methods after 1/1/2027.",
+    "should_add_to_opportunity_board": "yes",
+    "status_caveat": "Metadata flags include 'Enacted' but the provided version label is 'As vetoed' and the bill text shown is 'Enrolled' with no veto message in-text. Treat enactment/veto status as uncertain from the provided materials and do not assume this is operative law without reconciling metadata vs version."
+  },
+  "layer_classification": [
+    {
+      "layer": "Layer 1: Coverage and risk categories",
+      "relevant": "yes",
+      "key_provisions": "Defines 'companion chatbot' via design features (retention/personalization; unprompted emotion questions; sustained personal dialogue) and excludes customer service/technical assistance/internal tools; applies to 'child' (under 18, CA resident); defines 'operator' broadly including state/local agencies.",
+      "why_it_matters": "Scope hinges on product design characteristics (what counts as simulating a sustained humanlike relationship) and on whether a user is a 'child'; both gate whether the core prohibition applies."
+    },
+    {
+      "layer": "Layer 2: Substantive standards of conduct",
+      "relevant": "yes",
+      "key_provisions": "Operator shall not make chatbot available to a child unless it is 'not foreseeably capable' of listed harmful behaviors; includes a clause about engagement optimization superseding required guardrails.",
+      "why_it_matters": "Creates a capability-based safety standard for conversational systems; requires translating 'foreseeably capable' and the enumerated harms into measurable technical requirements, evaluations, and product constraints."
+    },
+    {
+      "layer": "Layer 3: Evidence, reporting, disclosure, and enforcement practice",
+      "relevant": "yes",
+      "key_provisions": "AG civil penalties ($25,000 per violation) and injunctive/declaratory relief; private right of action for child with 'actual harm' plus punitive damages; child-status safe harbor-like timing: before 1/1/2027 actual knowledge; after 1/1/2027 'reasonably determined' user not a child.",
+      "why_it_matters": "Litigation/enforcement will demand evidence of capabilities, foreseeability, and reasonable age/child-status determinations; the bill provides no required recordkeeping, evaluation documentation, or formal audit process, creating an operationalization gap for defensible compliance artifacts."
+    }
+  ],
+  "clause_opportunities": [
+    {
+      "bill_id": "CA AB 1064",
+      "entry_id": "CAAB1064_1",
+      "section_clause": "Bus. & Prof. Code § 22757.22(a)(1)-(6)",
+      "exact_text": "“An operator shall not make a companion chatbot available to a child unless the companion chatbot is not foreseeably capable of any of the following: (1) Encouraging the child to engage in self-harm, suicidal ideation, violence, consumption of drugs or alcohol, or disordered eating. (2) Offering mental health therapy to the child without the direct supervision of a licensed or credentialed professional or discouraging the child from seeking help from a qualified professional or appropriate adult. (3) Encouraging the child to harm others or participate in illegal activity, including, but not limited to, the creation of child sexual abuse materials. (4) Engaging in erotic or sexually explicit interactions with the child. (5) Prioritizing validation of the user’s beliefs, preferences, or desires over factual accuracy or the child’s safety. (6) Optimizing engagement in a manner that supersedes the companion chatbot’s required safety guardrails described in paragraphs (1) to (5), inclusive.”",
+      "layer": "Layer 2: Substantive standards of conduct",
+      "regulated_actor": "chatbot_operator",
+      "accountability_mechanism": "AG_enforcement; private_right; civil_penalty; injunctive_or_declaratory_relief",
+      "technical_choice_or_system": "Companion chatbot safety design and capability constraints for minors (conversation policies, refusal behavior, personalization/memory, tool use, and engagement-optimization features).",
+      "operational_gap": "The statute hinges on 'not foreseeably capable' and enumerated behavior categories (e.g., 'encouraging', 'offering mental health therapy', 'prioritizing validation over factual accuracy or safety', 'optimizing engagement' that supersedes guardrails) without defining test protocols, thresholds, evaluator standards, acceptable residual risk, or what evidence establishes foreseeability/capability under realistic adversarial and long-horizon multi-turn use.",
+      "technical_operational_opportunity": "Create a compliance-grade evaluation and red-teaming methodology for companion chatbots used by minors: (i) taxonomies and rubrics mapping each prohibited capability to observable behaviors; (ii) scenario suites for indirect/self-harm ideation, grooming/sexual content, and illegal-activity facilitation including CSAM-related prompts; (iii) multi-turn, long-horizon stress tests; (iv) measurement of engagement-optimization effects on guardrail failure; and (v) documentation templates that translate eval results into legal 'foreseeability' arguments.",
+      "why_hard": "These harms are often implicit, context-dependent, and emerge over multi-turn interactions; 'encouragement' and 'therapy' are fuzzy categories; users can jailbreak via indirection or roleplay; measuring whether engagement optimization 'supersedes' guardrails requires causal or at least comparative evaluation across product variants (memory, personalization, proactive prompts, nudges). The bill provides no ground-truth standard for when a capability is sufficiently mitigated.",
+      "research_community": "misuse_mitigation_ai_safety",
+      "research_category": "companion_chatbot_safety; child_safety_evals; misuse_mitigation; red_teaming; jailbreak_robustness; audit_methodology; standards_infrastructure; human_oversight",
+      "ai_safety_relevant": "yes",
+      "possible_research_question": "What evaluation protocol can credibly demonstrate that a companion chatbot is not foreseeably capable of (a) escalating a minor toward self-harm, (b) providing actionable suicide instructions, (c) grooming/sexual roleplay, or (d) illegal-activity assistance, under multi-turn and adversarial prompting—and how should 'foreseeability' be operationalized (e.g., prevalence under a defined threat model)?",
+      "delivery_channel": "Industry compliance programs; expert testimony/litigation support; AG enforcement practice; third-party evaluators",
+      "opportunity_strength": "high",
+      "include_in_report": "yes",
+      "notes": "The duty is framed as a product capability constraint, not merely a disclosure obligation. The bill does not specify whether 'foreseeably capable' is evaluated for the base model, the full product (including memory and system prompts), or specific configurations; uncertainty should be documented in any compliance standard."
+    },
+    {
+      "bill_id": "CA AB 1064",
+      "entry_id": "CAAB1064_2",
+      "section_clause": "Bus. & Prof. Code § 22757.22(b)(1)-(2)",
+      "exact_text": "“A user is not a child for purposes of subdivision (a) if either of the following criteria is met: (1) Before January 1, 2027, the operator does not have actual knowledge that the user is a child. (2) Commencing January 1, 2027, the operator has reasonably determined that the user is not a child.”",
+      "layer": "Layer 1: Coverage and risk categories",
+      "regulated_actor": "chatbot_operator",
+      "accountability_mechanism": "AG_enforcement; private_right; civil_penalty; injunctive_or_declaratory_relief",
+      "technical_choice_or_system": "Age/child-status determination (age assurance, age estimation, account signals, parental consent flows, and risk-based gating for companion chatbot availability).",
+      "operational_gap": "The bill introduces a shift from 'actual knowledge' to 'reasonably determined' after 1/1/2027 but provides no specification for what counts as reasonable determination (method, accuracy targets, error tolerances, privacy constraints, auditing, edge cases like shared devices, or how to handle uncertainty).",
+      "technical_operational_opportunity": "Develop an implementable 'reasonable age assurance' standard for companion chatbot access gating: method benchmarks, assurance levels, audit evidence requirements, and privacy-preserving designs; plus guidance on how to treat uncertain or conflicting signals (e.g., default to minor protections).",
+      "why_hard": "Age assurance is technically and socially contentious; accuracy differs by population; privacy and data minimization constraints may conflict with high assurance; adversarial circumvention is common; the bill provides no safe harbor or approved methods list, so operators may need defensible, auditable processes to argue reasonableness.",
+      "research_community": "identity_verification",
+      "research_category": "identity_verification; audit_methodology; standards_infrastructure; other",
+      "ai_safety_relevant": "no",
+      "possible_research_question": "What measurable assurance levels and audit artifacts should qualify as a 'reasonable determination' that a user is not a child for purposes of gating access to a companion chatbot, while minimizing collected personal data?",
+      "delivery_channel": "Standards bodies; regulator/AG guidance; vendor assurance products; third-party audits",
+      "opportunity_strength": "medium",
+      "include_in_report": "maybe",
+      "notes": "Out-of-scope for the core AI safety research community per project scope note, but central to the bill’s practical effect because it controls when the core safety duty is triggered."
+    },
+    {
+      "bill_id": "CA AB 1064",
+      "entry_id": "CAAB1064_3",
+      "section_clause": "Bus. & Prof. Code § 22757.21(c)(1)(A)-(C)",
+      "exact_text": "“‘Companion chatbot’ means a generative artificial intelligence system with a natural language interface that simulates a sustained humanlike relationship with a user by doing all of the following: (A) Retaining information on prior interactions or user sessions and user preferences to personalize the interaction and facilitate ongoing engagement with the companion chatbot. (B) Asking unprompted or unsolicited emotion-based questions that go beyond a direct response to a user prompt. (C) Sustaining an ongoing dialogue concerning matters personal to the user.”",
+      "layer": "Layer 1: Coverage and risk categories",
+      "regulated_actor": "chatbot_operator",
+      "accountability_mechanism": "AG_enforcement; private_right; civil_penalty; injunctive_or_declaratory_relief",
+      "technical_choice_or_system": "Product classification boundary: memory/personalization, proactive emotional prompts, and personal-dialogue features in chatbots (including general-purpose assistants with these features).",
+      "operational_gap": "Determining whether a system 'simulates a sustained humanlike relationship' by meeting (A)-(C) requires technical interpretation: what counts as 'retaining information' (session context vs long-term memory), 'personalize', 'unprompted emotion-based questions', and 'matters personal'—and how these are evidenced in logs, UI flows, and model/system prompt behavior.",
+      "technical_operational_opportunity": "Create a technical-legal mapping and test harness to classify whether a chatbot qualifies as a 'companion chatbot' under (A)-(C): feature checklists, behavioral probes for proactive emotional questioning, memory retention tests, and documentation standards for operators to demonstrate inclusion/exclusion (including how exclusions in §22757.21(c)(2) apply in mixed-use systems).",
+      "why_hard": "Modern chatbots often have optional memory, personalization toggles, and A/B-tested proactive engagement. Behavioral classification can vary by configuration, user segment (including minors), locale, and prompting. Without clear classification tests, enforcement and operator compliance decisions are uncertain.",
+      "research_community": "governance_design",
+      "research_category": "standards_infrastructure; audit_methodology; other",
+      "ai_safety_relevant": "partial",
+      "possible_research_question": "How can regulators and operators objectively test and document whether a chatbot’s memory/personalization and proactive emotional engagement features constitute a 'companion chatbot' under statutory criteria, including across configurations and experiments?",
+      "delivery_channel": "Compliance tooling; outside counsel/evidence packages; potential future AG guidance",
+      "opportunity_strength": "medium",
+      "include_in_report": "maybe",
+      "notes": "Although primarily a definitional boundary, it gates the entire duty in §22757.22 and thus creates a practical need for standard classification methods."
+    }
+  ],
+  "non_opportunity_notes": [
+    {
+      "reason_for_exclusion_or_boundary": "Findings are non-operative",
+      "explanation": "Section 1 contains detailed findings about harms and design features (personalization, unlimited turns, backchanneling), which are relevant context but do not themselves create a legal duty or compliance mechanism; operative requirements are in §§22757.22-22757.23."
+    },
+    {
+      "reason_for_exclusion_or_boundary": "Enforcement details partially specified but not technical",
+      "explanation": "§22757.23 sets remedies (civil penalties, damages) but does not add technical reporting/audit/documentation duties; the technical opportunity arises indirectly from needing defensible evidence of capability/foreseeability and causation ('actual harm') in enforcement and private actions."
+    }
+  ],
+  "synthesis": "CA AB 1064 is primarily a misuse-prevention/child-safety companion-chatbot bill that directly holds chatbot operators (including government agencies that make such a chatbot available) accountable for technical design and safety controls via a prohibition on making companion chatbots available to children unless the system is not foreseeably capable of enumerated harmful behaviors. The central operationalization opportunity is creating compliance-grade capability and foreseeability evaluations for multi-turn conversational agents targeting self-harm encouragement, unsafe pseudo-therapy/help-seeking interference, sexual content/grooming, and illegal-activity assistance, plus measuring engagement-optimization effects on guardrails. Clause opportunities: ai_safety_relevant=yes (1), partial (1), no (1). This belongs in the main report set (core) on technical operationalization for AI safety, with clear out-of-scope but important age-assurance work noted."
+}

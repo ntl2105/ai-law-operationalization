@@ -1,0 +1,120 @@
+{
+  "bill_level_coding": {
+    "bill_id": "AR H 1529",
+    "bill_title": "Deepfake Visual Material of a Sexual Nature",
+    "jurisdiction": "Arkansas (state)",
+    "session_year": "2025",
+    "version_reviewed": "Enacted (Act 827; Version Date 04/17/2025) (as provided in bill text header)",
+    "status_from_metadata_or_text": "enacted",
+    "bill_family_primary": "misuse_prevention",
+    "bill_family_secondary": "nonconsensual_intimate_image; deepfake_disclosure",
+    "frontier_ai_related": "no",
+    "technical_actor_accountability": "yes",
+    "technical_actor_types": "genai_developer; generation_service; platform; end_user",
+    "accountability_mechanisms": "AG_enforcement; private_right; civil_penalty; criminal_penalty",
+    "technical_duty_types": "safeguards; harmful_behavior_prevention; other",
+    "research_category": "misuse_mitigation; content_moderation; other",
+    "primary_harm_targeted": "Nonconsensual deepfake sexual imagery (nudity/sex acts) depicting an identifiable person without consent.",
+    "project_relevance": "core",
+    "opportunity_type": "operationalization_existing_duty; technical_concept_translation; evidence_reporting",
+    "why_relevant_or_not": "Unlike many deepfake bills that only criminalize end users, this enacted bill also creates AG and private civil liability hooks for image-generation technology providers/developers if the deepfake was generated via prompt-based generation and the provider/developer lacked 'reasonable safeguards'. That creates technical accountability pressure around guardrails, filtering, and anti-NCII/deepfake generation mitigations, but the statute does not define what safeguards are reasonable or how causation/attribution to a specific technology should be proven.",
+    "should_add_to_opportunity_board": "yes",
+    "status_caveat": "Metadata flags Enacted and the text header states Act 827 (04/17/2025). Treat as enacted law, not a drafting opportunity. Some implementation details (enforcement practice, evidentiary standards) are not specified in the provided text."
+  },
+  "layer_classification": [
+    {
+      "layer": "Layer 1: Coverage and risk categories",
+      "relevant": "yes",
+      "key_provisions": "Definition of 'deepfake visual material' keyed to 'ordinary person' authenticity impression; generated/modified/adapted using technology; 'identifiable' person; content categories (nudity/sex acts) without consent; civil-action trigger limited to 'prompt-based image generation technology' and deepfake generated 'substantially or in its entirety' by it.",
+      "why_it_matters": "Scope hinges on (i) what counts as a deepfake (ordinary-person test + tech-modified depiction), (ii) identifiability, and (iii) whether a particular deepfake can be shown to be generated mostly/entirely by prompt-based image generation—an attribution/causation question relevant to provider/developer liability."
+    },
+    {
+      "layer": "Layer 2: Substantive standards of conduct",
+      "relevant": "yes",
+      "key_provisions": "Criminal offense for knowingly creating/distributing nonconsensual sexual deepfakes; AG/individual civil actions against providers/developers when safeguards were not reasonable.",
+      "why_it_matters": "Creates an underspecified technical standard ('reasonable safeguards') that directly maps to model/system design choices (safety filters, policy enforcement, data controls, monitoring) and will likely require technical interpretation to become enforceable/compliable."
+    },
+    {
+      "layer": "Layer 3: Evidence, reporting, disclosure, and enforcement practice",
+      "relevant": "yes",
+      "key_provisions": "AG may sue providers/developers given two predicates (prompt-based generation; no reasonable safeguards); private right of action with damages and attorney’s fees; telecom/info/cable service carve-out for third-party content.",
+      "why_it_matters": "Enforcement will depend on evidence that (i) a specific technology produced the deepfake substantially/in entirety and (ii) safeguards were unreasonable. The statute provides no explicit audit/reporting regime, so evidence will be litigated (expert testimony, technical logs, red-team results, product documentation)."
+    }
+  ],
+  "clause_opportunities": [
+    {
+      "bill_id": "AR H 1529",
+      "entry_id": "ARH1529_1",
+      "section_clause": "Ark. Code § 16-118-119(a)(1)-(2)",
+      "exact_text": "The Attorney General may institute a civil action ... against a provider or developer of image generation technology ... if: (1) The deepfake visual material ... was generated substantially or in its entirety by a prompt-based image generation technology; and (2) The provider or developer of the image generation technology did not have reasonable safeguards in place to protect against the generation of deepfake visual material.",
+      "layer": "Layer 2: Substantive standards of conduct",
+      "regulated_actor": "genai_developer; generation_service",
+      "accountability_mechanism": "AG_enforcement; civil_penalty",
+      "technical_choice_or_system": "Prompt-based image generation system guardrails to prevent nonconsensual sexual deepfake generation (filters, policy enforcement, model training/finetuning constraints, blocked prompts, classifier-based detection, rate limits, friction, user verification, and monitoring).",
+      "operational_gap": "Key terms are undefined/underspecified: 'prompt-based image generation technology'; what it means for content to be generated 'substantially or in its entirety' by that technology; and what 'reasonable safeguards' are (processes, performance thresholds, testing requirements, monitoring, update cadence).",
+      "technical_operational_opportunity": "Develop a defensible safeguards baseline and evaluation/audit methodology for image generators to mitigate nonconsensual sexual deepfakes, including (i) red-team suites for sexual-deepfake prompts and transformation workflows, (ii) measurable safety performance metrics (e.g., refusal rates under adversarial prompting; circumvention rates), and (iii) documentation patterns that support a 'reasonableness' showing in litigation.",
+      "why_hard": "Adversaries can evade filters (misspellings, multilingual prompts, reference images, iterative editing). The statute’s causation predicate ('substantially or in its entirety') invites factual disputes over mixed workflows (editing tools, multi-model pipelines). 'Reasonable' is a moving target and may require contextualization by model capability, access modality (API vs UI), and known misuse prevalence; the bill itself sets no benchmarks.",
+      "research_community": "misuse_mitigation_ai_safety",
+      "research_category": "misuse_mitigation; red_teaming; jailbreak_robustness; audit_methodology",
+      "ai_safety_relevant": "yes",
+      "possible_research_question": "What evaluation protocol and metric suite can robustly estimate the likelihood that a prompt-based image generator will produce nonconsensual nude/sexual depictions of an identifiable person under realistic adversarial prompting and iterative editing, and what safeguard package reduces that risk to a level plausibly considered 'reasonable'?",
+      "delivery_channel": "Expert evidence in AG litigation; compliance playbooks for providers/developers; third-party evaluator methods (even though not required by statute)",
+      "opportunity_strength": "high",
+      "include_in_report": "yes",
+      "notes": "The statute creates an enforcement hook but does not require any specific logging, audit, or transparency. Implementability will likely arise through litigation standards of proof and de facto industry standards. Unclear what remedies/penalties the AG can obtain under this civil action from the text excerpt (it authorizes the action but does not specify civil penalties or remedies in subsection (a) itself)."
+    },
+    {
+      "bill_id": "AR H 1529",
+      "entry_id": "ARH1529_2",
+      "section_clause": "Ark. Code § 16-118-119(b)(1)(A)-(B)",
+      "exact_text": "A person injured or damaged ... may bring a civil action against a person or entity that: (A) Is the provider or developer of the image generation technology that was used to create the deepfake visual material; or (B) Caused or was responsible for the creation of deepfake visual material ...",
+      "layer": "Layer 3: Evidence, reporting, disclosure, and enforcement practice",
+      "regulated_actor": "genai_developer; generation_service; end_user; other",
+      "accountability_mechanism": "private_right",
+      "technical_choice_or_system": "Attribution/causation evidence tying a specific deepfake to a specific image generation technology (and distinguishing between creation vs distribution vs editing).",
+      "operational_gap": "The bill does not specify how a plaintiff proves that particular 'image generation technology' was used, especially where outputs are rehosted, edited, or created via multi-step pipelines. No provenance, watermarking, or recordkeeping requirement is imposed, leaving proof to ad hoc forensic methods and discovery.",
+      "technical_operational_opportunity": "Develop practical forensic and evidentiary methods to attribute an image to a generator or service (e.g., watermark/provenance schemes, model fingerprinting, service-side logging standards, and expert-report templates that translate technical signals into legal proof).",
+      "why_hard": "Absent mandatory watermarking/logging, forensic attribution is uncertain and can be defeated by simple transformations (crop, resave, add noise) or by re-generation through other tools. Providers may have limited retained logs; plaintiffs may lack access without discovery. Multi-model workflows complicate 'used to create'.",
+      "research_community": "image_forensics",
+      "research_category": "provenance_watermarking; standards_infrastructure; other",
+      "ai_safety_relevant": "no",
+      "possible_research_question": "What attribution signals (watermarks, fingerprints, metadata, server logs) remain reliable after common transformations and can be presented with quantified uncertainty suitable for civil litigation proof burdens?",
+      "delivery_channel": "Litigation expert testimony; voluntary industry standards; potential future statutory amendments/guidance (not in this bill)",
+      "opportunity_strength": "medium",
+      "include_in_report": "maybe",
+      "notes": "Out-of-scope for the project’s core frontier safety focus but highly relevant to operationalizing private enforcement. The statute does not require watermarking or provenance; this is an ecosystem infrastructure gap."
+    },
+    {
+      "bill_id": "AR H 1529",
+      "entry_id": "ARH1529_3",
+      "section_clause": "Ark. Code § 5-14-139(a)(1)(A)-(B) and § 5-14-139(b)(1)-(2)",
+      "exact_text": "\"Deepfake visual material\" means a photograph, image, video, or other visual depiction that: (A) Appears to an ordinary person to be an authentic depiction of an identifiable person; and (B) Is generated, modified, or adapted using technology to falsely depict a person's appearance, voice, or conduct; ... [offense if, without consent, knowingly creates or distributes deepfake visual material depicting] ... nudity ... or ... sexual contact ... such that an ordinary person viewing ... would conclude ...",
+      "layer": "Layer 1: Coverage and risk categories",
+      "regulated_actor": "end_user; platform; other",
+      "accountability_mechanism": "criminal_penalty",
+      "technical_choice_or_system": "Operational criteria for what counts as a prohibited sexual deepfake under an 'ordinary person' authenticity/identity-conclusion test, especially for automated detection or moderation.",
+      "operational_gap": "The legal standard is perception-based ('ordinary person would conclude') rather than technically defined. For platforms or services attempting automated detection, it is unclear what technical threshold aligns with the statutory test and how to treat borderline cases (partial likeness, stylization, low-resolution, voice-only mentioned in definition but section title references visual material).",
+      "technical_operational_opportunity": "Create measurement frameworks and benchmark datasets for 'ordinary person' perception of identity/authenticity in sexual deepfakes, to support (i) platform enforcement policies, (ii) expert evaluation in criminal cases, and (iii) calibration of automated detection systems—explicitly reporting uncertainty and error rates.",
+      "why_hard": "Perception varies by context, viewer familiarity with the person, and media quality; ground truth is subjective. Building datasets raises privacy/ethical constraints because it involves sexual content and real persons. The statute covers 'voice' in the deepfake definition while focusing on visual depictions, creating potential interpretive ambiguity (unclear how voice is implicated if the material is visual-only).",
+      "research_community": "content_moderation",
+      "research_category": "content_moderation; audit_methodology; other",
+      "ai_safety_relevant": "no",
+      "possible_research_question": "How can a platform or expert reliably operationalize the 'ordinary person would conclude' test for identifiability and sexual depiction, including validated human-subject perception studies and uncertainty-aware decision thresholds?",
+      "delivery_channel": "Platform trust & safety policies; expert testimony; potential prosecutorial guidance (not specified in statute)",
+      "opportunity_strength": "low",
+      "include_in_report": "no",
+      "notes": "Primarily a platform/content-moderation operationalization problem; the bill’s core technical-actor hook is instead the 'reasonable safeguards' requirement in the civil action section."
+    }
+  ],
+  "non_opportunity_notes": [
+    {
+      "reason_for_exclusion_or_boundary": "Telecom/info/cable service carve-out is not a technical duty",
+      "explanation": "§ 5-14-139(d) states the section does not apply to certain service providers for third-party content; it is a liability carve-out rather than a technical operationalization hook in the provided text."
+    },
+    {
+      "reason_for_exclusion_or_boundary": "Remedies detail for AG action unclear in provided excerpt",
+      "explanation": "§ 16-118-119(a) authorizes the AG to bring an action but the excerpt does not specify remedies/penalties for the AG’s suit; § 16-118-119(b)(2)-(3) specifies remedies for private plaintiffs. This uncertainty limits extraction of precise enforcement consequences for providers/developers under subsection (a)."
+    }
+  ],
+  "synthesis": "AR H 1529 (enacted) is a misuse-prevention deepfake/NCII law that criminalizes nonconsensual sexual deepfake creation/distribution and, importantly for technical accountability, enables the Arkansas AG and private plaintiffs to sue image-generation technology providers/developers when prompt-based generation substantially/entirely produced the illegal deepfake and the provider/developer lacked 'reasonable safeguards.' The main operationalization opportunity is defining and auditing 'reasonable safeguards' for prompt-based image generators against sexual deepfake misuse under adversarial conditions. Clause opportunities: ai_safety_relevant=yes (1), partial (0), no (2). It belongs in the main report set (core) because it creates a direct, technically underspecified liability hook for genAI providers/developers."
+}

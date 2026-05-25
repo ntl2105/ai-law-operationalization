@@ -1,0 +1,25 @@
+{
+  "bill_id": "CA SB 813",
+  "row_number": 10,
+  "year": 2025,
+  "source_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB813",
+  "model": "gpt-5.2",
+  "generated_at_unix": 1779111254,
+  "row": {
+    "state": "CA",
+    "bill_id": "CA SB 813",
+    "year": "2025",
+    "status_flags": "Passed 1st; Passed 2nd; Enacted",
+    "status_passed_1st": "TRUE",
+    "status_passed_2nd": "TRUE",
+    "status_enacted": "TRUE",
+    "version_label": "As amended on 1/5/2026",
+    "multistate_summary_full": "As amended on 1/5/2026: Establishes the California AI Standards and Safety Commission to maintain formal liaison relationships with state agencies deploying or procuring artificial intelligence, providing artificial intelligence technical expertise and artificial intelligence risk assessment, and designating one or more entities as independent verification organizations (IVOs). Directs IVOs to implement a plan for artificial intelligence risk mitigation and report regularly on existing evaluation resources and mitigation measures to mitigate observed and potential risks. The previous version of this bill established multistakeholder regulatory organizations to certifiy artificial intelligence models, but those provisions were replaced in the 1/5/2026 amendment.",
+    "actions_count": "Show All (29)",
+    "source_tracker": "MultiState",
+    "raw_entry": "CA SB 813 2025 Passed 1st Passed 2nd Enacted Summary: As amended on 1/5/2026: Establishes the California AI Standards and Safety Commission to maintain formal liaison relationships with state agencies deploying or procuring artificial intelligence, providing artificial intelligence technical expertise and artificial intelligence risk assessment, and designating one or more entities as independent verification organizations (IVOs). Directs IVOs to implement a plan for artificial intelligence risk mitigation and report regularly on existing evaluation resources and mitigation measures to mitigate observed and potential risks. The previous version of this bill established multistakeholder regulatory organizations to certifiy artificial intelligence models, but those provisions were replaced in the 1/5/2026 amendment. Actions: Show All (29)",
+    "to_review": "yes",
+    "reason_for_review": "AI Standards and Safety Commission and IVO designation; institutional infrastructure for operational ecosystem and independent verification.",
+    "post_review_notes": ""
+  }
+}

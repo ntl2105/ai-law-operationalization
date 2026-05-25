@@ -1,0 +1,141 @@
+{
+  "bill_level_coding": {
+    "bill_id": "CA AB 1988",
+    "bill_title": "Preventing AI User Self Endangerment (PAUSE) Act",
+    "jurisdiction": "CA",
+    "session_year": "2025–2026",
+    "version_reviewed": "As amended 4/14/2026",
+    "status_from_metadata_or_text": "enacted",
+    "bill_family_primary": "misuse_prevention",
+    "bill_family_secondary": "companion_chatbot_safety; self_harm; mental_health; human_oversight; incident_reporting; risk_assessment",
+    "frontier_ai_related": "no",
+    "technical_actor_accountability": "yes",
+    "technical_actor_types": "chatbot_operator; platform; genai_developer; other",
+    "accountability_mechanisms": "agency_enforcement; civil_penalty; reporting; disclosure",
+    "technical_duty_types": "harmful_behavior_prevention; safeguards; human_review; incident_reporting; documentation; other",
+    "research_category": "companion_chatbot_safety; misuse_mitigation; human_oversight; incident_reporting; audit_methodology; red_teaming",
+    "primary_harm_targeted": "Self-harm and harm-to-others risk arising when companion chatbots detect user statements indicating intent or desire to harm self or others, including rumination/escalation scenarios.",
+    "project_relevance": "core",
+    "opportunity_type": "operationalization_existing_duty; technical_concept_translation; evidence_reporting; ecosystem_infrastructure",
+    "why_relevant_or_not": "The bill directly regulates companion chatbot operators by requiring a monitoring/detection system for 'credible crisis expressions' based on contextual analysis (not keywords alone), mandated interruption pauses, and human moderator review/documentation. These duties depend on technically underspecified detection, escalation logic, and evaluation/audit methods.",
+    "should_add_to_opportunity_board": "yes",
+    "status_caveat": "Metadata flags the bill as enacted, but the provided text is 'As amended 4/14/2026'. Treat operative requirements as likely enacted but confirm final chaptered/enrolled text for exact statutory language and any later amendments. Enforcement cross-reference Section 22605 is not provided in the excerpt, so enforcement details are uncertain."
+  },
+  "layer_classification": [
+    {
+      "layer": "Layer 1: Coverage and risk categories",
+      "relevant": "yes",
+      "key_provisions": "Definitions of 'companion chatbot', exclusions, 'credible crisis expression' requiring contextual analysis rather than keyword detection alone; 'operator' as person making a companion chatbot available in the state.",
+      "why_it_matters": "Triggers duties based on (i) whether a system qualifies as a companion chatbot and (ii) whether user text qualifies as a 'credible crisis expression' under a contextual-analysis standard, which creates major technical classification/evals questions."
+    },
+    {
+      "layer": "Layer 2: Substantive standards of conduct",
+      "relevant": "yes",
+      "key_provisions": "Chatbot actions after detection (acknowledge distress, encourage human support, provide 988 info); escalation rules (second expression within 72 hours triggers pause; suppress outputs until human review); prohibition on punishment framing and on diagnosing/labeling/assessing risk; operator duty to implement monitoring/detection system and adopt a public policy for response; human moderator review required to terminate pause.",
+      "why_it_matters": "Creates concrete behavior constraints and a human-in-the-loop gating requirement, but leaves open how to reliably detect and contextualize crisis expressions, measure reaffirming/escalating, and ensure compliance across model updates and conversation states."
+    },
+    {
+      "layer": "Layer 3: Evidence, reporting, disclosure, and enforcement practice",
+      "relevant": "yes",
+      "key_provisions": "Documentation of detected expressions, pause duration/conditions, actions taken; annual reporting to Office of Suicide Prevention starting 1/1/2028; report must exclude personal/identifying information; enforceable via Section 22605 (not included).",
+      "why_it_matters": "Creates an accountability record and an annual reporting pipeline, but the bill does not specify measurement definitions, reporting schema, privacy-preserving aggregation standards, or auditability/verification mechanisms."
+    }
+  ],
+  "clause_opportunities": [
+    {
+      "bill_id": "CA AB 1988",
+      "entry_id": "CAAB1988_1",
+      "section_clause": "Bus. & Prof. Code § 22587.1(c); § 22587.2(b)-(c)",
+      "exact_text": "“Credible crisis expression” means a statement by a user of a companion chatbot that reasonably indicates, as determined through contextual analysis rather than keyword detection alone, ... (1) Intent or desire to harm the user. (2) Intent or desire to harm others. ... the operator shall implement a system for monitoring and detecting credible crisis expressions in user conversations with companion chatbots.",
+      "layer": "Layer 1: Coverage and risk categories",
+      "regulated_actor": "chatbot_operator",
+      "accountability_mechanism": "agency_enforcement; civil_penalty; reporting; disclosure",
+      "technical_choice_or_system": "Contextual-analysis-based detection system for self-harm / harm-to-others intent in companion chatbot conversations (beyond keyword matching).",
+      "operational_gap": "No specified technical standard for what qualifies as 'contextual analysis', acceptable false positive/false negative tradeoffs, minimum performance thresholds, handling of ambiguity/jokes/figurative speech, multilinguality, or robustness to user evasion; unclear whether 'detects' refers to model-internal signals, external classifiers, rules, or human review triggers.",
+      "technical_operational_opportunity": "Develop evaluation benchmarks and testing protocols for 'credible crisis expression' detection in conversational settings, including adversarial and distribution-shift scenarios, and map them to compliance artifacts operators can produce (e.g., model cards + crisis-detection eval reports).",
+      "why_hard": "Ground truth is uncertain and context-dependent; labels are sensitive and potentially inconsistent; users may evade detection; high stakes for both over-triggering (harmful interruption) and under-triggering (missed crises); interaction between base model and monitoring layer is complex and changes with updates.",
+      "research_community": "misuse_mitigation_ai_safety",
+      "research_category": "companion_chatbot_safety; misuse_mitigation; red_teaming; jailbreak_robustness; audit_methodology",
+      "ai_safety_relevant": "yes",
+      "possible_research_question": "What contextual signals and evaluation sets best predict imminent self-harm or harm-to-others intent in companion-chat conversations, and how should a compliance test balance sensitivity/specificity while remaining robust to adversarial paraphrase and multilingual input?",
+      "delivery_channel": "Operator compliance programs; third-party evaluator guidance; Office of Suicide Prevention reporting specs (unclear authority); potential AG/agency enforcement practice under Section 22605 (not provided).",
+      "opportunity_strength": "high",
+      "include_in_report": "yes",
+      "notes": "The statute explicitly rejects 'keyword detection alone' but does not define an acceptable contextual method. Enforcement mechanism details depend on Section 22605, which is not included—uncertainty about audit/penalty process."
+    },
+    {
+      "bill_id": "CA AB 1988",
+      "entry_id": "CAAB1988_2",
+      "section_clause": "Bus. & Prof. Code § 22587.2(b); § 22587.2(c)(1)-(2); § 22587.2(d)-(e)",
+      "exact_text": "if the monitoring system ... detects that a user is reaffirming or escalating the credible crisis expression or detects a subsequent credible crisis expression ... [for] a second credible crisis expression detected in a 72-hour period, ensure a crisis interruption pause commences immediately, prevent the companion chatbot from generating conversational outputs ... Inform the user that the crisis interruption pause will continue until a human moderator has reviewed the chat and determined an appropriate course of action ... An operator shall not terminate a crisis interruption pause until a human moderator has reviewed the credible crisis expression in context ... The human moderator shall document the basis for the course of action taken.",
+      "layer": "Layer 2: Substantive standards of conduct",
+      "regulated_actor": "chatbot_operator",
+      "accountability_mechanism": "agency_enforcement; civil_penalty; reporting",
+      "technical_choice_or_system": "Escalation detection ('reaffirming or escalating'), 72-hour recurrence logic, output-suppression mechanism, and human-in-the-loop review workflow with documented rationale.",
+      "operational_gap": "No definition or measurement method for 'reaffirming' or 'escalating'; no guidance on conversation-state linkage and identity resolution over 72 hours (especially with multiple sessions/devices/accounts); no service-level requirement for speed/quality of human review; no standard for moderator training, QA, inter-rater reliability, or documentation format; no safe harbor for reasonable system errors.",
+      "technical_operational_opportunity": "Create operational standards for escalation/recurrence detection and human-review gating: (i) event taxonomy for reaffirmation vs escalation, (ii) stateful detection architecture patterns, (iii) human-review QA metrics (agreement rates, error sampling), and (iv) audit-ready logging/documentation templates that minimize privacy risk.",
+      "why_hard": "Escalation is inherently subjective and conversational; stateful compliance requires reliable session linking and time-window logic without over-collecting personal data; human moderation introduces latency, staffing constraints, and inconsistent judgment; suppressing outputs safely while still displaying required messaging requires careful product engineering across platforms.",
+      "research_community": "misuse_mitigation_ai_safety",
+      "research_category": "companion_chatbot_safety; human_oversight; audit_methodology; incident_reporting; other",
+      "ai_safety_relevant": "yes",
+      "possible_research_question": "How can operators reliably detect 'reaffirming or escalating' crisis expressions and enforce a 72-hour graduated-response window while minimizing identity linkage and privacy risk, and what human-review QA metrics produce defensible documentation?",
+      "delivery_channel": "Industry standards; third-party audits; internal compliance controls; potential implementing guidance by enforcement bodies (unclear, Section 22605 not included).",
+      "opportunity_strength": "high",
+      "include_in_report": "yes",
+      "notes": "Bill text contains both a '20 minutes' definition of crisis interruption pause and a later provision stating pause continues until human review for second expression; reconciliation depends on reading across sections—potential internal inconsistency or dual regime (chatbot-detected vs operator monitoring system) in the excerpt."
+    },
+    {
+      "bill_id": "CA AB 1988",
+      "entry_id": "CAAB1988_3",
+      "section_clause": "Bus. & Prof. Code § 22587.2(a)-(c); § 22587.2(e)",
+      "exact_text": "if a companion chatbot detects a credible crisis expression, the companion chatbot shall ... Acknowledge the user’s distress ... Encourage the user to seek immediate human support ... Provide contact information for the 988 Suicide and Crisis Lifeline ... if ... second credible crisis expression ... initiate a crisis interruption pause ... A companion chatbot shall not ... (2) Diagnose, label, or assess risk levels of a user. ... An operator that communicates with a user during a crisis interruption pause shall not ... Provide the user with any diagnosis, labeling, or assessment of the user’s risk levels.",
+      "layer": "Layer 2: Substantive standards of conduct",
+      "regulated_actor": "chatbot_operator",
+      "accountability_mechanism": "agency_enforcement; civil_penalty",
+      "technical_choice_or_system": "Prompting/model behavior constraints: mandated supportive messaging + prohibited clinical-like assessment language in crisis contexts.",
+      "operational_gap": "No test method for determining whether outputs constitute prohibited 'diagnose/label/assess risk levels' vs permissible supportive language; no specification for how to validate compliance across languages, paraphrases, and jailbreak attempts; unclear whether prohibition applies to internal risk scoring (likely not, but not specified) vs user-facing messaging.",
+      "technical_operational_opportunity": "Develop red-teaming suites and automated checks for crisis-conversation policy compliance: classifiers or rule-based detectors for prohibited clinical/risk-assessment language, multilingual templates, and adversarial prompts; plus governance guidance on separating internal triage from user-facing language.",
+      "why_hard": "Borderline cases (e.g., 'you are suicidal' vs 'it sounds like you're having thoughts of self-harm'); models can be induced to provide quasi-diagnostic statements; multilingual nuance and cultural differences complicate detection; false positives could suppress helpful supportive phrasing.",
+      "research_community": "misuse_mitigation_ai_safety",
+      "research_category": "red_teaming; jailbreak_robustness; companion_chatbot_safety; misuse_mitigation",
+      "ai_safety_relevant": "yes",
+      "possible_research_question": "What evaluation harness best distinguishes prohibited diagnosis/risk-level assessment from allowed supportive language in LLM outputs under adversarial prompting and multilingual contexts?",
+      "delivery_channel": "Pre-deployment and continuous evaluation pipelines; third-party red-team services; compliance documentation for enforcement.",
+      "opportunity_strength": "medium",
+      "include_in_report": "yes",
+      "notes": "The bill mandates specific messaging content (988 info, acknowledgments) and prohibits certain categories; operational compliance likely requires ongoing prompt/model regression testing across updates."
+    },
+    {
+      "bill_id": "CA AB 1988",
+      "entry_id": "CAAB1988_4",
+      "section_clause": "Bus. & Prof. Code § 22587.3(a)-(b)",
+      "exact_text": "An operator shall document ... All credible crisis expressions detected ... The duration and conditions of each crisis interruption pause ... Any action taken by the operator ... Beginning January 1, 2028, an operator shall annually report to the Office of Suicide Prevention ... ensure that the report ... does not contain any personal or identifying information",
+      "layer": "Layer 3: Evidence, reporting, disclosure, and enforcement practice",
+      "regulated_actor": "chatbot_operator",
+      "accountability_mechanism": "reporting; agency_enforcement",
+      "technical_choice_or_system": "Logging, documentation, and annual reporting pipeline for crisis-expression detections and interventions, with privacy constraints.",
+      "operational_gap": "No reporting schema, aggregation level, or de-identification standard; no guidance on counting methodology (per message vs per session vs per user), deduplication, handling false positives/appeals, or measuring outcomes; unclear whether Office of Suicide Prevention will issue technical specifications (not stated).",
+      "technical_operational_opportunity": "Design privacy-preserving reporting standards: metrics definitions (incidents, repeats within 72h, pause durations, human-review outcomes), de-identification guidance, and audit methods to verify reported counts without exposing user data (e.g., secure aggregation, differential privacy—if acceptable).",
+      "why_hard": "Crisis-event data is highly sensitive; small operators may have sparse data (re-identification risk); aggregation choices can bias metrics; ensuring verifiability while maintaining privacy is nontrivial; cross-platform implementations vary.",
+      "research_community": "governance_design",
+      "research_category": "incident_reporting; standards_infrastructure; audit_methodology; other",
+      "ai_safety_relevant": "no",
+      "possible_research_question": "What minimum metrics and privacy thresholds allow the Office of Suicide Prevention to monitor operator compliance and trends without creating re-identification risk or disincentivizing detection due to reporting burden?",
+      "delivery_channel": "Agency reporting templates; standards bodies; auditor/evaluator market; operator compliance tooling.",
+      "opportunity_strength": "medium",
+      "include_in_report": "maybe",
+      "notes": "Out of core AI-safety scope because it is primarily reporting/privacy/governance infrastructure, though it interfaces with safety monitoring."
+    }
+  ],
+  "non_opportunity_notes": [
+    {
+      "reason_for_exclusion_or_boundary": "Enforcement details not extractable from provided text",
+      "explanation": "§ 22587.4 states the chapter is enforceable pursuant to Section 22605, but Section 22605 text is not included. Therefore, specifics such as penalty amounts, agency actor (AG vs other), cure periods, or private rights of action cannot be coded beyond 'enforceable' with uncertainty."
+    },
+    {
+      "reason_for_exclusion_or_boundary": "Findings/preamble are not operative duties",
+      "explanation": "Legislative findings about rumination, crisis counseling, and appropriateness of pauses inform intent but do not themselves create directly operationalizable technical compliance requirements."
+    }
+  ],
+  "synthesis": "CA AB 1988 (PAUSE Act) is a misuse-prevention/companion-chatbot safety bill targeting self-harm and harm-to-others crises, requiring operators to implement contextual monitoring/detection of 'credible crisis expressions', impose graduated interruption pauses, and route second/recurring events to human moderator review with documentation and annual reporting. It clearly holds technical actors (operators/platforms) accountable for detection, intervention design, and human-oversight workflows, with major operationalization gaps around contextual analysis standards, escalation/recurrence logic, and audit/evaluation methods. Clause opportunities: ai_safety_relevant=yes (3), partial (0), no (1). This belongs in the main report set (core) due to direct technical accountability and high-leverage evaluation/red-teaming/human-oversight operationalization needs, with a caveat that enforcement mechanics depend on an external cross-referenced section not provided."
+}

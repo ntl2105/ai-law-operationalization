@@ -1,0 +1,25 @@
+{
+  "bill_id": "CA AB 1064",
+  "row_number": 4,
+  "year": 2025,
+  "source_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB1064",
+  "model": "gpt-5.2",
+  "generated_at_unix": 1779110815,
+  "row": {
+    "state": "CA",
+    "bill_id": "CA AB 1064",
+    "year": "2025",
+    "status_flags": "Passed 1st; Passed 2nd; Enacted",
+    "status_passed_1st": "TRUE",
+    "status_passed_2nd": "TRUE",
+    "status_enacted": "TRUE",
+    "version_label": "As vetoed",
+    "multistate_summary_full": "As vetoed: Creates the Leading Ethical AI Development (LEAD) for Kids Act, which prohibits a companion chatbot from being made available to a child unless the companion chatbot is not foreseeably capable of doing certain things that could harm a child, including encouraging the child to engage in self-harm, suicidal ideation, violence, consumption of drugs or alcohol, or disordered eating. Creates a private right of action.",
+    "actions_count": "Show All (42)",
+    "source_tracker": "MultiState",
+    "raw_entry": "CA AB 1064 2025 Passed 1st Passed 2nd Enacted Summary: As vetoed: Creates the Leading Ethical AI Development (LEAD) for Kids Act, which prohibits a companion chatbot from being made available to a child unless the companion chatbot is not foreseeably capable of doing certain things that could harm a child, including encouraging the child to engage in self-harm, suicidal ideation, violence, consumption of drugs or alcohol, or disordered eating. Creates a private right of action. Actions: Show All (42)",
+    "to_review": "yes",
+    "reason_for_review": "Companion chatbot child-safety bill with private action; vetoed but relevant to operator accountability and harmful-behavior prevention.",
+    "post_review_notes": ""
+  }
+}

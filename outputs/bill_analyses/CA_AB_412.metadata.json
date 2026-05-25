@@ -1,0 +1,25 @@
+{
+  "bill_id": "CA AB 412",
+  "row_number": 2,
+  "year": 2025,
+  "source_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260AB412",
+  "model": "gpt-5.2",
+  "generated_at_unix": 1779110682,
+  "row": {
+    "state": "CA",
+    "bill_id": "CA AB 412",
+    "year": "2025",
+    "status_flags": "Passed 1st; Passed 2nd; Enacted",
+    "status_passed_1st": "TRUE",
+    "status_passed_2nd": "TRUE",
+    "status_enacted": "TRUE",
+    "version_label": "As amended on 5/7/2025",
+    "multistate_summary_full": "As amended on 5/7/2025: Requires a developer of generative artificial intelligence to document any covered materials that the developer knows were used to train the system. Requires the developer to make available a mechanism on the developer’s internet website allowing a rights owner to submit a request for information about the developer’s use of covered materials. Requires a developer assess whether the covered material represented by a fingerprint provided by the rights owner is likely to be present in the developer’s dataset and provide the rights owner with a list of their covered materials that were used to train the model and are likely to be present in the developer’s dataset within 30 days. Authorizes a civil action for a rights owner that is not provided with a list of materials or notified by a developer. Provides that requirements do not apply to a model that meets certain criteria, including, among other things, being trained exclusively using data the developer makes publicly available at no cost.",
+    "actions_count": "Show All (29)",
+    "source_tracker": "MultiState",
+    "raw_entry": "CA AB 412 2025 Passed 1st Passed 2nd Enacted Summary: As amended on 5/7/2025: Requires a developer of generative artificial intelligence to document any covered materials that the developer knows were used to train the system. Requires the developer to make available a mechanism on the developer’s internet website allowing a rights owner to submit a request for information about the developer’s use of covered materials. Requires a developer assess whether the covered material represented by a fingerprint provided by the rights owner is likely to be present in the developer’s dataset and provide the rights owner with a list of their covered materials that were used to train the model and are likely to be present in the developer’s dataset within 30 days. Authorizes a civil action for a rights owner that is not provided with a list of materials or notified by a developer. Provides that requirements do not apply to a model that meets certain criteria, including, among other things, being trained exclusively using data the developer makes publicly available at no cost. Actions: Show All (29)",
+    "to_review": "yes",
+    "reason_for_review": "GenAI developer accountability for training-data documentation, rights-owner request mechanism, fingerprint matching, and civil action.",
+    "post_review_notes": "Reviewed full text. Include as an adjacent developer-accountability case, not core AI safety. AB 412 directly regulates GenAI developers that design, code, produce, or substantially modify models and make them available or use them commercially in California. It creates concrete developer duties: document known covered copyrighted materials used in training; make reasonable efforts to identify other covered materials; provide a rights-owner request mechanism; support fingerprints generated according to widely accepted industry standards; assess whether fingerprinted materials are likely present in the developer dataset; and respond within 30 days. It also creates a private civil action for rights owners, so the technical duty has an accountability hook. Main operational opportunity: define reliable standards for training-data presence verification. The hard technical question is what counts as evidence that a copyrighted work is likely present in a training dataset, especially under approximate matching, transformations, excerpts, modality differences, false positives/negatives, and proprietary dataset constraints. Research category: training-data provenance, copyright-tech, content fingerprinting, dataset documentation, ML data governance. Use in report as proof that developer-accountability opportunities extend beyond safety into data provenance/copyright compliance."
+  }
+}

@@ -1,0 +1,1381 @@
+state,bill_id,year,status_flags,status_passed_1st,status_passed_2nd,status_enacted,version_label,multistate_summary_full,actions_count,source_tracker,raw_entry
+CA,CA AB 33,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 6/30/2025,"As amended 6/30/2025:
+Prohibits the delivery of commercial goods directly to a residence or to a business for its use or retail sale through the operation of autonomous vehicles without a human safety operator on any highway within the State of California.
+Requires the Department of Motor Vehicles to submit a report evaluating the performance of autonomous vehicle technology and its impact on public safety.
+Provides an administrative fine of $10,000 for first violations and $25,000 for subsequent violations.
+Excludes the transportation of prepared meals and food intended for immediate consumption from restaurants or food establishments directly to consumers from this prohibition.
+NOTE: 6/30 amendment removes a provision setting a maximum civil penalty of $25,000 for each violation, and instead establishes a first violation civil penalty of $10,000 and a subsequent violation civil penalty of $25,000.",Show All (31),MultiState,"CA AB 33 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 6/30/2025:
+Prohibits the delivery of commercial goods directly to a residence or to a business for its use or retail sale through the operation of autonomous vehicles without a human safety operator on any highway within the State of California.
+Requires the Department of Motor Vehicles to submit a report evaluating the performance of autonomous vehicle technology and its impact on public safety.
+Provides an administrative fine of $10,000 for first violations and $25,000 for subsequent violations.
+Excludes the transportation of prepared meals and food intended for immediate consumption from restaurants or food establishments directly to consumers from this prohibition.
+NOTE: 6/30 amendment removes a provision setting a maximum civil penalty of $25,000 for each violation, and instead establishes a first violation civil penalty of $10,000 and a subsequent violation civil penalty of $25,000.
+Actions:
+Show All (31)"
+CA,CA AB 93,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As vetoed,"As vetoed:
+Requires data center owner/operator, prior to applying to a city or a county for an initial business license or permit, to provide its water supplier, under penalty of perjury, an estimate of expected water use.
+Directs identification of different tiers of data centers, based on factors affecting water consumption, and appropriate standards for each data tier.",Show All (42),MultiState,"CA AB 93 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As vetoed:
+Requires data center owner/operator, prior to applying to a city or a county for an initial business license or permit, to provide its water supplier, under penalty of perjury, an estimate of expected water use.
+Directs identification of different tiers of data centers, based on factors affecting water consumption, and appropriate standards for each data tier.
+Actions:
+Show All (42)"
+CA,CA AB 222,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 7/7/2025,"As amended 7/7/2025:
+Requires the Energy Commission to establish a process for the owner of a data center to submit the power usage effectiveness ratio for the data center to the commission on a biannual basis.
+Requires the commission, as part of the 2027 edition of the integrated energy policy report, to include an assessment of electrical load trends for data centers.
+Requires the PUC to assess the extent to which electrical corporation costs associated with new loads from data centers result in cost shifts to other electrical corporation customers.
+NOTE: Amended version (7/7/25) strikes all language from previous version and replaces it with language relating to power usage effectiveness and cost shifts.",Show All (32),MultiState,"CA AB 222 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 7/7/2025:
+Requires the Energy Commission to establish a process for the owner of a data center to submit the power usage effectiveness ratio for the data center to the commission on a biannual basis.
+Requires the commission, as part of the 2027 edition of the integrated energy policy report, to include an assessment of electrical load trends for data centers.
+Requires the PUC to assess the extent to which electrical corporation costs associated with new loads from data centers result in cost shifts to other electrical corporation customers.
+NOTE: Amended version (7/7/25) strikes all language from previous version and replaces it with language relating to power usage effectiveness and cost shifts.
+Actions:
+Show All (32)"
+CA,CA AB 355,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As introduced,"As introduced:
+Makes a threat to post, distribute, or create AI-generated images or videos of another may also induce fear sufficient to constitute extortion.",Show All (11),MultiState,"CA AB 355 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As introduced:
+Makes a threat to post, distribute, or create AI-generated images or videos of another may also induce fear sufficient to constitute extortion.
+Actions:
+Show All (11)"
+CA,CA AB 410,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/3/2025,"As amended on 4/3/2025:
+Requires a person who uses a bot that autonomously communicates with a person online to ensure the bot discloses that it is a bot before an interaction, answers truthfully any query from a person regarding its identity as a bot or a human, and refrains from attempting to mislead a person regarding its identity as a bot.",Show All (25),MultiState,"CA AB 410 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/3/2025:
+Requires a person who uses a bot that autonomously communicates with a person online to ensure the bot discloses that it is a bot before an interaction, answers truthfully any query from a person regarding its identity as a bot or a human, and refrains from attempting to mislead a person regarding its identity as a bot.
+Actions:
+Show All (25)"
+CA,CA AB 412,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 5/7/2025,"As amended on 5/7/2025:
+Requires a developer of generative artificial intelligence to document any covered materials that the developer knows were used to train the system.
+Requires the developer to make available a mechanism on the developer’s internet website allowing a rights owner to submit a request for information about the developer’s use of covered materials.
+Requires a developer assess whether the covered material represented by a fingerprint provided by the rights owner is likely to be present in the developer’s dataset and provide the rights owner with a list of their covered materials that were used to train the model and are likely to be present in the developer’s dataset within 30 days.
+Authorizes a civil action for a rights owner that is not provided with a list of materials or notified by a developer.
+Provides that requirements do not apply to a model that meets certain criteria, including, among other things, being trained exclusively using data the developer makes publicly available at no cost.",Show All (29),MultiState,"CA AB 412 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 5/7/2025:
+Requires a developer of generative artificial intelligence to document any covered materials that the developer knows were used to train the system.
+Requires the developer to make available a mechanism on the developer’s internet website allowing a rights owner to submit a request for information about the developer’s use of covered materials.
+Requires a developer assess whether the covered material represented by a fingerprint provided by the rights owner is likely to be present in the developer’s dataset and provide the rights owner with a list of their covered materials that were used to train the model and are likely to be present in the developer’s dataset within 30 days.
+Authorizes a civil action for a rights owner that is not provided with a list of materials or notified by a developer.
+Provides that requirements do not apply to a model that meets certain criteria, including, among other things, being trained exclusively using data the developer makes publicly available at no cost.
+Actions:
+Show All (29)"
+CA,CA AB 446,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 8/29/2025,"As amended on 8/29/2025:
+Prohibits surveillance pricing, defined as offering or setting a customized price for a good or service for a specific consumer or group of consumers, based, in whole or in part, on personally identifiable information collected through electronic surveillance technology.
+Stipulates only a public prosecutor may bring an action against a violator of these provisions to recover specified civil penalties, injunctive relief, and reasonable attorney’s fees and costs. Authorizes a consumer to seek injunctive relief.
+Applies only to grocery stores and prohibits only increases in prices.",Show All (28),MultiState,"CA AB 446 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 8/29/2025:
+Prohibits surveillance pricing, defined as offering or setting a customized price for a good or service for a specific consumer or group of consumers, based, in whole or in part, on personally identifiable information collected through electronic surveillance technology.
+Stipulates only a public prosecutor may bring an action against a violator of these provisions to recover specified civil penalties, injunctive relief, and reasonable attorney’s fees and costs. Authorizes a consumer to seek injunctive relief.
+Applies only to grocery stores and prohibits only increases in prices.
+Actions:
+Show All (28)"
+CA,CA AB 502,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 9/4/2025,"As amended on 9/4/2025:
+Amends political deepfakes laws to specify disclosure text.
+Allows political deepfakes to include a disclosure stating that the communication has been generated or substantially altered using artificial intelligence to satisfy disclosure requirements.
+Specifies the prohibition on political deepfakes applies within 120 days of any election.
+Exempts satire or parody.
+Authorizes a depicted individual to seek an injunction or bring an action for general or special damages.",Show All (23),MultiState,"CA AB 502 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 9/4/2025:
+Amends political deepfakes laws to specify disclosure text.
+Allows political deepfakes to include a disclosure stating that the communication has been generated or substantially altered using artificial intelligence to satisfy disclosure requirements.
+Specifies the prohibition on political deepfakes applies within 120 days of any election.
+Exempts satire or parody.
+Authorizes a depicted individual to seek an injunction or bring an action for general or special damages.
+Actions:
+Show All (23)"
+CA,CA AB 1018,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 9/5/2025,"As amended 9/5/2025:
+Regulates the development and deployment of an automated decision system (ADS) used to make consequential decisions.
+Requires developer obligations, including conducting impact assessments and providing deployers with certain information.
+Requires an impact assessment.
+Requires deployers to make certain disclosures to a consumer upon making a consequential decision, with an opportunity to appeal.
+Clarifies when a deployer assumes the responsibilities of a developer.",Show All (35),MultiState,"CA AB 1018 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 9/5/2025:
+Regulates the development and deployment of an automated decision system (ADS) used to make consequential decisions.
+Requires developer obligations, including conducting impact assessments and providing deployers with certain information.
+Requires an impact assessment.
+Requires deployers to make certain disclosures to a consumer upon making a consequential decision, with an opportunity to appeal.
+Clarifies when a deployer assumes the responsibilities of a developer.
+Actions:
+Show All (35)"
+CA,CA AB 1064,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As vetoed,"As vetoed:
+Creates the Leading Ethical AI Development (LEAD) for Kids Act, which prohibits a companion chatbot from being made available to a child unless the companion chatbot is not foreseeably capable of doing certain things that could harm a child, including encouraging the child to engage in self-harm, suicidal ideation, violence, consumption of drugs or alcohol, or disordered eating.
+Creates a private right of action.",Show All (42),MultiState,"CA AB 1064 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As vetoed:
+Creates the Leading Ethical AI Development (LEAD) for Kids Act, which prohibits a companion chatbot from being made available to a child unless the companion chatbot is not foreseeably capable of doing certain things that could harm a child, including encouraging the child to engage in self-harm, suicidal ideation, violence, consumption of drugs or alcohol, or disordered eating.
+Creates a private right of action.
+Actions:
+Show All (42)"
+CA,CA AB 1137,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/21/2025,"As amended on 4/21/2025:
+Requires a mechanism on a social media platform to report child sexual abuse material to be clear and conspicuous, and requires each review to be through a hash matching process or made by a person. Amends civil penalties. Deletes the requirement that the reporting user is an identifiable minor depicted in the reported material.
+Requires a social media platform to submit to independent third-party audits with reports made public.
+The original version made nonsubstantive changes to artificial intelligence provisions, but those provisions were deleted on 3/24/2025.
+The 4/10/2025 amendment provides that the depicted person need not be an identifiable minor.
+The 4/21/2025 amendment clarifies review by a person.",Show All (21),MultiState,"CA AB 1137 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/21/2025:
+Requires a mechanism on a social media platform to report child sexual abuse material to be clear and conspicuous, and requires each review to be through a hash matching process or made by a person. Amends civil penalties. Deletes the requirement that the reporting user is an identifiable minor depicted in the reported material.
+Requires a social media platform to submit to independent third-party audits with reports made public.
+The original version made nonsubstantive changes to artificial intelligence provisions, but those provisions were deleted on 3/24/2025.
+The 4/10/2025 amendment provides that the depicted person need not be an identifiable minor.
+The 4/21/2025 amendment clarifies review by a person.
+Actions:
+Show All (21)"
+CA,CA AB 1159,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 1/16/2026,"As amended on 1/16/2026:
+Expands existing student data privacy protections to higher education and strengthens restrictions on the use of student information.
+Amends K–12 (KOPIPA) and preschool (ELPIPA) privacy laws to cover any online service known to be used for school purposes, rather than only those explicitly designed and marketed as such.
+Prohibits operators from using student data to train AI.
+Establishes the Higher Education Student Information Protection Act (HESIPA) to extend similar protections to college students, effective July 1, 2026.
+Creates a private right of action.
+The 1/16/2026 amendment applies provisions to an entity working on behalf of the operator and deletes certain exemptions in furtherance of school purposes.",Show All (26),MultiState,"CA AB 1159 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 1/16/2026:
+Expands existing student data privacy protections to higher education and strengthens restrictions on the use of student information.
+Amends K–12 (KOPIPA) and preschool (ELPIPA) privacy laws to cover any online service known to be used for school purposes, rather than only those explicitly designed and marketed as such.
+Prohibits operators from using student data to train AI.
+Establishes the Higher Education Student Information Protection Act (HESIPA) to extend similar protections to college students, effective July 1, 2026.
+Creates a private right of action.
+The 1/16/2026 amendment applies provisions to an entity working on behalf of the operator and deletes certain exemptions in furtherance of school purposes.
+Actions:
+Show All (26)"
+CA,CA AB 1221,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 5/6/2025,"As amended on 5/6/2025:
+Require an employer to provide a worker with written notice on workplace surveillance with a description of the worker data to be collected, the intended purpose of the workplace surveillance tool, and how this form of worker surveillance is necessary to meet that purpose.
+Prohibits an employer from transferring, selling, disclosing or licensing worker data to a vendor unless the vendor is under contract to analyze or interpret the worker data and the contract includes certain terms.
+Prohibits an employer from using a tool that incorporates facial, gait, or emotion recognition technology.
+Prohibits using workplace surveillance tools to infer specified categories of information about a worker, including, among others, their immigration status, veteran status, ancestral history, religious or political beliefs, disability status, criminal record, or credit history.",Show All (22),MultiState,"CA AB 1221 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 5/6/2025:
+Require an employer to provide a worker with written notice on workplace surveillance with a description of the worker data to be collected, the intended purpose of the workplace surveillance tool, and how this form of worker surveillance is necessary to meet that purpose.
+Prohibits an employer from transferring, selling, disclosing or licensing worker data to a vendor unless the vendor is under contract to analyze or interpret the worker data and the contract includes certain terms.
+Prohibits an employer from using a tool that incorporates facial, gait, or emotion recognition technology.
+Prohibits using workplace surveillance tools to infer specified categories of information about a worker, including, among others, their immigration status, veteran status, ancestral history, religious or political beliefs, disability status, criminal record, or credit history.
+Actions:
+Show All (22)"
+CA,CA AB 1331,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 9/4/2025,"As amended 9/4/2025:
+Limits the use of workplace surveillance tools by employers and permits workers to leave behind work surveillance tools in employee-only, employer-designated areas and public bathrooms and during off-duty hours.
+Prohibits the use of generative artificial intelligence-enabled video surveillance, but allows workplace surveillance tools to use artificial intelligence photo or video correction tools.
+Prohibits an employee from removing or tampering with a workplace surveillance tool that is in employer equipment or vehicles.
+Imposes penalties for violations.",Show All (38),MultiState,"CA AB 1331 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 9/4/2025:
+Limits the use of workplace surveillance tools by employers and permits workers to leave behind work surveillance tools in employee-only, employer-designated areas and public bathrooms and during off-duty hours.
+Prohibits the use of generative artificial intelligence-enabled video surveillance, but allows workplace surveillance tools to use artificial intelligence photo or video correction tools.
+Prohibits an employee from removing or tampering with a workplace surveillance tool that is in employer equipment or vehicles.
+Imposes penalties for violations.
+Actions:
+Show All (38)"
+CA,CA AB 1405,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 7/9/2025,"As amended on 7/9/2025:
+Directs establishment of a mechanism allowing AI auditors to enroll with the Government Operations Agency and allow natural persons to report misconduct by an enrolled AI auditor.
+Prohibits the AI auditor from accepting employment with an auditee within 12 months of completing a covered audit of the auditee, conducting a covered audit if the auditee had employed the auditor during the 12-month period preceding the audit, disclosing confidential information except under certain circumstances, and preventing an employee from engaging in, or retaliating against an employee who has engaged in, specified whistleblower activity.
+Creates the AI Auditors’ Enrollment Fund.",Show All (25),MultiState,"CA AB 1405 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 7/9/2025:
+Directs establishment of a mechanism allowing AI auditors to enroll with the Government Operations Agency and allow natural persons to report misconduct by an enrolled AI auditor.
+Prohibits the AI auditor from accepting employment with an auditee within 12 months of completing a covered audit of the auditee, conducting a covered audit if the auditee had employed the auditor during the 12-month period preceding the audit, disclosing confidential information except under certain circumstances, and preventing an employee from engaging in, or retaliating against an employee who has engaged in, specified whistleblower activity.
+Creates the AI Auditors’ Enrollment Fund.
+Actions:
+Show All (25)"
+CA,CA AB 1609,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/15/2026,"As amended on 4/15/2026:
+Prohibits a large private business with more than $500 million in gross annual revenue nationally to provide a disclosure that the customer service chatbot is artificially generated and not human if a reasonable person interacting with the customer service chatbot would be misled to believe that the person is interacting with a human.
+Requires a large private business during regular business hours to allows customers to contact a customer service agent.
+The 4/15/2026 amendment limited provisions to large private businesses and limited the provision of human customer service to regular business hours.",Show All (17),MultiState,"CA AB 1609 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/15/2026:
+Prohibits a large private business with more than $500 million in gross annual revenue nationally to provide a disclosure that the customer service chatbot is artificially generated and not human if a reasonable person interacting with the customer service chatbot would be misled to believe that the person is interacting with a human.
+Requires a large private business during regular business hours to allows customers to contact a customer service agent.
+The 4/15/2026 amendment limited provisions to large private businesses and limited the provision of human customer service to regular business hours.
+Actions:
+Show All (17)"
+CA,CA AB 1651,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 3/26/2026,"As amended on 3/26/2026:
+Requires the State Bar to disclose the use of artificial intelligence-generated content in developing or administering bar examinations and in any study materials it prepares, publishes, or endorses.
+Specifies this disclosure requirement applies regardless of whether the AI-generated content is subsequently reviewed or revised by a person.",Show All (13),MultiState,"CA AB 1651 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 3/26/2026:
+Requires the State Bar to disclose the use of artificial intelligence-generated content in developing or administering bar examinations and in any study materials it prepares, publishes, or endorses.
+Specifies this disclosure requirement applies regardless of whether the AI-generated content is subsequently reviewed or revised by a person.
+Actions:
+Show All (13)"
+CA,CA AB 1883,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 4/13/2026,"As amended 4/13/2026:
+Prohibits employers from using a workplace surveillance tool on workers for various purposes, including preventing compliance with laws or regulations, inferring information about workers engaging in a protected activity, making inferences about an individual’s emotional state or based on their gait, or collecting neural data.
+Prohibits an employer from using facial recognition technology, unless it is used strictly to open a locked device or grant access to locked or secure areas.
+Prohibits using workplace surveillance tools to infer a worker's legally protected status or to identify workers engaging in protected activities.
+Authorizes enforcement by the Labor Commissioner and public prosecutors, creates a private right of action for employees, and establishes a penalty of up to $500 per employee per violation.",Show All (15),MultiState,"CA AB 1883 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 4/13/2026:
+Prohibits employers from using a workplace surveillance tool on workers for various purposes, including preventing compliance with laws or regulations, inferring information about workers engaging in a protected activity, making inferences about an individual’s emotional state or based on their gait, or collecting neural data.
+Prohibits an employer from using facial recognition technology, unless it is used strictly to open a locked device or grant access to locked or secure areas.
+Prohibits using workplace surveillance tools to infer a worker's legally protected status or to identify workers engaging in protected activities.
+Authorizes enforcement by the Labor Commissioner and public prosecutors, creates a private right of action for employees, and establishes a penalty of up to $500 per employee per violation.
+Actions:
+Show All (15)"
+CA,CA AB 1898,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 3/20/2026,"As amended 3/20/2026:
+Requires workers to provide workers with a detailed written notice before using an artificial intelligence (AI) tool for employment-related decisions or surveillance, and to provide an updated list of all such tools annually.
+Authorizes enforcement by the Labor Commissioner or a public prosecutor, and alternatively allows an affected worker to bring a civil action for damages.
+Establishes a penalty of up to $500 per employee for each violation.",Show All (16),MultiState,"CA AB 1898 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 3/20/2026:
+Requires workers to provide workers with a detailed written notice before using an artificial intelligence (AI) tool for employment-related decisions or surveillance, and to provide an updated list of all such tools annually.
+Authorizes enforcement by the Labor Commissioner or a public prosecutor, and alternatively allows an affected worker to bring a civil action for damages.
+Establishes a penalty of up to $500 per employee for each violation.
+Actions:
+Show All (16)"
+CA,CA AB 1963,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 3/16/2026,"As amended 3/16/2026:
+Requires a landlord to accept from a prospective tenant a portable screening report prepared by a tenant screening company approved by the Department of Housing and Community Development.
+Restricts use of algorithmic or AI-based tenant screening tools, prohibiting reliance on scores that are not empirically validated or that create disparate impacts under fair housing law.
+Defines a “portable screening report” as a consumer report prepared by a tenant screening company that is dated within 45 days before submission to the landlord and costs the prospective tenant no more than $45.
+Prohibits a landlord from charging the prospective tenant specified fees associated with processing the rental application, including an application fee, or requiring the prospective tenant to undergo or pay for an additional background check, credit check, or tenant screening, if the prospective tenant provides a portable screening report.
+Requires a landlord to provide a complete and itemized disclosure of all application requirements to the prospective tenant before accepting any application materials.
+Requires a landlord to provide a prospective tenant with specific reasons for rejection after reviewing a portable screening report.
+NOTE: Introduced version made a nonsubstantive change to the law regarding the untenantability of a dwelling.",Show All (7),MultiState,"CA AB 1963 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 3/16/2026:
+Requires a landlord to accept from a prospective tenant a portable screening report prepared by a tenant screening company approved by the Department of Housing and Community Development.
+Restricts use of algorithmic or AI-based tenant screening tools, prohibiting reliance on scores that are not empirically validated or that create disparate impacts under fair housing law.
+Defines a “portable screening report” as a consumer report prepared by a tenant screening company that is dated within 45 days before submission to the landlord and costs the prospective tenant no more than $45.
+Prohibits a landlord from charging the prospective tenant specified fees associated with processing the rental application, including an application fee, or requiring the prospective tenant to undergo or pay for an additional background check, credit check, or tenant screening, if the prospective tenant provides a portable screening report.
+Requires a landlord to provide a complete and itemized disclosure of all application requirements to the prospective tenant before accepting any application materials.
+Requires a landlord to provide a prospective tenant with specific reasons for rejection after reviewing a portable screening report.
+NOTE: Introduced version made a nonsubstantive change to the law regarding the untenantability of a dwelling.
+Actions:
+Show All (7)"
+CA,CA AB 1979,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/23/2026,"As amended on 4/23/2026:
+Deems a business that offers a healthcare chatbot to be a provider of health care, subject to the requirements of the Confidentiality of Medical Information Act.
+Requires a health care facility to ensure that no clinical decision is based solely on the output of a clinical decision support system and that a licensed health care professional exercises independent professional judgment when reviewing and approving a clinical decision that is based on the output of a clinical decision support system.
+Authorizes the appropriate professional licensing board to pursue an injunction or restraining order to enforce these provisions to the extent that a violation constitutes the practice of a health care profession without a license.
+Allows the use of artificial intelligence for documentation and communication that does not involve the application of professional judgment, including automated messages to inform patients of updates to their health records.",Show All (20),MultiState,"CA AB 1979 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/23/2026:
+Deems a business that offers a healthcare chatbot to be a provider of health care, subject to the requirements of the Confidentiality of Medical Information Act.
+Requires a health care facility to ensure that no clinical decision is based solely on the output of a clinical decision support system and that a licensed health care professional exercises independent professional judgment when reviewing and approving a clinical decision that is based on the output of a clinical decision support system.
+Authorizes the appropriate professional licensing board to pursue an injunction or restraining order to enforce these provisions to the extent that a violation constitutes the practice of a health care profession without a license.
+Allows the use of artificial intelligence for documentation and communication that does not involve the application of professional judgment, including automated messages to inform patients of updates to their health records.
+Actions:
+Show All (20)"
+CA,CA AB 1988,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 4/14/2026,"As amended 4/14/2026:
+Creates the Preventing AI User Self Endangerment (PAUSE) Act, requiring a companion chatbot operator to adopt and make publicly available policies and protocols for identifying and responding to crisis expressions by users.
+Requires that upon detection of a credible crisis expression, the chatbot should notify the user that a second credible crisis will trigger a pause in services, with communication to the user about resources to assist the user. Requires an operator to pause services for a second credible crisis expression within 72 hours until review from a human moderator.",Show All (15),MultiState,"CA AB 1988 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 4/14/2026:
+Creates the Preventing AI User Self Endangerment (PAUSE) Act, requiring a companion chatbot operator to adopt and make publicly available policies and protocols for identifying and responding to crisis expressions by users.
+Requires that upon detection of a credible crisis expression, the chatbot should notify the user that a second credible crisis will trigger a pause in services, with communication to the user about resources to assist the user. Requires an operator to pause services for a second credible crisis expression within 72 hours until review from a human moderator.
+Actions:
+Show All (15)"
+CA,CA AB 2023,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/27/2026,"As amended on 4/27/2026:
+Requires companion chatbot operators to verify the age of users.
+Requires operators to perform comprehensive risk assessments to identify child safety risks.
+Requires operators to implement a documented crisis response protocol to reduce the risk that a companion chatbot generates content promoting suicidal ideation, suicide, or self-harm to a child user.
+Requires safeguards for child users that include usage reminders and disclosures, age-appropriate risk prompts, and other protective design features.
+Requires parent-controlled default settings that limit chatbot use by children, including ephemeral conversations by default, restricted notification hours, and caps of one hour per session and two hours per day.
+Requires a child-friendly notice mechanism to that the user is interacting with AI, with periodic reminders during extended use.
+Requires measures that prevent the chatbot from encouraging self-harm, suicidal ideation, consumption of narcotics or alcohol, disordered eating, or harm to others, offering mental health treatment, engaging in sexual or abusive content, manipulating or discouraging healthy behavior, misrepresenting themselves as human, or promoting spending, advertising, or overly sycophantic interactions with child users.
+Requires offering parental controls.
+Prohibits operators from targeting ads to children, misusing children’s personal data, and using manipulative design that interferes with user or parental choice or access to safety and privacy controls.
+The original bill made nonsubstantive changes, but the bill was amended on 3/19/2026 to include substantive provisions. The bill amended penalties for chatbots until the 3/25/2026 amendment replaced those provisions with chatbot regulation provisions.
+The 4/27/2026 amendment clarifies ""covered harm"", deletes definition of ""personalize"", and modifies age verification procedures.",Show All (19),MultiState,"CA AB 2023 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/27/2026:
+Requires companion chatbot operators to verify the age of users.
+Requires operators to perform comprehensive risk assessments to identify child safety risks.
+Requires operators to implement a documented crisis response protocol to reduce the risk that a companion chatbot generates content promoting suicidal ideation, suicide, or self-harm to a child user.
+Requires safeguards for child users that include usage reminders and disclosures, age-appropriate risk prompts, and other protective design features.
+Requires parent-controlled default settings that limit chatbot use by children, including ephemeral conversations by default, restricted notification hours, and caps of one hour per session and two hours per day.
+Requires a child-friendly notice mechanism to that the user is interacting with AI, with periodic reminders during extended use.
+Requires measures that prevent the chatbot from encouraging self-harm, suicidal ideation, consumption of narcotics or alcohol, disordered eating, or harm to others, offering mental health treatment, engaging in sexual or abusive content, manipulating or discouraging healthy behavior, misrepresenting themselves as human, or promoting spending, advertising, or overly sycophantic interactions with child users.
+Requires offering parental controls.
+Prohibits operators from targeting ads to children, misusing children’s personal data, and using manipulative design that interferes with user or parental choice or access to safety and privacy controls.
+The original bill made nonsubstantive changes, but the bill was amended on 3/19/2026 to include substantive provisions. The bill amended penalties for chatbots until the 3/25/2026 amendment replaced those provisions with chatbot regulation provisions.
+The 4/27/2026 amendment clarifies ""covered harm"", deletes definition of ""personalize"", and modifies age verification procedures.
+Actions:
+Show All (19)"
+CA,CA AB 2025,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As introduced,"As introduced:
+Requires advertisements for rental properties that use digitally altered images to disclose the alteration and provide the original, unaltered image or a link to it.
+Defines ""digitally altered image"" to include adding, removing, or changing elements such as fixtures, landscaping, or views, while excluding common photo editing adjustments like lighting or color correction.
+Specifies that a violation of these requirements by a real estate licensee constitutes a violation of the Real Estate Law.",Show All (12),MultiState,"CA AB 2025 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As introduced:
+Requires advertisements for rental properties that use digitally altered images to disclose the alteration and provide the original, unaltered image or a link to it.
+Defines ""digitally altered image"" to include adding, removing, or changing elements such as fixtures, landscaping, or views, while excluding common photo editing adjustments like lighting or color correction.
+Specifies that a violation of these requirements by a real estate licensee constitutes a violation of the Real Estate Law.
+Actions:
+Show All (12)"
+CA,CA AB 2027,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 4/9/2026,"As amended 4/9/2026:
+Prohibits an employer from using a worker’s personal information to train an artificial intelligence system to replicate, automate, or replace a worker’s job.
+Prohibits an employer or vendor from selling, disclosing, or otherwise providing access to worker personal information to a third party for such a purpose.
+Requires a contract between an employer and vendor to include a requirement that the vendor implement and maintain reasonable security procedures to protect the worker’s personal information from, among other things, unauthorized or illegal access.
+Requires the Labor Commissioner and authorizes a public prosecutor to enforce these provisions.
+Permits a private right of action for violations.",Show All (18),MultiState,"CA AB 2027 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 4/9/2026:
+Prohibits an employer from using a worker’s personal information to train an artificial intelligence system to replicate, automate, or replace a worker’s job.
+Prohibits an employer or vendor from selling, disclosing, or otherwise providing access to worker personal information to a third party for such a purpose.
+Requires a contract between an employer and vendor to include a requirement that the vendor implement and maintain reasonable security procedures to protect the worker’s personal information from, among other things, unauthorized or illegal access.
+Requires the Labor Commissioner and authorizes a public prosecutor to enforce these provisions.
+Permits a private right of action for violations.
+Actions:
+Show All (18)"
+CA,CA AB 2169,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/23/2026,"As amended on 4/23/2026:
+Creates the Digital Choice Act, requiring social media companies and artificial intelligence deployers to, upon request, a portable copy of their personal information, contextual data, and social graph within five business days.
+Requires social media companies to implement a third-party-accessible interoperability interface allowing a user to share their social graph data with other designated social media platforms.
+Requires operators of artificial intelligence models to implement a third-party-accessible interoperability interface allowing a user to share their contextual data with other designated artificial intelligence models.
+Authorizes the Attorney General to enforce these provisions and to impose administrative fines for violations.",Show All (13),MultiState,"CA AB 2169 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/23/2026:
+Creates the Digital Choice Act, requiring social media companies and artificial intelligence deployers to, upon request, a portable copy of their personal information, contextual data, and social graph within five business days.
+Requires social media companies to implement a third-party-accessible interoperability interface allowing a user to share their social graph data with other designated social media platforms.
+Requires operators of artificial intelligence models to implement a third-party-accessible interoperability interface allowing a user to share their contextual data with other designated artificial intelligence models.
+Authorizes the Attorney General to enforce these provisions and to impose administrative fines for violations.
+Actions:
+Show All (13)"
+CA,CA AB 2193,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 4/8/2026,"As amended 4/8/2026:
+Requires a citation for a traffic violation by a level 4 or 5 autonomous vehicle to be issued to the manufacturer of the autonomous technology if a traffic violation was committed while either the vehicle did not have a person in the driver’s seat or the vehicle had a person in the driver’s seat and the autonomous technology was engaged.
+Requires a citation to be issued to the driver of an autonomous vehicle of any level if a traffic violation was committed while there was a person in the driver’s seat and the autonomous technology was not engaged.
+Requires a citation to be issued to the driver of a level 3 autonomous vehicle if a traffic violation was committed while there was a person in the driver’s seat and the autonomous technology was engaged.",Show All (15),MultiState,"CA AB 2193 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 4/8/2026:
+Requires a citation for a traffic violation by a level 4 or 5 autonomous vehicle to be issued to the manufacturer of the autonomous technology if a traffic violation was committed while either the vehicle did not have a person in the driver’s seat or the vehicle had a person in the driver’s seat and the autonomous technology was engaged.
+Requires a citation to be issued to the driver of an autonomous vehicle of any level if a traffic violation was committed while there was a person in the driver’s seat and the autonomous technology was not engaged.
+Requires a citation to be issued to the driver of a level 3 autonomous vehicle if a traffic violation was committed while there was a person in the driver’s seat and the autonomous technology was engaged.
+Actions:
+Show All (15)"
+CA,CA AB 2212,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/23/2026,"As amended on 4/23/2026:
+Expands the definitions of ""sexual harassment"" and ""sexual exploitation"" to include technology-facilitated acts, such as the non-consensual creation or distribution of ""digitized sexually explicit material.""
+Requires postsecondary institutions, as a condition for receiving state student financial aid funds, to adopt policies prohibiting the non-consensual creation or distribution of digitized sexually explicit material.
+Creates a program, upon appropriation, to provide up to $1,000 in financial assistance to student victims to help with the removal of digitized sexually explicit material.
+Expands mandatory student training and informational materials at postsecondary institutions to include topics on sexual exploitation and technology-facilitated sexual harassment.",Show All (17),MultiState,"CA AB 2212 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/23/2026:
+Expands the definitions of ""sexual harassment"" and ""sexual exploitation"" to include technology-facilitated acts, such as the non-consensual creation or distribution of ""digitized sexually explicit material.""
+Requires postsecondary institutions, as a condition for receiving state student financial aid funds, to adopt policies prohibiting the non-consensual creation or distribution of digitized sexually explicit material.
+Creates a program, upon appropriation, to provide up to $1,000 in financial assistance to student victims to help with the removal of digitized sexually explicit material.
+Expands mandatory student training and informational materials at postsecondary institutions to include topics on sexual exploitation and technology-facilitated sexual harassment.
+Actions:
+Show All (17)"
+CA,CA AB 2291,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/6/2026,"As amended on 4/6/2026:
+Directs the State Department of Education to conduct a study on nonconsensual artificial intimate images involving pupils in kindergarten and grades 1 to 12.
+Requires the study to include, among other things, a summary of the resources for schools regarding nonconsensual artificial intimate images and the effects of nonconsensual artificial intimate images on pupils.
+The original bill made nonsubstantive changes, but the bill was amended on 3/19/2026 to include substantive provisions. The 4/6/2026 amendment adds ""artificial"" images.",Show All (9),MultiState,"CA AB 2291 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/6/2026:
+Directs the State Department of Education to conduct a study on nonconsensual artificial intimate images involving pupils in kindergarten and grades 1 to 12.
+Requires the study to include, among other things, a summary of the resources for schools regarding nonconsensual artificial intimate images and the effects of nonconsensual artificial intimate images on pupils.
+The original bill made nonsubstantive changes, but the bill was amended on 3/19/2026 to include substantive provisions. The 4/6/2026 amendment adds ""artificial"" images.
+Actions:
+Show All (9)"
+CA,CA AB 2392,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/23/2026,"As amended on 4/23/2026:
+Requires the California Community Colleges and the California State University and requests the University of California to provide training to students, faculty, or staff on relevant policies concerning the use of artificial intelligence and a disclosure of privacy policies for the generative artificial intelligence product, before its use.",Show All (15),MultiState,"CA AB 2392 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/23/2026:
+Requires the California Community Colleges and the California State University and requests the University of California to provide training to students, faculty, or staff on relevant policies concerning the use of artificial intelligence and a disclosure of privacy policies for the generative artificial intelligence product, before its use.
+Actions:
+Show All (15)"
+CA,CA AB 2403,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 4/13/2026,"As amended 4/13/2026:
+Allows a tax credit for the production of commercials, excluding commercials produced entirely through AI.
+NOTE: 4/13 amended bill includes a sunset date of January 1, 2032, provides a credit for expenses exceeding $500,000, and provides clarification that the AI technology utilized cannot replace or diminish the job functions of a human worker.
+NOTE: 3/19 amendment provides substantive language to shell bill.",Show All (19),MultiState,"CA AB 2403 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 4/13/2026:
+Allows a tax credit for the production of commercials, excluding commercials produced entirely through AI.
+NOTE: 4/13 amended bill includes a sunset date of January 1, 2032, provides a credit for expenses exceeding $500,000, and provides clarification that the AI technology utilized cannot replace or diminish the job functions of a human worker.
+NOTE: 3/19 amendment provides substantive language to shell bill.
+Actions:
+Show All (19)"
+CA,CA AB 2412,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/9/2026,"As amended on 4/9/2026:
+Expands the requirement for a state agency using generative artificial intelligence to include a disclaimer from communications regarding government services and benefits to all communications with the public.",Show All (13),MultiState,"CA AB 2412 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/9/2026:
+Expands the requirement for a state agency using generative artificial intelligence to include a disclaimer from communications regarding government services and benefits to all communications with the public.
+Actions:
+Show All (13)"
+CA,CA AB 2416,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As introduced,"As introduced:
+Makes non-substantive, technical changes to provisions related to the unauthorized use of a person's name, voice, signature, photograph, or likeness.",Show All (2),MultiState,"CA AB 2416 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As introduced:
+Makes non-substantive, technical changes to provisions related to the unauthorized use of a person's name, voice, signature, photograph, or likeness.
+Actions:
+Show All (2)"
+CA,CA AB 2431,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 4/9/2026,"As amended 4/9/2026:
+Requires a determination to downcode a claim, which is the unilateral alteration by a payer of the service or procedure code submitted on a claim resulting in a lower payment, to include a documented review of the clinical information supporting the billed service.
+Establishes requirements for and limitations of downcoding decisions, and, if a claim is downcoded.
+Requires a plan or insurer to provide a billing provider with specified information and a clear and accessible process for disputing downcoded claims.",Show All (12),MultiState,"CA AB 2431 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 4/9/2026:
+Requires a determination to downcode a claim, which is the unilateral alteration by a payer of the service or procedure code submitted on a claim resulting in a lower payment, to include a documented review of the clinical information supporting the billed service.
+Establishes requirements for and limitations of downcoding decisions, and, if a claim is downcoded.
+Requires a plan or insurer to provide a billing provider with specified information and a clear and accessible process for disputing downcoded claims.
+Actions:
+Show All (12)"
+CA,CA AB 2487,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 3/19/2026,"As amended on 3/19/2026:
+Enacts the Artificial Intelligence Education and Workforce Development Act.
+Directs the California Community Colleges to develop and disseminate statewide guidance to community college districts on the use of AI in community colleges and the development of model curriculum on AI for use in community colleges.
+Directs development of partnerships to develop and implement AI literacy and skills development initiatives.
+Directs community colleges to support the integration of AI literacy into the preparation and ongoing professional development of community college instructors.
+Creates a working group to study barriers to support community college districts in responsibly providing and deploying cloud-based AI services.
+Establishes a pilot program that encourages deeper integration and adoption of AI tools in community college classrooms.
+Directs the Office of Small Business Advocate to establish and maintain for small businesses educational resources and modules containing information on specified topics related to AI.
+Directs GO-Biz to support training, reskilling, and upskilling initiatives for workers using AI or supporting the AI industry and establish local AI training hubs.
+The original bill made nonsubstantive changes, but the bill was amended on 3/19/2026 to include substantive provisions.",Show All (7),MultiState,"CA AB 2487 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 3/19/2026:
+Enacts the Artificial Intelligence Education and Workforce Development Act.
+Directs the California Community Colleges to develop and disseminate statewide guidance to community college districts on the use of AI in community colleges and the development of model curriculum on AI for use in community colleges.
+Directs development of partnerships to develop and implement AI literacy and skills development initiatives.
+Directs community colleges to support the integration of AI literacy into the preparation and ongoing professional development of community college instructors.
+Creates a working group to study barriers to support community college districts in responsibly providing and deploying cloud-based AI services.
+Establishes a pilot program that encourages deeper integration and adoption of AI tools in community college classrooms.
+Directs the Office of Small Business Advocate to establish and maintain for small businesses educational resources and modules containing information on specified topics related to AI.
+Directs GO-Biz to support training, reskilling, and upskilling initiatives for workers using AI or supporting the AI industry and establish local AI training hubs.
+The original bill made nonsubstantive changes, but the bill was amended on 3/19/2026 to include substantive provisions.
+Actions:
+Show All (7)"
+CA,CA AB 2502,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As introduced,"As introduced:
+Specifies that for the purposes of a driving under the influence (DUI) offense, the term ""drive"" includes the volitional movement of a vehicle with Level 0, 1, 2, or 3 driving automation.",Show All (11),MultiState,"CA AB 2502 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As introduced:
+Specifies that for the purposes of a driving under the influence (DUI) offense, the term ""drive"" includes the volitional movement of a vehicle with Level 0, 1, 2, or 3 driving automation.
+Actions:
+Show All (11)"
+CA,CA AB 2504,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/16/2026,"As amended on 4/16/2026:
+Directs the establishment of the Future of Creative Industries Pilot Program.
+The original version of the bill related to dental licensure, but those provisions were deleted and replaced on 3/17/2026.
+The 4/16/2026 amendment deletes the proposed pilot program for addressing employment dislocations associated with artificial intelligence at the California Community Colleges and Artificial Intelligence Upskilling Creatives pilot program.",Show All (18),MultiState,"CA AB 2504 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/16/2026:
+Directs the establishment of the Future of Creative Industries Pilot Program.
+The original version of the bill related to dental licensure, but those provisions were deleted and replaced on 3/17/2026.
+The 4/16/2026 amendment deletes the proposed pilot program for addressing employment dislocations associated with artificial intelligence at the California Community Colleges and Artificial Intelligence Upskilling Creatives pilot program.
+Actions:
+Show All (18)"
+CA,CA AB 2544,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 3/19/2026,"As amended on 3/19/2026:
+Directs GO-Biz to establish and administer a pilot program to develop a model for delivering high-quality, workforce-centered artificial intelligence literacy instruction focused on careers in the entertainment industry.
+The original bill made nonsubstantive changes, but the bill was amended on 3/19/2026 to include substantive provisions.",Show All (5),MultiState,"CA AB 2544 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 3/19/2026:
+Directs GO-Biz to establish and administer a pilot program to develop a model for delivering high-quality, workforce-centered artificial intelligence literacy instruction focused on careers in the entertainment industry.
+The original bill made nonsubstantive changes, but the bill was amended on 3/19/2026 to include substantive provisions.
+Actions:
+Show All (5)"
+CA,CA AB 2564,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 4/16/2026,"As amended 4/16/2026:
+Prohibits a retailer from engaging in surveillance pricing, defined as offering a customized price for a good to a consumer based on personal information collected via electronic surveillance technology.
+Exempts certain discounts from the prohibition, including those offered through loyalty programs, to broadly defined groups like teachers or seniors, or based on the differential cost of providing the good.
+Authorizes public prosecutors to seek civil penalties for violations and allows a consumer to bring an action for injunctive relief.
+The 3/23/2026 amendment makes a minor nonsubstantive change.
+NOTE: 4/16 amended version establishes a retailer who violates these restrictions will be liable for, upon a civil action brought by the Attorney General, a city attorney, or a county counsel, with each violation with respect to an individual consumer or transaction constituting a separate and distinct violation of a civil penalty not to exceed $12,500 and further listed penalties.",Show All (15),MultiState,"CA AB 2564 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 4/16/2026:
+Prohibits a retailer from engaging in surveillance pricing, defined as offering a customized price for a good to a consumer based on personal information collected via electronic surveillance technology.
+Exempts certain discounts from the prohibition, including those offered through loyalty programs, to broadly defined groups like teachers or seniors, or based on the differential cost of providing the good.
+Authorizes public prosecutors to seek civil penalties for violations and allows a consumer to bring an action for injunctive relief.
+The 3/23/2026 amendment makes a minor nonsubstantive change.
+NOTE: 4/16 amended version establishes a retailer who violates these restrictions will be liable for, upon a civil action brought by the Attorney General, a city attorney, or a county counsel, with each violation with respect to an individual consumer or transaction constituting a separate and distinct violation of a civil penalty not to exceed $12,500 and further listed penalties.
+Actions:
+Show All (15)"
+CA,CA AB 2575,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/23/2026,"As amended on 4/23/2026:
+Prohibits the developer, modifier, or user of a healthcare AI system from using a healthcare professional's failure to override the system's output as a defense against liability.
+Requires a health facility or clinic using a clinical automated decision system or generative artificial intelligence system for patient care to disclose detailed information about the tool to the using health care professional, including notice that the professional is permitted to override the tool's output.
+Prohibits an employer from using or deploying technology to replace or limit a health care worker's professional judgment in patient care.
+Prohibits an employer from retaliating against a health care worker for their decision to either override or comply with the output of an employer-approved technology.
+The 4/9/2026 amendment specifies the disclosure.",Show All (21),MultiState,"CA AB 2575 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/23/2026:
+Prohibits the developer, modifier, or user of a healthcare AI system from using a healthcare professional's failure to override the system's output as a defense against liability.
+Requires a health facility or clinic using a clinical automated decision system or generative artificial intelligence system for patient care to disclose detailed information about the tool to the using health care professional, including notice that the professional is permitted to override the tool's output.
+Prohibits an employer from using or deploying technology to replace or limit a health care worker's professional judgment in patient care.
+Prohibits an employer from retaliating against a health care worker for their decision to either override or comply with the output of an employer-approved technology.
+The 4/9/2026 amendment specifies the disclosure.
+Actions:
+Show All (21)"
+CA,CA AB 2583,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/21/2026,"As amended on 4/21/2026:
+Requires the Small Business Advocate to provide assistance to small businesses in evaluating and implementing artificial intelligence, including by providing guidance, developing training materials, and conducting outreach.",Show All (15),MultiState,"CA AB 2583 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/21/2026:
+Requires the Small Business Advocate to provide assistance to small businesses in evaluating and implementing artificial intelligence, including by providing guidance, developing training materials, and conducting outreach.
+Actions:
+Show All (15)"
+CA,CA AB 2653,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/23/2026,"As amended on 4/23/2026:
+Directs a study to assess labor practices underlying the development of modern foundation models and associated artificial intelligence systems and develop recommendations regarding whether and how the state should incorporate labor standards into procurement decisions for foundation models and associated artificial intelligence systems.
+The bill previously prohibited state procurement of AI models associated with certain labor practices, but those provisions were deleted and replaced by a study.",Show All (21),MultiState,"CA AB 2653 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/23/2026:
+Directs a study to assess labor practices underlying the development of modern foundation models and associated artificial intelligence systems and develop recommendations regarding whether and how the state should incorporate labor standards into procurement decisions for foundation models and associated artificial intelligence systems.
+The bill previously prohibited state procurement of AI models associated with certain labor practices, but those provisions were deleted and replaced by a study.
+Actions:
+Show All (21)"
+CA,CA AB 2656,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/15/2026,"As amended on 4/15/2026:
+Requires certain state and local public employers to provide written notice to a recognized employee organization at least 45 days before taking an action to develop, purchase, implement, or utilize GenAI to perform a service that is within the scope of work of the job classification represented by the recognized employee organization.
+The original bill made nonsubstantive changes, but the bill was amended on 3/19/2026 to include substantive provisions.",Show All (18),MultiState,"CA AB 2656 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/15/2026:
+Requires certain state and local public employers to provide written notice to a recognized employee organization at least 45 days before taking an action to develop, purchase, implement, or utilize GenAI to perform a service that is within the scope of work of the job classification represented by the recognized employee organization.
+The original bill made nonsubstantive changes, but the bill was amended on 3/19/2026 to include substantive provisions.
+Actions:
+Show All (18)"
+CA,CA AB 2713,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/21/2026,"As amended on 4/21/2026:
+Requires a large online platform to detect whether any provenance data that is compliant with widely adopted specifications adopted by an established standards-setting body is embedded into or attached to content distributed on the large online platform.
+Prohibits a large online platform from knowingly stripping provenance data or a digital signature that is downloaded from the large online platform.",Show All (13),MultiState,"CA AB 2713 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/21/2026:
+Requires a large online platform to detect whether any provenance data that is compliant with widely adopted specifications adopted by an established standards-setting body is embedded into or attached to content distributed on the large online platform.
+Prohibits a large online platform from knowingly stripping provenance data or a digital signature that is downloaded from the large online platform.
+Actions:
+Show All (13)"
+CA,CA SB 7,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As vetoed,"As vetoed:
+Requires an employer to provide a written notice that an automated decision system(ADS) is used for employment-related decisions to all workers that will be foreseeably directly affected, as well as applicants if ADS is used in hiring.
+Requires an employer to maintain an updated list of all ADS currently in use.
+Prohibits the functions, purposes, and manner of use of ADS.
+Requires an employer to provide a worker access to the most recent 12 months of worker's own work data primarily used by the ADS to make employment decisions.
+Requires an employer that primarily relied on an ADS to make a discipline, termination, or deactivation decision to provide the affected worker with a written notice.
+Requires the employer to follow a certain procedure for appeals.
+Establishes a process for an appeal of a decision.
+Prohibits an employer from taking adverse action against an employee for exercising rights under this act.
+Provides for enforcement and penalties.
+Exempts certain parties covered by a valid collective bargaining agreement.",Show All (47),MultiState,"CA SB 7 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As vetoed:
+Requires an employer to provide a written notice that an automated decision system(ADS) is used for employment-related decisions to all workers that will be foreseeably directly affected, as well as applicants if ADS is used in hiring.
+Requires an employer to maintain an updated list of all ADS currently in use.
+Prohibits the functions, purposes, and manner of use of ADS.
+Requires an employer to provide a worker access to the most recent 12 months of worker's own work data primarily used by the ADS to make employment decisions.
+Requires an employer that primarily relied on an ADS to make a discipline, termination, or deactivation decision to provide the affected worker with a written notice.
+Requires the employer to follow a certain procedure for appeals.
+Establishes a process for an appeal of a decision.
+Prohibits an employer from taking adverse action against an employee for exercising rights under this act.
+Provides for enforcement and penalties.
+Exempts certain parties covered by a valid collective bargaining agreement.
+Actions:
+Show All (47)"
+CA,CA SB 11,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As vetoed,"As vetoed:
+Requires any person or entity that makes available to consumers any artificial intelligence technology that enables a user to create a digital replica, to provide a consumer warning that unlawful use of the technology to depict another person without prior consent may result in civil or criminal liability for the user.
+Requires the warning to be displayed to the consumer before their first use of the technology and thereafter be hyperlinked to from any page or screen where the consumer may input a prompt to the technology and included in the terms and conditions for use of the technology.
+Removes the provisions establishing the rebuttable presumption when an employee’s likeness or photograph appears in an advertisement or other publication.
+Requires the Judicial Council to review the impact of artificial intelligence on the introduction of evidence in court proceedings and develop rules.
+Clarifies the use of a digital replica with the intent to impersonate another is deemed to be a false personation.",Show All (50),MultiState,"CA SB 11 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As vetoed:
+Requires any person or entity that makes available to consumers any artificial intelligence technology that enables a user to create a digital replica, to provide a consumer warning that unlawful use of the technology to depict another person without prior consent may result in civil or criminal liability for the user.
+Requires the warning to be displayed to the consumer before their first use of the technology and thereafter be hyperlinked to from any page or screen where the consumer may input a prompt to the technology and included in the terms and conditions for use of the technology.
+Removes the provisions establishing the rebuttable presumption when an employee’s likeness or photograph appears in an advertisement or other publication.
+Requires the Judicial Council to review the impact of artificial intelligence on the introduction of evidence in court proceedings and develop rules.
+Clarifies the use of a digital replica with the intent to impersonate another is deemed to be a false personation.
+Actions:
+Show All (50)"
+CA,CA SB 52,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 7/17/2025,"As amended 7/17/2025:
+Prohibits selling, licensing or providing an algorithmic device to two or more persons, with the intent or reasonable expectation that it be used by two or more persons to set rental terms for residential dwelling units.
+Prohibits the use of nonpublic competitor data in an algorithm used to set rent terms for residential dwellings.",Show All (32),MultiState,"CA SB 52 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 7/17/2025:
+Prohibits selling, licensing or providing an algorithmic device to two or more persons, with the intent or reasonable expectation that it be used by two or more persons to set rental terms for residential dwelling units.
+Prohibits the use of nonpublic competitor data in an algorithm used to set rent terms for residential dwellings.
+Actions:
+Show All (32)"
+CA,CA SB 69,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 6/23/2025,"As amended 6/23/2025:
+Directs the Attorney General to establish and maintain a program to build internal expertise in artificial intelligence and submit a public report to the Legislature describing the program, key developments in artificial intelligence law and policy, and recommendations for additional state oversight or safeguards.
+The original version of the bill related to vehicle emissions, but those provisions were deleted on 6/23/2025.",Show All (34),MultiState,"CA SB 69 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 6/23/2025:
+Directs the Attorney General to establish and maintain a program to build internal expertise in artificial intelligence and submit a public report to the Legislature describing the program, key developments in artificial intelligence law and policy, and recommendations for additional state oversight or safeguards.
+The original version of the bill related to vehicle emissions, but those provisions were deleted on 6/23/2025.
+Actions:
+Show All (34)"
+CA,CA SB 102,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 6/24/25,"As amended 6/24/25:
+States the Legislature's intent that all state departments, agencies, or other entities under the Governor’s administration using state fiscal or personnel resources to implement or maintain Generative Artificial Intelligence (GenAI) projects to complete Generative Artificial Intelligence Risk Assessment (Sec 11.25).
+Repeals funds used for environmental justice.
+Increases funds for mental health in the state.
+Encourages community college districts providing textbooks or digital course content to first use open educational resources.
+Appropriates funds to support the implementation of the universal school meals program.
+Removes language stating that funds not be used for legal services defending an immigrant against removal from the United States or another immigration remedy based on a documented felony conviction and appropriates funds to provide immigration-related services, including removal defense.
+Directs state agencies using generative AI for fiscal or personnel resources to comply with relevant State Administrative Manual (SAM) and Statewide Information Management Manual (SIMM) requirements.",Show All (10),MultiState,"CA SB 102 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 6/24/25:
+States the Legislature's intent that all state departments, agencies, or other entities under the Governor’s administration using state fiscal or personnel resources to implement or maintain Generative Artificial Intelligence (GenAI) projects to complete Generative Artificial Intelligence Risk Assessment (Sec 11.25).
+Repeals funds used for environmental justice.
+Increases funds for mental health in the state.
+Encourages community college districts providing textbooks or digital course content to first use open educational resources.
+Appropriates funds to support the implementation of the universal school meals program.
+Removes language stating that funds not be used for legal services defending an immigrant against removal from the United States or another immigration remedy based on a documented felony conviction and appropriates funds to provide immigration-related services, including removal defense.
+Directs state agencies using generative AI for fiscal or personnel resources to comply with relevant State Administrative Manual (SAM) and Statewide Information Management Manual (SIMM) requirements.
+Actions:
+Show All (10)"
+CA,CA SB 238,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 5/1/2025,"As amended on 5/1/2025:
+Requires an employer to annually provide a notice to the department of all the workplace surveillance tools the employer is using in the workplace.",Show All (29),MultiState,"CA SB 238 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 5/1/2025:
+Requires an employer to annually provide a notice to the department of all the workplace surveillance tools the employer is using in the workplace.
+Actions:
+Show All (29)"
+CA,CA SB 259,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 9/9/2025,"As amended 9/9/2025:
+Prohibits a price offered to a consumer through the consumer’s online device from being generated in whole, or in part, based on any of certain input data, including the presence or absence of any software on the online device.
+Permits geolocation data of the online device to be used, and the consumer’s location may be accounted for, to generate a price to, among other things, determine a surcharge based on the real-time demand for the product or service in the consumer’s vicinity, when the product or service is provided immediately upon request.
+Excludes any coupon, discount, or other rebate, sale, or promotion that is separate from the price that reduces the price of goods ore services that is issued or offered to the general public on the same terms, and does not use input data.
+NOTE: 9/5 amendment prohibits the use of geolocation data of a consumer's online device to set a price based on inferences about the consumer made from such geolocation data.
+The 9/9 amendment exempts prices offered to consumers for the repair or maintenance of online devices or to calculate the trade-in value.",Show All (29),MultiState,"CA SB 259 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 9/9/2025:
+Prohibits a price offered to a consumer through the consumer’s online device from being generated in whole, or in part, based on any of certain input data, including the presence or absence of any software on the online device.
+Permits geolocation data of the online device to be used, and the consumer’s location may be accounted for, to generate a price to, among other things, determine a surcharge based on the real-time demand for the product or service in the consumer’s vicinity, when the product or service is provided immediately upon request.
+Excludes any coupon, discount, or other rebate, sale, or promotion that is separate from the price that reduces the price of goods ore services that is issued or offered to the general public on the same terms, and does not use input data.
+NOTE: 9/5 amendment prohibits the use of geolocation data of a consumer's online device to set a price based on inferences about the consumer made from such geolocation data.
+The 9/9 amendment exempts prices offered to consumers for the repair or maintenance of online devices or to calculate the trade-in value.
+Actions:
+Show All (29)"
+CA,CA SB 268,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 5/7/25,"As amended 5/7/25:
+Offers an exclusion from gross income for amounts received from a settlement entity to replace property damaged or destroyed by a disaster or accidental or human-caused event for which a state of emergency or local emergency was proclaimed.
+NOTE: amended bill (4/28) includes a disaster that was accidental or human-caused.",Show All (15),MultiState,"CA SB 268 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 5/7/25:
+Offers an exclusion from gross income for amounts received from a settlement entity to replace property damaged or destroyed by a disaster or accidental or human-caused event for which a state of emergency or local emergency was proclaimed.
+NOTE: amended bill (4/28) includes a disaster that was accidental or human-caused.
+Actions:
+Show All (15)"
+CA,CA SB 295,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 9/2/2025,"As amended on 9/2/2025:
+Prohibits a person from distributing or making recommendations based on the use of a pricing algorithm to two or more competitors, if the person knows or should have known that the pricing algorithm processes competitor data.
+Prohibits a person from using the recommendation of a pricing algorithm that processes competitor data, if the person has actual knowledge that the pricing algorithm uses or incorporates competitor data.
+Modifies the definition of a ""person"" to include any insurer subject to Article 10, Chapter 9, Part 2 of Division 1 of the Insurance Code and exempts any advisory organization subject to Article 4 Chapter 9, Part 2 of Division 1 of the Insurance Code.
+Modifies the definition of ""competitors"" to mean two or more businesses that offer a similar good, commodity, product, rental property, or service in the same market to the same customer base.
+Establishes an affirmative defense to liability under this prohibition for a person who demonstrates by a preponderance of evidence that they exercised reasonable due diligence before using the recommendations of a pricing algorithm.
+Specifies when the use, recommendation, or distribution of a pricing algorithm constitutes separate violations.
+Provisions do not apply to the distribution or use of a pricing algorithm if all of the competitor data processed by the pricing algorithm was collected more than one year before the use or distribution of the pricing algorithm.
+Authorizes the Attorney General or a district attorney to bring a civil action for a violation to seek restitution, punitive damages, a civil penalty of up to $25,000 per violation, and other appropriate relief.
+Requires a person to, upon request from the Attorney General, to provide information related to pricing algorithms.
+Exempts the development, distribution, output, or use of a credit score or computational tool either subject to specified law or provided by a commercial credit reporting agency.
+NOTE: 5/5 amendment adds language clarifying a person must have ""actual knowledge the pricing algorithm uses or incorporates competitor data."" Modifies the civil penalties. Removes pricing algorithm disclosure requirements for individuals above an annual revenue limit of $5 million.
+NOTE: 6/27 amendment authorizes an attorney to bring a civil action for 3 times the actual damages from the violation.
+NOTE: 7/14 amendment establishes an affirmative defense to liability, specifies what constitutes separate offenses, and modifies civil penalties to add restitution, punitive damages, and a maximum fine of $25,000 per violation.
+NOTE: 9/2 amendment amends the definition of ""person"" and ""competitors."" The amended version clarifies that the provisions do not apply to the development, distribution, output, or use of a credit score or other computational tool either subject to the Fair Credit Reporting Act or provided by a commercial credit reporting agency.",Show All (43),MultiState,"CA SB 295 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 9/2/2025:
+Prohibits a person from distributing or making recommendations based on the use of a pricing algorithm to two or more competitors, if the person knows or should have known that the pricing algorithm processes competitor data.
+Prohibits a person from using the recommendation of a pricing algorithm that processes competitor data, if the person has actual knowledge that the pricing algorithm uses or incorporates competitor data.
+Modifies the definition of a ""person"" to include any insurer subject to Article 10, Chapter 9, Part 2 of Division 1 of the Insurance Code and exempts any advisory organization subject to Article 4 Chapter 9, Part 2 of Division 1 of the Insurance Code.
+Modifies the definition of ""competitors"" to mean two or more businesses that offer a similar good, commodity, product, rental property, or service in the same market to the same customer base.
+Establishes an affirmative defense to liability under this prohibition for a person who demonstrates by a preponderance of evidence that they exercised reasonable due diligence before using the recommendations of a pricing algorithm.
+Specifies when the use, recommendation, or distribution of a pricing algorithm constitutes separate violations.
+Provisions do not apply to the distribution or use of a pricing algorithm if all of the competitor data processed by the pricing algorithm was collected more than one year before the use or distribution of the pricing algorithm.
+Authorizes the Attorney General or a district attorney to bring a civil action for a violation to seek restitution, punitive damages, a civil penalty of up to $25,000 per violation, and other appropriate relief.
+Requires a person to, upon request from the Attorney General, to provide information related to pricing algorithms.
+Exempts the development, distribution, output, or use of a credit score or computational tool either subject to specified law or provided by a commercial credit reporting agency.
+NOTE: 5/5 amendment adds language clarifying a person must have ""actual knowledge the pricing algorithm uses or incorporates competitor data."" Modifies the civil penalties. Removes pricing algorithm disclosure requirements for individuals above an annual revenue limit of $5 million.
+NOTE: 6/27 amendment authorizes an attorney to bring a civil action for 3 times the actual damages from the violation.
+NOTE: 7/14 amendment establishes an affirmative defense to liability, specifies what constitutes separate offenses, and modifies civil penalties to add restitution, punitive damages, and a maximum fine of $25,000 per violation.
+NOTE: 9/2 amendment amends the definition of ""person"" and ""competitors."" The amended version clarifies that the provisions do not apply to the development, distribution, output, or use of a credit score or other computational tool either subject to the Fair Credit Reporting Act or provided by a commercial credit reporting agency.
+Actions:
+Show All (43)"
+CA,CA SB 300,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 1/5/2026,"As amended on 1/5/2026:
+Requires a companion chatbot operator to prevent, rather than simply take ""reasonable measures"", the chatbot from producing sexually explicit visual material or conduct when it has constructive knowledge a user is a minor.
+Requires the operator to prevent the chatbot from facilitating the exchange of sexual material.
+The previous version of the bill related to conflicts of interest for public officials, but those provisions were replaced in the 1/5/2026 amendment by provisions relating to chatbots.",Show All (21),MultiState,"CA SB 300 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 1/5/2026:
+Requires a companion chatbot operator to prevent, rather than simply take ""reasonable measures"", the chatbot from producing sexually explicit visual material or conduct when it has constructive knowledge a user is a minor.
+Requires the operator to prevent the chatbot from facilitating the exchange of sexual material.
+The previous version of the bill related to conflicts of interest for public officials, but those provisions were replaced in the 1/5/2026 amendment by provisions relating to chatbots.
+Actions:
+Show All (21)"
+CA,CA SB 366,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/9/2025,"As amended on 4/9/2025:
+Requires the Department of General Services to contract with the University of California, Los Angeles Labor Center to conduct a study evaluating the impact of artificial intelligence on worker well-being, job quality, job types, different populations, and state revenues.",Show All (19),MultiState,"CA SB 366 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/9/2025:
+Requires the Department of General Services to contract with the University of California, Los Angeles Labor Center to conduct a study evaluating the impact of artificial intelligence on worker well-being, job quality, job types, different populations, and state revenues.
+Actions:
+Show All (19)"
+CA,CA SB 384,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 7/17/2025,"As amended 7/17/2025:
+Prohibits a seller from using a price-setting algorithm, with the intent or reasaonable expectation that it be used by 2 or more competitors in the same market if the person knows or should know that the algorithm processes nonpublic data, to set a price or supply level of a good or service, or a rent or occupancy level of rental property.
+Creates an affirmative defense to liability if the seller can show that they exercised reasonable due diligence.
+Authorizes the Attorney General, a district attorney, a city attorney, or county counsel to file a civil action for violations, including a civil penalty of up to $1,000 per violation.
+NOTE: 6/26 amendment replaces ""price-fixing"" with ""price-setting"" and adds competitor, nonpublic data provisions to algorithms.",Show All (29),MultiState,"CA SB 384 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 7/17/2025:
+Prohibits a seller from using a price-setting algorithm, with the intent or reasaonable expectation that it be used by 2 or more competitors in the same market if the person knows or should know that the algorithm processes nonpublic data, to set a price or supply level of a good or service, or a rent or occupancy level of rental property.
+Creates an affirmative defense to liability if the seller can show that they exercised reasonable due diligence.
+Authorizes the Attorney General, a district attorney, a city attorney, or county counsel to file a civil action for violations, including a civil penalty of up to $1,000 per violation.
+NOTE: 6/26 amendment replaces ""price-fixing"" with ""price-setting"" and adds competitor, nonpublic data provisions to algorithms.
+Actions:
+Show All (29)"
+CA,CA SB 420,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 5/23/2025,"As amended on 5/23/2025:
+Requires the developer of a high-risk automated decision system to perform an impact assessment. Requires a deployer to perform an impact assessment within two years of deployment. Allows a state agency that is a deployer to opt out of an assessment if certain conditions are met. Requires developers to make available to deployers certain documentation.
+Requires a deployer to disclose to a natural person if a high-risk automated decision system has made a decision the purpose, how the system was used, contact information and a link to a statement summarizing automated decision use. Requires providing an opportunity to appeal the decision with human review.
+Requires a developer or deployer to establish a governance program to govern the reasonably foreseeable risks of algorithmic discrimination.
+Prohibits deployment of an automated decision system that is likely to result in algorithmic discrimination. Restricts state agencies from awarding contracts for high-risk automated decision systems to a person that has violated certain laws.",Show All (22),MultiState,"CA SB 420 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 5/23/2025:
+Requires the developer of a high-risk automated decision system to perform an impact assessment. Requires a deployer to perform an impact assessment within two years of deployment. Allows a state agency that is a deployer to opt out of an assessment if certain conditions are met. Requires developers to make available to deployers certain documentation.
+Requires a deployer to disclose to a natural person if a high-risk automated decision system has made a decision the purpose, how the system was used, contact information and a link to a statement summarizing automated decision use. Requires providing an opportunity to appeal the decision with human review.
+Requires a developer or deployer to establish a governance program to govern the reasonably foreseeable risks of algorithmic discrimination.
+Prohibits deployment of an automated decision system that is likely to result in algorithmic discrimination. Restricts state agencies from awarding contracts for high-risk automated decision systems to a person that has violated certain laws.
+Actions:
+Show All (22)"
+CA,CA SB 430,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 1/5/2026,"As amended on 1/5/2026:
+Allows a local agency to use an automated decision system to confer supportive services, including eligibility services, benefits, and assistance, permits, or licenses, but only if it is used as one of the factors a user considers in reaching a decision.
+Prohibits using an automated decision system to substitute human judgment. Prohibits using output from an automated decision system as the sole basis for an adverse eligibility or benefit determination affecting a natural person. Requires human review before any adverse action is taken.
+Prohibits an agency from representing work generated solely by an automated decision system as the user’s own original work.
+Requires documentation or disclosure of automated decision system use.
+Requires the agency to verify accuracy and safeguard personal information and provide periodic audits.
+The previous version of the bill related to public sector workers, but those provisions were replaced with the 1/5/2026 amendment.",Show All (11),MultiState,"CA SB 430 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 1/5/2026:
+Allows a local agency to use an automated decision system to confer supportive services, including eligibility services, benefits, and assistance, permits, or licenses, but only if it is used as one of the factors a user considers in reaching a decision.
+Prohibits using an automated decision system to substitute human judgment. Prohibits using output from an automated decision system as the sole basis for an adverse eligibility or benefit determination affecting a natural person. Requires human review before any adverse action is taken.
+Prohibits an agency from representing work generated solely by an automated decision system as the user’s own original work.
+Requires documentation or disclosure of automated decision system use.
+Requires the agency to verify accuracy and safeguard personal information and provide periodic audits.
+The previous version of the bill related to public sector workers, but those provisions were replaced with the 1/5/2026 amendment.
+Actions:
+Show All (11)"
+CA,CA SB 468,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As introduced,"As introduced:
+Requires a high-risk AI deployer to have a duty to protect personal information. Requires an information security program.",Show All (13),MultiState,"CA SB 468 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As introduced:
+Requires a high-risk AI deployer to have a duty to protect personal information. Requires an information security program.
+Actions:
+Show All (13)"
+CA,CA SB 503,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 9/4/2025,"As amended 9/4/2025:
+Requires artificial intelligence developers and deployers to make reasonable efforts to identify AI systems that have a reasonably foreseeable risk of having biased impacts in health care decision-making. Requires mitigation of those risks.
+Requires, beginning January 1, 2027, developers to provide a report identifying compliance efforts before making an artificial intelligence system commercially or publicly available to a deployer.",Show All (44),MultiState,"CA SB 503 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 9/4/2025:
+Requires artificial intelligence developers and deployers to make reasonable efforts to identify AI systems that have a reasonably foreseeable risk of having biased impacts in health care decision-making. Requires mitigation of those risks.
+Requires, beginning January 1, 2027, developers to provide a report identifying compliance efforts before making an artificial intelligence system commercially or publicly available to a deployer.
+Actions:
+Show All (44)"
+CA,CA SB 511,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 1/5/2026,"As amended on 1/5/2026:
+Encourages school administrations, if the school maintains an internet website, to post on the school’s internet website information about community programs that offer nutrition assistance to families.
+NOTE: 1/5 amendment strikes the following provisions:
+- Requires zero-emission autonomous vehicle provisions to commence January 1, 2028, and apply to an autonomous vehicle with a model year of 2028 or later.
+- Revises the definition of autonomous vehicle to include a vehicle equipped with autonomous technology that meets the definition of Level 2 of that standard and restrict that definition only to the April 2021 version of the standard.
+- Clarifies that an autonomous vehicle has the ability to intentionally depart from its current lane of travel on a marked roadway while under the control of a driving automation system.
+- Deletes the active control or monitoring exception and instead excludes systems that enhance safety or provide driver assistance that are not capable of sustained automated steering of the vehicle.
+- Makes it a crime to modify a vehicle with before-market or aftermarket additions of software to give the vehicle the functionality of an autonomous vehicle.
+- Requires an autonomous vehicle owned or operated in this state that is manufactured after January 1, 2028, to be equipped with an electronic sensing device that can detect the presence of an unattended child under 6 years of age or a pet left inside the vehicle and for the vehicle to have the ability to notify the vehicle’s owner or first responders of the presence of the unattended child or pet.",Show All (15),MultiState,"CA SB 511 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 1/5/2026:
+Encourages school administrations, if the school maintains an internet website, to post on the school’s internet website information about community programs that offer nutrition assistance to families.
+NOTE: 1/5 amendment strikes the following provisions:
+- Requires zero-emission autonomous vehicle provisions to commence January 1, 2028, and apply to an autonomous vehicle with a model year of 2028 or later.
+- Revises the definition of autonomous vehicle to include a vehicle equipped with autonomous technology that meets the definition of Level 2 of that standard and restrict that definition only to the April 2021 version of the standard.
+- Clarifies that an autonomous vehicle has the ability to intentionally depart from its current lane of travel on a marked roadway while under the control of a driving automation system.
+- Deletes the active control or monitoring exception and instead excludes systems that enhance safety or provide driver assistance that are not capable of sustained automated steering of the vehicle.
+- Makes it a crime to modify a vehicle with before-market or aftermarket additions of software to give the vehicle the functionality of an autonomous vehicle.
+- Requires an autonomous vehicle owned or operated in this state that is manufactured after January 1, 2028, to be equipped with an electronic sensing device that can detect the presence of an unattended child under 6 years of age or a pet left inside the vehicle and for the vehicle to have the ability to notify the vehicle’s owner or first responders of the presence of the unattended child or pet.
+Actions:
+Show All (15)"
+CA,CA SB 572,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 7/3/2025,"As amended 7/3/2025:
+Requires a manufacturer of a Level 2 ADAS vehicle to report a crash involving its Level 2 ADAS vehicle to the Department of Motor Vehicles, including reporting the crash, as defined, within five days of the crash, as specified, if specified conditions pertaining to the crash are met.
+Requires the department to post this crash data on its internet website, as specified, and to transmit this data to the National Highway Traffic Safety Administration and the National Transportation Safety Board.
+Prohibits the department from publishing any proprietary business information, including any personally identifiable information, when posting crash data on its internet website and would make this information confidential and not subject to disclosure under certain public records provisions.
+Imposes a civil penalty of $27,874 per violation per day on a manufacturer that fails to report a crash pursuant to these provisions.",Show All (37),MultiState,"CA SB 572 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 7/3/2025:
+Requires a manufacturer of a Level 2 ADAS vehicle to report a crash involving its Level 2 ADAS vehicle to the Department of Motor Vehicles, including reporting the crash, as defined, within five days of the crash, as specified, if specified conditions pertaining to the crash are met.
+Requires the department to post this crash data on its internet website, as specified, and to transmit this data to the National Highway Traffic Safety Administration and the National Transportation Safety Board.
+Prohibits the department from publishing any proprietary business information, including any personally identifiable information, when posting crash data on its internet website and would make this information confidential and not subject to disclosure under certain public records provisions.
+Imposes a civil penalty of $27,874 per violation per day on a manufacturer that fails to report a crash pursuant to these provisions.
+Actions:
+Show All (37)"
+CA,CA SB 574,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 1/5/2026,"As amended on 1/5/2026:
+Regulates the use of generative artificial intelligence by attorneys, requiring that confidential, personal identifying, or other nonpublic information is not entered, the usage does not unlawfully discriminate against protected classes, and reasonable steps have been taken to verify accuracy, correct errors, and remove bias, offensive, or harmful content.
+Prohibits a brief, pleading, motion, or any other paper filed in any court from containing any citations that the attorney responsible for submitting the pleading has not personally read and verified.
+Prohibits an arbitrator from delegating any part of their decision-making process to any generative artificial intelligence tool. Requires disclosure for any usage.
+The previous version of this bill related to land use, but those provisions were replaced in the 1/5/2026 amendment.",Show All (22),MultiState,"CA SB 574 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 1/5/2026:
+Regulates the use of generative artificial intelligence by attorneys, requiring that confidential, personal identifying, or other nonpublic information is not entered, the usage does not unlawfully discriminate against protected classes, and reasonable steps have been taken to verify accuracy, correct errors, and remove bias, offensive, or harmful content.
+Prohibits a brief, pleading, motion, or any other paper filed in any court from containing any citations that the attorney responsible for submitting the pleading has not personally read and verified.
+Prohibits an arbitrator from delegating any part of their decision-making process to any generative artificial intelligence tool. Requires disclosure for any usage.
+The previous version of this bill related to land use, but those provisions were replaced in the 1/5/2026 amendment.
+Actions:
+Show All (22)"
+CA,CA SB 579,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 3/26/2025,"As amended on 3/26/2025:
+Creates a mental health and artificial intelligence working group.",Show All (14),MultiState,"CA SB 579 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 3/26/2025:
+Creates a mental health and artificial intelligence working group.
+Actions:
+Show All (14)"
+CA,CA SB 607,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 1/5/2026,"As amended on 1/5/2026:
+Allows the California Institutes for Science and Innovation to concentrate on including artificial intelligence.
+The previous version of this bill related to the California Science and Health Research Bond Act, but those provisions were replaced with the 1/5/2026 amendment.",Show All (37),MultiState,"CA SB 607 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 1/5/2026:
+Allows the California Institutes for Science and Innovation to concentrate on including artificial intelligence.
+The previous version of this bill related to the California Science and Health Research Bond Act, but those provisions were replaced with the 1/5/2026 amendment.
+Actions:
+Show All (37)"
+CA,CA SB 719,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 1/5/2026,"As amended on 1/5/2026:
+Amends the law requiring a state inventory of all high-risk automated decision systems to exempt an automated decision system developed and used exclusively for purposes of verifying a person’s eligibility for social services benefits and programs that meets certain criteria.
+The previous version of this bill related to school financial audits, but those provisions were replaced with the 1/5/2026 amendment.",Show All (27),MultiState,"CA SB 719 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 1/5/2026:
+Amends the law requiring a state inventory of all high-risk automated decision systems to exempt an automated decision system developed and used exclusively for purposes of verifying a person’s eligibility for social services benefits and programs that meets certain criteria.
+The previous version of this bill related to school financial audits, but those provisions were replaced with the 1/5/2026 amendment.
+Actions:
+Show All (27)"
+CA,CA SB 813,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 1/5/2026,"As amended on 1/5/2026:
+Establishes the California AI Standards and Safety Commission to maintain formal liaison relationships with state agencies deploying or procuring artificial intelligence, providing artificial intelligence technical expertise and artificial intelligence risk assessment, and designating one or more entities as independent verification organizations (IVOs).
+Directs IVOs to implement a plan for artificial intelligence risk mitigation and report regularly on existing evaluation resources and mitigation measures to mitigate observed and potential risks.
+The previous version of this bill established multistakeholder regulatory organizations to certifiy artificial intelligence models, but those provisions were replaced in the 1/5/2026 amendment.",Show All (29),MultiState,"CA SB 813 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 1/5/2026:
+Establishes the California AI Standards and Safety Commission to maintain formal liaison relationships with state agencies deploying or procuring artificial intelligence, providing artificial intelligence technical expertise and artificial intelligence risk assessment, and designating one or more entities as independent verification organizations (IVOs).
+Directs IVOs to implement a plan for artificial intelligence risk mitigation and report regularly on existing evaluation resources and mitigation measures to mitigate observed and potential risks.
+The previous version of this bill established multistakeholder regulatory organizations to certifiy artificial intelligence models, but those provisions were replaced in the 1/5/2026 amendment.
+Actions:
+Show All (29)"
+CA,CA SB 833,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 7/17/2025,"As amended on 7/17/2025:
+Requires a state agency responsible for operating, managing, overseeing, or controlling access to critical infrastructure, that deployers a covered artificial intelligence (AI) system to establish a human oversight mechanism that ensures a human monitors the system’s operations in real time and reviews and approves any plan or action proposed by the system before execution.
+Requires the Department of Technology to administer specialized training in artificial intelligence safety protocols and risk management techniques to oversight personnel.
+Requires an annual assessment of artificial intelligence systems and automated decision systems.
+Subjects each entity that fails to provide an AI adverse event report to a civil penalty.
+Authorizes the office to, among other things, authorize public or private entities to receive information about individual events or aggregated statistics for the purpose of collaboratively addressing identified harms.
+NOTE: Amended version adds provision, not included in the earlier bill, requiring any entity that engages in conduct that could materially impact critical infrastructure safety, security, or operations to report an artificial intelligence (AI) adverse event.",Show All (28),MultiState,"CA SB 833 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 7/17/2025:
+Requires a state agency responsible for operating, managing, overseeing, or controlling access to critical infrastructure, that deployers a covered artificial intelligence (AI) system to establish a human oversight mechanism that ensures a human monitors the system’s operations in real time and reviews and approves any plan or action proposed by the system before execution.
+Requires the Department of Technology to administer specialized training in artificial intelligence safety protocols and risk management techniques to oversight personnel.
+Requires an annual assessment of artificial intelligence systems and automated decision systems.
+Subjects each entity that fails to provide an AI adverse event report to a civil penalty.
+Authorizes the office to, among other things, authorize public or private entities to receive information about individual events or aggregated statistics for the purpose of collaboratively addressing identified harms.
+NOTE: Amended version adds provision, not included in the earlier bill, requiring any entity that engages in conduct that could materially impact critical infrastructure safety, security, or operations to report an artificial intelligence (AI) adverse event.
+Actions:
+Show All (28)"
+CA,CA SB 867,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 2/23/2026,"As amended on 2/23/2026:
+Prohibits the manufacture, sale, or exchange of a toy intended for a child that includes a companion chatbot if the toy is intended for a child 12 years of age or younger until 2031.
+The 2/23/2026 amendment clarifies applicability to toys intended for minors and clarifies civil liability.",Show All (14),MultiState,"CA SB 867 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 2/23/2026:
+Prohibits the manufacture, sale, or exchange of a toy intended for a child that includes a companion chatbot if the toy is intended for a child 12 years of age or younger until 2031.
+The 2/23/2026 amendment clarifies applicability to toys intended for minors and clarifies civil liability.
+Actions:
+Show All (14)"
+CA,CA SB 903,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/7/2026,"As amended on 4/7/2026:
+Prohibits an individual or entity from offering therapy or psychotherapy services, including through the use of AI, unless conducted by a licensed professional.
+Requires written or verbal informed consent from a patient to use artificial intelligence to record or transcribe psychotherapeutic communications, psychotherapy sessions, or triage or screening.
+Prohibits a licensed professional from allowing artificial intelligence to make independent therapeutic decisions, directly interact with clients, generate therapeutic recommendations, assessment results, diagnoses, or treatment plans without review and approval by the licensed professional, or detect emotions or mental states.
+Requires the licensed professional to take full responsibility for compliant deployment and clinical appropriateness.
+Authorizes the Department of Consumer Affairs to investigate violations and impose civil penalties up to $10,000 per violation.
+The 4/7/2026 amendment allows verbal consent. Adds psychotherapy services. Adds to supplementary services allowed. Prohibits conditioning access to care on patient consent. Clarifies the responsibility of a licensed professional. Clarifies confidentiality.",Show All (17),MultiState,"CA SB 903 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/7/2026:
+Prohibits an individual or entity from offering therapy or psychotherapy services, including through the use of AI, unless conducted by a licensed professional.
+Requires written or verbal informed consent from a patient to use artificial intelligence to record or transcribe psychotherapeutic communications, psychotherapy sessions, or triage or screening.
+Prohibits a licensed professional from allowing artificial intelligence to make independent therapeutic decisions, directly interact with clients, generate therapeutic recommendations, assessment results, diagnoses, or treatment plans without review and approval by the licensed professional, or detect emotions or mental states.
+Requires the licensed professional to take full responsibility for compliant deployment and clinical appropriateness.
+Authorizes the Department of Consumer Affairs to investigate violations and impose civil penalties up to $10,000 per violation.
+The 4/7/2026 amendment allows verbal consent. Adds psychotherapy services. Adds to supplementary services allowed. Prohibits conditioning access to care on patient consent. Clarifies the responsibility of a licensed professional. Clarifies confidentiality.
+Actions:
+Show All (17)"
+CA,CA SB 916,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 3/18/2026,"As amended on 3/18/2026:
+Extends existing law allowing courts to require plaintiffs challenging certain housing projects to post a financial bond to also cover student housing developments.
+The original bill made nonsubstantive changes to digital replica laws, but those provisions were deleted on 3/18/2026.",Show All (17),MultiState,"CA SB 916 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 3/18/2026:
+Extends existing law allowing courts to require plaintiffs challenging certain housing projects to post a financial bond to also cover student housing developments.
+The original bill made nonsubstantive changes to digital replica laws, but those provisions were deleted on 3/18/2026.
+Actions:
+Show All (17)"
+CA,CA SB 928,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 3/24/2026,"As amended 3/24/2026:
+Requires the instructor of record for a course of instruction to be a person who meets the rule provided by the trustees to serve as a faculty employee.",Show All (11),MultiState,"CA SB 928 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 3/24/2026:
+Requires the instructor of record for a course of instruction to be a person who meets the rule provided by the trustees to serve as a faculty employee.
+Actions:
+Show All (11)"
+CA,CA SB 947,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 4/22/2026,"As amended 4/22/2026:
+Prohibits employers from using an automated decision system (ADS) to prevent compliance with labor or civil rights laws, infer a worker's protected status, conduct predictive behavior analysis, or identify, profile, predict, or take adverse action against a line worker for exercising their legal rights.
+Requires human review and independent corroboration of an ADS output before using it to discipline, terminate, or deactivate a worker.
+Grants a worker the right to access their data used by an ADS and requires employers to provide a detailed notice when an ADS is primarily relied upon in a disciplinary, termination, or deactivation decision.
+Prohibits employer retaliation and creates a private right of action for workers to enforce these provisions.",Show All (18),MultiState,"CA SB 947 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 4/22/2026:
+Prohibits employers from using an automated decision system (ADS) to prevent compliance with labor or civil rights laws, infer a worker's protected status, conduct predictive behavior analysis, or identify, profile, predict, or take adverse action against a line worker for exercising their legal rights.
+Requires human review and independent corroboration of an ADS output before using it to discipline, terminate, or deactivate a worker.
+Grants a worker the right to access their data used by an ADS and requires employers to provide a detailed notice when an ADS is primarily relied upon in a disciplinary, termination, or deactivation decision.
+Prohibits employer retaliation and creates a private right of action for workers to enforce these provisions.
+Actions:
+Show All (18)"
+CA,CA SB 951,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 4/22/2026,"As amended 4/22/2026:
+Requires a covered employer to provide at least 90 days' advanced written notice to affected workers and government entities before a technological displacement affecting 25 or more workers or 25% of the workforce.
+Requires a covered employer to provide written notice to government entities when ceasing hiring due to the adoption of artificial intelligence or other automation.
+Grants workers of companies with more than 100 workers who are affected by a technological displacement a right of first bid on other positions and prohibits their termination during the 90-day notice period without reasonable and substantiated caused.
+Establishes penalties for failure to provide required notice, including back pay for affected employees and a civil penalty of up to $500 per day.
+Authorizes the Labor Commissioner to enforce these provisions and establishes the Technological Displacement Act Fund.",Show All (19),MultiState,"CA SB 951 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 4/22/2026:
+Requires a covered employer to provide at least 90 days' advanced written notice to affected workers and government entities before a technological displacement affecting 25 or more workers or 25% of the workforce.
+Requires a covered employer to provide written notice to government entities when ceasing hiring due to the adoption of artificial intelligence or other automation.
+Grants workers of companies with more than 100 workers who are affected by a technological displacement a right of first bid on other positions and prohibits their termination during the 90-day notice period without reasonable and substantiated caused.
+Establishes penalties for failure to provide required notice, including back pay for affected employees and a civil penalty of up to $500 per day.
+Authorizes the Labor Commissioner to enforce these provisions and establishes the Technological Displacement Act Fund.
+Actions:
+Show All (19)"
+CA,CA SB 1000,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 3/25/2026,"As amended on 3/25/2026:
+Amends the California AI Transparency Act to expand the definition of a ""covered provider"" of a generative AI system by removing the 1,000,000 monthly user threshold, applying the provenance data law to all publicly accessible systems.
+Requires a covered provider to make available a disclosure verification tool, rather than an AI detection tool. Allows including personal information in the output if the user consents. Restricts collecting, using, or retaining personal information beyond what is reasonably necessary for user authentication.
+Deletes the requirement for a covered provider to offer users the option to include a visible disclosure in AI-generated or altered content.
+Requires the machine-readable disclosure in AI-generated content to state whether the content was generated or modified by artificial intelligence.
+Requires revocation of a license of a third-party licensee within 48 hours, rather than 96 hours of discovering the third party is not including the disclosure.
+The 3/26/2026 amendment provides a covered provider shall not make access to the covered provider’s GenAI system or disclosure verification tool contingent upon providing personal information beyond what is strictly necessary.",Show All (14),MultiState,"CA SB 1000 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 3/25/2026:
+Amends the California AI Transparency Act to expand the definition of a ""covered provider"" of a generative AI system by removing the 1,000,000 monthly user threshold, applying the provenance data law to all publicly accessible systems.
+Requires a covered provider to make available a disclosure verification tool, rather than an AI detection tool. Allows including personal information in the output if the user consents. Restricts collecting, using, or retaining personal information beyond what is reasonably necessary for user authentication.
+Deletes the requirement for a covered provider to offer users the option to include a visible disclosure in AI-generated or altered content.
+Requires the machine-readable disclosure in AI-generated content to state whether the content was generated or modified by artificial intelligence.
+Requires revocation of a license of a third-party licensee within 48 hours, rather than 96 hours of discovering the third party is not including the disclosure.
+The 3/26/2026 amendment provides a covered provider shall not make access to the covered provider’s GenAI system or disclosure verification tool contingent upon providing personal information beyond what is strictly necessary.
+Actions:
+Show All (14)"
+CA,CA SB 1011,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 4/22/2026,"As amended 4/22/2026:
+Requires the PUC to adopt standards governing the use by electric or gas utilities' of artificial intelligence models to provide service to their customers.
+Requires gas and electric utilities to file plans with the PUC if they intend to use AI models to manage services.
+Authorizes the PUC to bar utilities from deploying AI to provide electric or gas service.
+Requires community aggregators using AI to adopt policies regarding its use.
+Note: 4/22/26 amendments remove references to ""high-risk automated decision systems"" and removes sections concerning job losses due to AI systems.",Show All (15),MultiState,"CA SB 1011 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 4/22/2026:
+Requires the PUC to adopt standards governing the use by electric or gas utilities' of artificial intelligence models to provide service to their customers.
+Requires gas and electric utilities to file plans with the PUC if they intend to use AI models to manage services.
+Authorizes the PUC to bar utilities from deploying AI to provide electric or gas service.
+Requires community aggregators using AI to adopt policies regarding its use.
+Note: 4/22/26 amendments remove references to ""high-risk automated decision systems"" and removes sections concerning job losses due to AI systems.
+Actions:
+Show All (15)"
+CA,CA SB 1015,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As introduced,"As introduced:
+Creates a new felony for any person who recruits, coerces, or uses a minor to harass, groom, or solicit harmful conduct or intimate images from another minor.
+Expands the crime of extortion to apply to a minor who knowingly threatens or coerces another minor to obtain sexual conduct or an intimate image, including an image generated by artificial intelligence.",Show All (14),MultiState,"CA SB 1015 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As introduced:
+Creates a new felony for any person who recruits, coerces, or uses a minor to harass, groom, or solicit harmful conduct or intimate images from another minor.
+Expands the crime of extortion to apply to a minor who knowingly threatens or coerces another minor to obtain sexual conduct or an intimate image, including an image generated by artificial intelligence.
+Actions:
+Show All (14)"
+CA,CA SB 1050,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/23/2026,"As amended on 4/23/2026:
+Prohibits the use of a synthetic performer in an advertisement without a clear and conspicuous disclosure that the performer is synthetic.
+Requires advertising platforms to remove and stop distributing ads featuring a synthetic performer once they receive a court order finding the ad unlawful, and to stop accepting payment to promote it.
+Exempts advertisements for expressive works, such as movies and video games, from the disclosure requirement if the use of the synthetic performer in the ad is consistent with its use in the work.",Show All (17),MultiState,"CA SB 1050 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/23/2026:
+Prohibits the use of a synthetic performer in an advertisement without a clear and conspicuous disclosure that the performer is synthetic.
+Requires advertising platforms to remove and stop distributing ads featuring a synthetic performer once they receive a court order finding the ad unlawful, and to stop accepting payment to promote it.
+Exempts advertisements for expressive works, such as movies and video games, from the disclosure requirement if the use of the synthetic performer in the ad is consistent with its use in the work.
+Actions:
+Show All (17)"
+CA,CA SB 1111,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 3/23/2026,"As amended 3/23/2026:
+Clarifies that a voice or likeness includes a digital replica in regards to prohibitions on use without consent, including for employers.
+Removes provisions establishing a rebuttable presumption that the failure to obtain consent from an employee for the use of a photo or likeness incidentally used in an advertisement was not a knowing use of the employee's photo or likeness.
+Clarifies that false impersonation includes the use of a digital replica with the intent to impersonate.
+The original bill was a shell bill related to the Contractors State License Law, but the 3/23/2026 amendment made substantive amendments.",Show All (16),MultiState,"CA SB 1111 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 3/23/2026:
+Clarifies that a voice or likeness includes a digital replica in regards to prohibitions on use without consent, including for employers.
+Removes provisions establishing a rebuttable presumption that the failure to obtain consent from an employee for the use of a photo or likeness incidentally used in an advertisement was not a knowing use of the employee's photo or likeness.
+Clarifies that false impersonation includes the use of a digital replica with the intent to impersonate.
+The original bill was a shell bill related to the Contractors State License Law, but the 3/23/2026 amendment made substantive amendments.
+Actions:
+Show All (16)"
+CA,CA SB 1119,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/28/2026,"As amended on 4/28/2026:
+Requires the operator of a companion chatbot to perform and document a comprehensive risk assessment to identify any child safety risks.
+Requires crisis response protocols for self-harm.
+Requires safeguards for child users that include usage reminders and disclosures and age-appropriate risk prompts.
+Requires default settings that include ephemeral mode for child users, no overnight push notifications, a one-hour limit on a single conversation, and a two-hour time limit for use in a day.
+Requires periodic reminders to a child user that the interaction is not with a human.
+Requires providing parental controls.
+Requires measures that prevent the companion chatbot from engaging in harmful or manipulative behaviors, such as encouraging self-harm, simulating human relationships, providing medical advice without regulation, enabling sexual content, or using engagement tactics that promote dependency or spending.
+Prohibits a companion chatbot from targeted advertising at a child, selling or sharing personal information of a child, or using dark patterns.
+The introduced version of the bill was a shell bill and the 3/25/2026 amendment added substantive provisions.
+The 4/28/2026 amendments clarify ""covered harm"", delete the definition of ""personalize"", modify age verification procedures, and amend penalties.",Show All (19),MultiState,"CA SB 1119 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/28/2026:
+Requires the operator of a companion chatbot to perform and document a comprehensive risk assessment to identify any child safety risks.
+Requires crisis response protocols for self-harm.
+Requires safeguards for child users that include usage reminders and disclosures and age-appropriate risk prompts.
+Requires default settings that include ephemeral mode for child users, no overnight push notifications, a one-hour limit on a single conversation, and a two-hour time limit for use in a day.
+Requires periodic reminders to a child user that the interaction is not with a human.
+Requires providing parental controls.
+Requires measures that prevent the companion chatbot from engaging in harmful or manipulative behaviors, such as encouraging self-harm, simulating human relationships, providing medical advice without regulation, enabling sexual content, or using engagement tactics that promote dependency or spending.
+Prohibits a companion chatbot from targeted advertising at a child, selling or sharing personal information of a child, or using dark patterns.
+The introduced version of the bill was a shell bill and the 3/25/2026 amendment added substantive provisions.
+The 4/28/2026 amendments clarify ""covered harm"", delete the definition of ""personalize"", modify age verification procedures, and amend penalties.
+Actions:
+Show All (19)"
+CA,CA SB 1142,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/23/2026,"As amended on 4/23/2026:
+Creates the Digital Dignity Act. Requires large online platforms that include generative AI tools that can create digital replicas to provide a mechanism for individuals to report content that violates the platform’s terms of service or a provision of law relating to the individual’s digital replica and to submit any certified court-ordered removal of any content involving the individual’s digital replica on the platform or finding that content involving the individual’s digital replica was defamatory, fraudulent, or any other form of image appropriation not permitted by law.
+Authorizes the Attorney General or a city attorney to bring a civil action to enforce the Act's provisions against AI platforms and seek civil penalties.",Show All (18),MultiState,"CA SB 1142 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/23/2026:
+Creates the Digital Dignity Act. Requires large online platforms that include generative AI tools that can create digital replicas to provide a mechanism for individuals to report content that violates the platform’s terms of service or a provision of law relating to the individual’s digital replica and to submit any certified court-ordered removal of any content involving the individual’s digital replica on the platform or finding that content involving the individual’s digital replica was defamatory, fraudulent, or any other form of image appropriation not permitted by law.
+Authorizes the Attorney General or a city attorney to bring a civil action to enforce the Act's provisions against AI platforms and seek civil penalties.
+Actions:
+Show All (18)"
+CA,CA SB 1146,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/16/2026,"As amended on 4/16/2026:
+Requires advertisements for health-related products or services to include a clear and conspicuous disclosure if they use a digital replica or synthetic performer that is generated or substantially altered using artificial intelligence.
+Restricts enforcement of these provisions exclusively to the Attorney General or a district attorney and clarifies the bill does not create a private right of action.
+Specifies that a violation of these provisions does not constitute a misdemeanor.
+The 3/25/2026 amendment exempts an ad with a healthcare provider if the depicted person is a real, licensed professional, has given prior consent, and agrees with the statements made in the ad.",Show All (18),MultiState,"CA SB 1146 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/16/2026:
+Requires advertisements for health-related products or services to include a clear and conspicuous disclosure if they use a digital replica or synthetic performer that is generated or substantially altered using artificial intelligence.
+Restricts enforcement of these provisions exclusively to the Attorney General or a district attorney and clarifies the bill does not create a private right of action.
+Specifies that a violation of these provisions does not constitute a misdemeanor.
+The 3/25/2026 amendment exempts an ad with a healthcare provider if the depicted person is a real, licensed professional, has given prior consent, and agrees with the statements made in the ad.
+Actions:
+Show All (18)"
+CA,CA SB 1159,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 3/25/2026,"As amended on 3/25/2026:
+Excludes artificial intelligence systems, autonomous agents, and other nonhuman entities from the definitions of ""person,"" ""member of the public,"" and similar terms for the purposes of participation under the state’s key public access and government transparency laws.
+The 3/25/2026 amendments make conforming changes.",Show All (15),MultiState,"CA SB 1159 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 3/25/2026:
+Excludes artificial intelligence systems, autonomous agents, and other nonhuman entities from the definitions of ""person,"" ""member of the public,"" and similar terms for the purposes of participation under the state’s key public access and government transparency laws.
+The 3/25/2026 amendments make conforming changes.
+Actions:
+Show All (15)"
+CA,CA SB 1181,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 4/28/2026,"As amended 4/28/2026:
+Requires the Office of Emergency Services to establish the Central Valley School Safety Coordination Pilot Program for the purpose of studying and evaluating improved communication pathways between local educational agencies and regional fusion centers regarding credible safety threats affecting school communities.
+The original version of the bill was a shell bill relating to artificial intelligence, but those provisions were deleted on 3/25/2026.",Show All (19),MultiState,"CA SB 1181 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 4/28/2026:
+Requires the Office of Emergency Services to establish the Central Valley School Safety Coordination Pilot Program for the purpose of studying and evaluating improved communication pathways between local educational agencies and regional fusion centers regarding credible safety threats affecting school communities.
+The original version of the bill was a shell bill relating to artificial intelligence, but those provisions were deleted on 3/25/2026.
+Actions:
+Show All (19)"
+CA,CA SB 1217,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended on 4/23/2026,"As amended on 4/23/2026:
+Directs the Department of Justice to establish the Nonconsensual Intimate Image Clearinghouse to allow exploited individuals to submit a request for the removal of nonconsensual images depicting a person nude or engaging in sexual conduct, including sexual deepfakes, from covered platforms.
+Requires the department to transmit verified identifiers of images to covered platforms and require those platforms to remove verified matches within 48 hours of receipt and to prevent the images from being uploaded again.",Show All (20),MultiState,"CA SB 1217 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended on 4/23/2026:
+Directs the Department of Justice to establish the Nonconsensual Intimate Image Clearinghouse to allow exploited individuals to submit a request for the removal of nonconsensual images depicting a person nude or engaging in sexual conduct, including sexual deepfakes, from covered platforms.
+Requires the department to transmit verified identifiers of images to covered platforms and require those platforms to remove verified matches within 48 hours of receipt and to prevent the images from being uploaded again.
+Actions:
+Show All (20)"
+CA,CA SB 1246,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 3/24/2026,"As amended 3/24/2026:
+Requires remote assistants, remote drivers, or local incident technicians who monitor, direct, provide input to, advise, supervise, or control commercial autonomous vehicles on a public road in the state, or that provides onsite response to incidents on behalf of an autonomous vehicle operator, be located within the United States and hold a valid California driver’s license of the appropriate class with any endorsements required for a human driver to lawfully operate the same vehicle in this state.
+Requires the ratio of remote assistants or remote drivers to autonomous passenger service vehicles be 1 to 3 or higher at all times.
+Requires an autonomous vehicle operator to ensure through its staffing and assignments that remote drivers or remote assistants are able to immediately respond to all calls and incidents and that local incident technicians are able to respond and be present on the scene within 10 minutes of an accident or receiving a request from a first responder.
+Requires an autonomous vehicle operator to adopt and maintain written emergency response and immobilization procedures to ensure prompt responses to emergencies and accidents.
+Requires any commercial autonomous vehicle operated without a human driver on a highway in this state to be equipped with a manual override system in the vehicle that allows local incident technicians, first responders, tow operators, and trained personnel to readily access an emergency steering wheel and manually steer, brake, and relocate the vehicle during an emergency.
+Requires autonomous vehicle operators to maintain specified data, including, among other things, information regarding assignments and staffing for remote assistants, remote drivers, and local incident technicians and response times and responses to emergency events, immobilizations, obstructions, accidents involving damage to persons or property, and requests from first responders.",Show All (16),MultiState,"CA SB 1246 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 3/24/2026:
+Requires remote assistants, remote drivers, or local incident technicians who monitor, direct, provide input to, advise, supervise, or control commercial autonomous vehicles on a public road in the state, or that provides onsite response to incidents on behalf of an autonomous vehicle operator, be located within the United States and hold a valid California driver’s license of the appropriate class with any endorsements required for a human driver to lawfully operate the same vehicle in this state.
+Requires the ratio of remote assistants or remote drivers to autonomous passenger service vehicles be 1 to 3 or higher at all times.
+Requires an autonomous vehicle operator to ensure through its staffing and assignments that remote drivers or remote assistants are able to immediately respond to all calls and incidents and that local incident technicians are able to respond and be present on the scene within 10 minutes of an accident or receiving a request from a first responder.
+Requires an autonomous vehicle operator to adopt and maintain written emergency response and immobilization procedures to ensure prompt responses to emergencies and accidents.
+Requires any commercial autonomous vehicle operated without a human driver on a highway in this state to be equipped with a manual override system in the vehicle that allows local incident technicians, first responders, tow operators, and trained personnel to readily access an emergency steering wheel and manually steer, brake, and relocate the vehicle during an emergency.
+Requires autonomous vehicle operators to maintain specified data, including, among other things, information regarding assignments and staffing for remote assistants, remote drivers, and local incident technicians and response times and responses to emergency events, immobilizations, obstructions, accidents involving damage to persons or property, and requests from first responders.
+Actions:
+Show All (16)"
+CA,CA SB 1248,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As introduced,"As introduced:
+Prohibits a state agency from using an output from an automated decision system as the sole basis for an adverse decision regarding public benefits or professional licensure.
+Requires human review of any automated decision system output that suggests an adverse action before the action is taken.
+Requires a state agency to verify the accuracy of an automated decision system’s outputs and monitor its use to prevent bias.
+Authorizes the Government Operations Agency to develop guidance and provide technical assistance to state agencies on the use of these systems.",Show All (15),MultiState,"CA SB 1248 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As introduced:
+Prohibits a state agency from using an output from an automated decision system as the sole basis for an adverse decision regarding public benefits or professional licensure.
+Requires human review of any automated decision system output that suggests an adverse action before the action is taken.
+Requires a state agency to verify the accuracy of an automated decision system’s outputs and monitor its use to prevent bias.
+Authorizes the Government Operations Agency to develop guidance and provide technical assistance to state agencies on the use of these systems.
+Actions:
+Show All (15)"
+CA,CA SB 1276,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As introduced,"As introduced:
+Expands the crime of sexual exploitation of a child to include downloading, streaming, or accessing prohibited material through electronic or digital media.
+Broadens the definition of prohibited material to include digitally altered or artificial-intelligence-generated matter that depicts a minor engaged in an act of sexual conduct.",Show All (14),MultiState,"CA SB 1276 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As introduced:
+Expands the crime of sexual exploitation of a child to include downloading, streaming, or accessing prohibited material through electronic or digital media.
+Broadens the definition of prohibited material to include digitally altered or artificial-intelligence-generated matter that depicts a minor engaged in an act of sexual conduct.
+Actions:
+Show All (14)"
+CA,CA SB 1315,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As amended 4/13/2026,"As amended 4/13/2026:
+Requires an automobile manufacturer to notify the Department of Insurance and automobile insurers of any software updates to vehicle models equipped with an advanced autonomous driving system.
+NOTE: 4/13 amendment removes language that prohibits an automobile insurer from increasing rates, applying surcharges, or making coverage conditional on an insured's use of an advanced autonomous driving system.",Show All (15),MultiState,"CA SB 1315 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As amended 4/13/2026:
+Requires an automobile manufacturer to notify the Department of Insurance and automobile insurers of any software updates to vehicle models equipped with an advanced autonomous driving system.
+NOTE: 4/13 amendment removes language that prohibits an automobile insurer from increasing rates, applying surcharges, or making coverage conditional on an insured's use of an advanced autonomous driving system.
+Actions:
+Show All (15)"
+CA,CA SCR 82,2025,Passed 1st; Passed 2nd; Enacted,TRUE,TRUE,TRUE,As introduced,"As introduced:
+Creates a workgroup to review the use of artificial intelligence in higher education, and create a report and make public the strategies and best practices for artificial intelligence usage.",Show All (9),MultiState,"CA SCR 82 2025
+Passed 1st
+Passed 2nd
+Enacted
+Summary:
+As introduced:
+Creates a workgroup to review the use of artificial intelligence in higher education, and create a report and make public the strategies and best practices for artificial intelligence usage.
+Actions:
+Show All (9)"

@@ -1,0 +1,25 @@
+{
+  "bill_id": "CA SB 503",
+  "row_number": 9,
+  "year": 2025,
+  "source_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB503",
+  "model": "gpt-5.2",
+  "generated_at_unix": 1779111157,
+  "row": {
+    "state": "CA",
+    "bill_id": "CA SB 503",
+    "year": "2025",
+    "status_flags": "Passed 1st; Passed 2nd; Enacted",
+    "status_passed_1st": "TRUE",
+    "status_passed_2nd": "TRUE",
+    "status_enacted": "TRUE",
+    "version_label": "As amended 9/4/2025",
+    "multistate_summary_full": "As amended 9/4/2025: Requires artificial intelligence developers and deployers to make reasonable efforts to identify AI systems that have a reasonably foreseeable risk of having biased impacts in health care decision-making. Requires mitigation of those risks. Requires, beginning January 1, 2027, developers to provide a report identifying compliance efforts before making an artificial intelligence system commercially or publicly available to a deployer.",
+    "actions_count": "Show All (44)",
+    "source_tracker": "MultiState",
+    "raw_entry": "CA SB 503 2025 Passed 1st Passed 2nd Enacted Summary: As amended 9/4/2025: Requires artificial intelligence developers and deployers to make reasonable efforts to identify AI systems that have a reasonably foreseeable risk of having biased impacts in health care decision-making. Requires mitigation of those risks. Requires, beginning January 1, 2027, developers to provide a report identifying compliance efforts before making an artificial intelligence system commercially or publicly available to a deployer. Actions: Show All (44)",
+    "to_review": "yes",
+    "reason_for_review": "AI developers/deployers in health care must make reasonable efforts to identify and mitigate biased impacts and provide compliance reports.",
+    "post_review_notes": ""
+  }
+}

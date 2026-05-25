@@ -1,0 +1,25 @@
+{
+  "bill_id": "CA SB 420",
+  "row_number": 8,
+  "year": 2025,
+  "source_url": "https://leginfo.legislature.ca.gov/faces/billTextClient.xhtml?bill_id=202520260SB420",
+  "model": "gpt-5.2",
+  "generated_at_unix": 1779111100,
+  "row": {
+    "state": "CA",
+    "bill_id": "CA SB 420",
+    "year": "2025",
+    "status_flags": "Passed 1st; Passed 2nd; Enacted",
+    "status_passed_1st": "TRUE",
+    "status_passed_2nd": "TRUE",
+    "status_enacted": "TRUE",
+    "version_label": "As amended on 5/23/2025",
+    "multistate_summary_full": "As amended on 5/23/2025: Requires the developer of a high-risk automated decision system to perform an impact assessment. Requires a deployer to perform an impact assessment within two years of deployment. Allows a state agency that is a deployer to opt out of an assessment if certain conditions are met. Requires developers to make available to deployers certain documentation. Requires a deployer to disclose to a natural person if a high-risk automated decision system has made a decision the purpose, how the system was used, contact information and a link to a statement summarizing automated decision use. Requires providing an opportunity to appeal the decision with human review. Requires a developer or deployer to establish a governance program to govern the reasonably foreseeable risks of algorithmic discrimination. Prohibits deployment of an automated decision system that is likely to result in algorithmic discrimination. Restricts state agencies from awarding contracts for high-risk automated decision systems to a person that has violated certain laws.",
+    "actions_count": "Show All (22)",
+    "source_tracker": "MultiState",
+    "raw_entry": "CA SB 420 2025 Passed 1st Passed 2nd Enacted Summary: As amended on 5/23/2025: Requires the developer of a high-risk automated decision system to perform an impact assessment. Requires a deployer to perform an impact assessment within two years of deployment. Allows a state agency that is a deployer to opt out of an assessment if certain conditions are met. Requires developers to make available to deployers certain documentation. Requires a deployer to disclose to a natural person if a high-risk automated decision system has made a decision the purpose, how the system was used, contact information and a link to a statement summarizing automated decision use. Requires providing an opportunity to appeal the decision with human review. Requires a developer or deployer to establish a governance program to govern the reasonably foreseeable risks of algorithmic discrimination. Prohibits deployment of an automated decision system that is likely to result in algorithmic discrimination. Restricts state agencies from awarding contracts for high-risk automated decision systems to a person that has violated certain laws. Actions: Show All (22)",
+    "to_review": "yes",
+    "reason_for_review": "High-risk ADS developer/deployer duties: impact assessments, deployer documentation, governance program, algorithmic discrimination risk management.",
+    "post_review_notes": ""
+  }
+}
